@@ -48,7 +48,10 @@ print(repr(wrap(data[0])),ids, max(r['tokens'] for r in data))
 assert guard() > 32*1024**2
 torch.cuda.set_per_process_memory_fraction(0.29)
 model = Qwen3_5ForConditionalGeneration.from_pretrained(
-    root, dtype=torch.bfloat16, device_map={'':'cuda'},attn_implementation='sdpa').eval()
+    root, dtype=torch.bfloat16, device_map={'':'cpu'},attn_implementation='sdpa').eval()
+print('CPU mapped',guard())
+model.cuda()
+print('GPU ready',guard())
 assert max(r['tokens'] for r in data)+16 <= model.config.text_config.max_position_embeddings
 measure(sorted(data,key=lambda r:(['smoke','dev','primary','matched','depth','language'].index(r['split']),
                                    r['tokens'])),predict,'qwen.jsonl',32,
