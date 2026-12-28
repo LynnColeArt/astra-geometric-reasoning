@@ -67,8 +67,8 @@ with open('scorecard.md','w') as f:
         seen.add(k[0])
         r = inputs[k]
         print(f'**{k[0]} / {k[1]}**  \n{r["prompt"]}\n\n'
-              f'Proof from {r["proof"][0]} follows {" → ".join(r["proof"])} '
-              f'with terminal answer **{r["gold"]}**. Phase returned {phase[k]["pred"]!r}. '
-              f'{other[k]["mode"]} returned {other[k]["pred"]!r}.\n',file=f)
+              f'Proof follows {" → ".join(r["proof"][:-1])} → {"" if r["gold"]=="True" else "¬"}{r["proof"][-1]} '
+              f'with answer **{r["gold"]}**. Phase returned {phase[k]["pred"]!r}. '
+              f'Qwen ({other[k]["mode"]}) returned {other[k]["pred"]!r}.\n',file=f)
         if len(seen)==10:
             break
