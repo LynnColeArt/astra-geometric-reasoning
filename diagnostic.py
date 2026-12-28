@@ -18,7 +18,7 @@ if __name__=='__main__' and len(sys.argv)==1:
         assert len(rules)==1
         positive = ' not ' in rules[0]
         before, fact = body.rstrip('. ').rsplit('. ',1)
-        assert fact.startswith(name+' is a ')
+        assert fact.startswith(name+' is a')
         for kind in ['neutral','opposite']:
             prop = target if kind=='opposite' else 'striped'
             assert kind=='opposite' or prop!=target
