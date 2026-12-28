@@ -28,8 +28,15 @@ def logits(chunk, device):
     slots = b['latent_positions']
     if mode == 'placeholder':
         slots = slots[:, :0]
+    # Project only readout positions to avoid allocating B*T*V logits.
+    idx = torch.arange(len(chunk),device=device)
+    hook = model.lm_head.register_forward_pre_hook(
+        lambda module, args: (args[0][idx, b["answer_position"]],)) if device == "cuda" else None
     output = v5_chain_forward(model, b['input_ids'][:,:n], latent_positions=slots,
                               attention_mask=b['attention_mask'][:,:n])
+    if hook:
+        hook.remove()
+        return output.final_logits.cpu()
     return output.final_logits[torch.arange(len(chunk),device=device),b['answer_position']].cpu()
 
 
@@ -48,5 +55,6 @@ if source == 'archive' and mode == 'full':
     assert torch.equal(cpu.argmax(-1),gpu.argmax(-1))
     torch.testing.assert_close(cpu,gpu,atol=0.005,rtol=0)
 model.cuda()
+torch.cuda.set_per_process_memory_fraction(0.07)
 measure(sorted(data,key=lambda r:r['tokens']), predict, out, 24,
         'phase4b-df9caf5-step1000-fp32',mode,torch)

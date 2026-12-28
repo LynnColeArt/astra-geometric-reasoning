@@ -14,11 +14,13 @@ def digest(s):
     return hashlib.sha256(s.encode()).hexdigest()
 
 
+INITIAL_SWAP = int(Path("/proc/vmstat").read_text().split("pswpout ")[1].split()[0])
+
 def guard():
     mem = dict(line.split(':') for line in Path('/proc/meminfo').read_text().splitlines())
     available = int(mem['MemAvailable'].split()[0])
     swap = int(mem['SwapTotal'].split()[0]) - int(mem['SwapFree'].split()[0])
-    if available < 8 * 1024**2 or swap > 1024**2:
+    if available < 8 * 1024**2 or int(Path("/proc/vmstat").read_text().split("pswpout ")[1].split()[0]) - INITIAL_SWAP > 8192:
         raise MemoryError((available, swap))
     return available
 
