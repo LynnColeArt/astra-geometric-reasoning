@@ -1,0 +1,4 @@
+neutral-first 1000 500
+neutral-last 1000 500
+opposite-first 533 45
+opposite-last 520 20

@@ -1,0 +1,19 @@
+limit 1024
+max length 606
+/home/lynn/projects/yue2/.venv/lib/python3.12/site-packages/torch/cuda/__init__.py:435: UserWarning: 
+    Found GPU0 NVIDIA GB10 which is of cuda capability 12.1.
+    Minimum and Maximum cuda capability supported by this version of PyTorch is
+    (8.0) - (12.0)
+    
+  queued_call()
+phase4b-df9caf5-step1000-fp32 full warm median/p95 s 0.023543504998087883 0.028691634885035455 serial estimate 95.9657488274388
+0 0.17175105900969356
+480 5.869271936011501
+960 17.335433827945963
+1440 35.3519208279904
+1920 58.10035430593416
+2400 86.1491801890079
+2880 121.08823403401766
+3360 162.6620947290212
+3840 215.39621718099806
+wall 232.84596372302622
