@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 set -euo pipefail
-cd "$HOME/projects/research-only/astra"
+cd "$(dirname "$0")"
 p=$HOME/projects/yue2/.venv/bin/python
 q=$HOME/projects/latentwill/diffusiongemma-lab/.venv/bin/python
 export OMP_NUM_THREADS=6 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True
