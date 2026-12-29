@@ -11,7 +11,7 @@ from contextlib import contextmanager
 import torch
 import torch.nn.functional as F
 
-from lg_adapter import ROOT, NAMES, guard, model_for, rows
+from lg_adapter import ROOT, guard, model_for, rows
 from corpus import encode, enc, answers
 from batches import DELIMITER
 from puzzles import parse
@@ -123,14 +123,13 @@ def decode(model,circuits,prepared,task,mode,dev):
     calls = [0]*len(circuits)
     routes = [r[1] if task=='B' else None for r in circuits]
     for step in range(33):
-        current = mode
         allowed = mask
         if mode not in ('native','open') and any(routes):
             blocked = [(j,width+k) for j,r in enumerate(routes) if r for s in r for k in s]
             a,b = torch.tensor(blocked,device='cuda').T
             allowed = mask.clone()
             allowed[a,0,0,b] = False
-        with redirect(model,past,width,routes,task,current,dev):
+        with redirect(model,past,width,routes,task,mode,dev):
             h,past = model.run(x,allowed,past)
         logits = F.linear(h[:,0],model.wte.weight)
         token = logits.argmax(-1)
@@ -161,11 +160,11 @@ def decode(model,circuits,prepared,task,mode,dev):
     return list(zip(emitted,result,calls))
 
 
-def measure(data,out,task,dev):
+def measure(data,out,task,dev,arm):
     for i,(ids,pred,calls) in enumerate(out):
         row = data[i]
         def proof(r):
-            return encode(' '+'. '.join(r['proof'][:-1])+'.')+[STOP]
+            return encode(' '+'. '.join(r['proof'][int(arm=='TR'):-1])+'.')+[STOP]
         own,other = proof(row),proof(data[i^1])
         if task=='T' and not dev:
             other = own[:own.index(DOT)+1]+other[other.index(DOT)+1:]
@@ -176,8 +175,8 @@ def measure(data,out,task,dev):
 
 
 @torch.inference_mode()
-def run(split,limit,seed,options):
-    name = 'BTR-'+seed
+def run(split,limit,seed,options,arm='BTR'):
+    name = arm+'-'+seed
     model = model_for(name)
     data = list(rows(ROOT/(split+'.jsonl')))
     dev = split=='dev'
@@ -201,7 +200,7 @@ def run(split,limit,seed,options):
                     if task=='T' and mode=='native':
                         continue
                     out = decode(model,batch,prepared,task,mode,dev)
-                    for row in measure(data[i:i+size],out,task,dev):
+                    for row in measure(data[i:i+size],out,task,dev,arm):
                         w.writerow([task,mode]+row)
             f.flush()
             print(name,split,i+len(batch),round(time.monotonic()-start,1),flush=True)
