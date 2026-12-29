@@ -14,7 +14,24 @@ def save(name,rows):
         writer.writerows(rows)
 
 
+def summarize_swaps(filename,fields):
+    groups = {}
+    with open(filename+'.csv') as f:
+        for r in csv.DictReader(f):
+            key = tuple(r[k] for k in fields)
+            base, after = float(r['base']), float(r['margin'])
+            groups.setdefault(key, []).append((base > 0, after < 0, base > 0 and after < 0))
+    output = []
+    for key, trials in groups.items():
+        native, donor, switched = np.mean(trials, axis=0)
+        output.append(dict(zip(fields,key), n=len(trials), native=native,
+                           donor=donor, switched=switched))
+    save(filename+'_summary',output)
+
+
 def aggregate():
+    summarize_swaps('later', ['hop','mode'])
+    summarize_swaps('mediation', ['task','tag'])
     panels = json.loads(Path('panels.json').read_text())
     assert panels==json.loads(json.dumps(choose()))
     stats,confidence,controls,rollouts,routes,attention = [],[],[],[],[],[]

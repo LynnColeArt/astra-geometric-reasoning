@@ -17,17 +17,17 @@ def locate(ids,word,kind):
 
 
 def indices(cases,task,kind,width):
-    array = []
-    for r in cases:
-        ids = r[task][0]
-        idx = locate(ids,r['proof'][int(kind=='T')],kind)
-        array.append([width-len(ids)+i for i in idx])
-    # Map each key to its partner, swaps are symmetric and leave all other keys intact.
-    swaps = np.tile(np.arange(width),(len(array),1))
+    # Locate both spans in each recipient. History lengths can differ across sides.
+    swaps = np.tile(np.arange(width),(len(cases),1))
     own = np.zeros_like(swaps,dtype=bool)
     other = np.zeros_like(own)
-    for j,ii in enumerate(array):
-        jj = array[j^1]
+    for j,r in enumerate(cases):
+        ids = r[task][0]
+        def positions(case):
+            idx = locate(ids,case['proof'][int(kind=='T')],kind)
+            return [width-len(ids)+i for i in idx]
+        ii, jj = positions(r), positions(cases[j^1])
+        assert max(ii+jj) < width-1
         assert len(ii)==len(jj) and not set(ii)&set(jj)
         swaps[j,ii],swaps[j,jj] = jj,ii
         own[j,ii] = True
