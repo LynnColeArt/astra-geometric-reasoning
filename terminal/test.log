@@ -1,0 +1,26 @@
+/home/lynn/projects/yue2/.venv/lib/python3.12/site-packages/torch/cuda/__init__.py:435: UserWarning: 
+    Found GPU0 NVIDIA GB10 which is of cuda capability 12.1.
+    Minimum and Maximum cuda capability supported by this version of PyTorch is
+    (8.0) - (12.0)
+    
+  queued_call()
+BTR-1701 language 256
+BTR-6019 language 256
+BTR-23887 language 256
+BTR-1701 primary 256
+BTR-1701 primary 512
+BTR-6019 primary 256
+BTR-6019 primary 512
+BTR-23887 primary 256
+BTR-23887 primary 512
+BTR-1701 depth 256
+Traceback (most recent call last):
+  File "/home/lynn/projects/research-only/astra-terminal/terminal_run.py", line 56, in <module>
+    test(seed,split,size)
+  File "/home/lynn/projects/yue2/.venv/lib/python3.12/site-packages/torch/utils/_contextlib.py", line 124, in decorate_context
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/lynn/projects/research-only/astra-terminal/terminal_run.py", line 33, in test
+    assert pred==str(gaps['replay']>0)==str(gaps['check']>0)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
