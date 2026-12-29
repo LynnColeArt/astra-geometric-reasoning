@@ -35,7 +35,7 @@ with torch.no_grad():
         assert b.shape[1]==x[2].size(1)-1
         no_proof = pack(data[:8],k)
         c = model(*no_proof[:4],k)[0]
-        if k==4:
+        if not b.size(1):
             assert torch.equal(a,c)
         else:
             revised = list(x[:4])
