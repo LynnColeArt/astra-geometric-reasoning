@@ -16,9 +16,10 @@ from reasoner import GPT
 ROOT = Path('../astra-binding')
 LG = next((Path.home()/'projects/third-party-tools').glob('looking-glass.*/probe.py'))
 assert sha256(LG.read_bytes()).hexdigest()=='4a94e8580d14c47c2fb6f25d582fc182e6855239e3eabdbccff4af2ff8fc83fa'
-sys.path.append(str(LG.parent))
+sys.path.insert(0,str(LG.parent))
 sys.path.append(str(next((Path.home()/'projects/qwen-experiment-3/.venv/lib').glob('python*/site-packages'))))
 import probe
+assert Path(probe.__file__).resolve()==LG.resolve()
 SEEDS = (1701,6019,23887)
 NAMES = [f'{arm}-{s}' for s in SEEDS for arm in ('BTR','TR')]
 HEADS = [(i,h) for i in range(12) for h in range(12)]
