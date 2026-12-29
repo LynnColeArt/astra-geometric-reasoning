@@ -17,9 +17,10 @@ def project(h,model):
 
 
 @torch.no_grad()
-def generate(model,prompts,k,limit,mixed=True):
+def generate(model,prompts,k,limit,mixed=True,prefill=None):
     """Greedy proof through Answer, then binary readout. No gold length or category."""
-    batch = [(encode(s+'\n'),[],0) for s in prompts]
+    prefixes = prefill if prefill is not None else [[] for _ in prompts]
+    batch = [(encode(s+'\n')+p,[],0) for s,p in zip(prompts,prefixes,strict=True)]
     tokens,pad,*_ = pack(batch,0)
     b,p = tokens.shape
     t = torch.arange(p+k+limit+1,device='cuda')
