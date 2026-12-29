@@ -1,0 +1,2305 @@
+task,mode,group,variant,depth,template,calls,first,trace,alternate,answer,invalid,generated,pred
+B,native,primary-0503,0,4,4-1-0-1-8,1,1,1,0,1,0, mep. zap. bub. Answer,True
+B,native,primary-0503,1,4,4-1-0-1-8,1,0,0,1,0,0, mep. zap. bub. Answer,True
+B,native,primary-0503,2,4,4-1-0-1-8,1,1,1,0,1,0, mep. zap. bub. Answer,True
+B,native,primary-0503,3,4,4-1-0-1-8,1,0,0,1,0,0, mep. zap. bub. Answer,True
+B,native,primary-0385,0,2,2-0-0-0-6,1,0,0,1,0,0, vab. Answer,False
+B,native,primary-0385,1,2,2-0-0-0-6,1,1,1,0,1,0, vab. Answer,False
+B,native,primary-0385,2,2,2-0-0-0-6,1,0,0,1,0,0, vab. Answer,False
+B,native,primary-0385,3,2,2-0-0-0-6,1,1,1,0,1,0, vab. Answer,False
+B,native,primary-0476,0,3,3-0-1-1-7,1,1,1,0,1,0, max. tuv. Answer,True
+B,native,primary-0476,1,3,3-0-1-1-7,1,0,0,1,0,0, max. tuv. Answer,True
+B,native,primary-0476,2,3,3-0-1-1-7,1,0,0,1,0,0, sam. map. Answer,False
+B,native,primary-0476,3,3,3-0-1-1-7,1,1,1,0,1,0, sam. map. Answer,False
+B,native,primary-0488,0,3,3-0-2-0-7,1,1,1,0,1,0, dik. fex. Answer,False
+B,native,primary-0488,1,3,3-0-2-0-7,1,0,0,1,0,0, dik. fex. Answer,False
+B,native,primary-0488,2,3,3-0-2-0-7,1,1,1,0,1,0, dik. fex. Answer,False
+B,native,primary-0488,3,3,3-0-2-0-7,1,0,0,1,0,0, dik. fex. Answer,False
+B,native,primary-0606,0,2,2-0-1-0-7,1,0,0,1,0,0, suv. Answer,False
+B,native,primary-0606,1,2,2-0-1-0-7,1,1,1,0,1,0, suv. Answer,False
+B,native,primary-0606,2,2,2-0-1-0-7,1,0,0,1,0,0, suv. Answer,False
+B,native,primary-0606,3,2,2-0-1-0-7,1,1,1,0,1,0, suv. Answer,False
+B,native,primary-0108,0,2,2-0-0-1-5,1,1,1,0,1,0, lub. Answer,False
+B,native,primary-0108,1,2,2-0-0-1-5,1,1,1,0,1,0, rex. Answer,True
+B,native,primary-0108,2,2,2-0-0-1-5,1,0,0,1,0,0, rex. Answer,True
+B,native,primary-0108,3,2,2-0-0-1-5,1,1,1,0,1,0, rex. Answer,True
+B,native,primary-0252,0,2,2-1-0-1-5,1,1,1,0,1,0, bim. Answer,False
+B,native,primary-0252,1,2,2-1-0-1-5,1,0,0,1,0,0, bim. Answer,False
+B,native,primary-0252,2,2,2-1-0-1-5,1,1,1,0,1,0, bim. Answer,False
+B,native,primary-0252,3,2,2-1-0-1-5,1,0,0,1,0,0, bim. Answer,False
+B,native,primary-0164,0,3,3-2-0-1-7,1,1,1,0,1,0, lok. bux. Answer,False
+B,native,primary-0164,1,3,3-2-0-1-7,1,0,0,1,0,0, lok. bux. Answer,False
+B,native,primary-0164,2,3,3-2-0-1-7,1,1,1,0,1,0, lok. bux. Answer,False
+B,native,primary-0164,3,3,3-2-0-1-7,1,0,0,1,0,0, lok. bux. Answer,False
+B,native,primary-0059,0,4,4-0-2-0-8,1,0,0,1,0,0, fuk. tem. tip. Answer,False
+B,native,primary-0059,1,4,4-0-2-0-8,1,1,1,0,1,0, fuk. tem. tip. Answer,False
+B,native,primary-0059,2,4,4-0-2-0-8,1,0,0,1,0,0, fuk. tem. tip. Answer,False
+B,native,primary-0059,3,4,4-0-2-0-8,1,1,1,0,1,0, fuk. tem. tip. Answer,False
+B,native,primary-0250,0,4,4-2-2-0-7,1,1,1,0,1,0, suk. bix. tim. Answer,False
+B,native,primary-0250,1,4,4-2-2-0-7,1,0,0,1,0,0, suk. bix. tim. Answer,False
+B,native,primary-0250,2,4,4-2-2-0-7,1,1,1,0,1,0, suk. bix. tim. Answer,False
+B,native,primary-0250,3,4,4-2-2-0-7,1,0,0,1,0,0, suk. bix. tim. Answer,False
+B,native,primary-0942,0,2,2-1-1-0-7,1,0,0,1,0,0, dep. Answer,False
+B,native,primary-0942,1,2,2-1-1-0-7,1,1,1,0,1,0, dep. Answer,False
+B,native,primary-0942,2,2,2-1-1-0-7,1,0,0,1,0,0, dep. Answer,False
+B,native,primary-0942,3,2,2-1-1-0-7,1,1,1,0,1,0, dep. Answer,False
+B,native,primary-0523,0,2,2-0-1-1-8,1,1,1,0,1,0, meb. Answer,False
+B,native,primary-0523,1,2,2-0-1-1-8,1,0,0,1,0,0, meb. Answer,False
+B,native,primary-0523,2,2,2-0-1-1-8,1,1,1,0,1,0, meb. Answer,False
+B,native,primary-0523,3,2,2-0-1-1-8,1,0,0,1,0,0, meb. Answer,False
+B,native,primary-0165,0,3,3-2-0-1-8,1,0,0,1,0,0, lub. zuk. Answer,True
+B,native,primary-0165,1,3,3-2-0-1-8,1,1,1,0,1,0, lub. zuk. Answer,True
+B,native,primary-0165,2,3,3-2-0-1-8,1,1,1,0,1,0, rox. sum. Answer,False
+B,native,primary-0165,3,3,3-2-0-1-8,1,0,0,1,0,0, rox. sum. Answer,False
+B,native,primary-0983,0,4,4-2-0-1-8,1,0,0,1,0,0, rev. rek. vib. Answer,True
+B,native,primary-0983,1,4,4-2-0-1-8,1,1,1,0,1,0, rev. rek. vib. Answer,True
+B,native,primary-0983,2,4,4-2-0-1-8,1,0,0,1,0,0, rev. rek. vib. Answer,True
+B,native,primary-0983,3,4,4-2-0-1-8,1,1,1,0,1,0, rev. rek. vib. Answer,True
+B,native,primary-0878,0,3,3-0-0-1-5,1,1,1,0,1,0, fiv. mib. Answer,False
+B,native,primary-0878,1,3,3-0-0-1-5,1,0,0,1,0,0, fiv. mib. Answer,False
+B,native,primary-0878,2,3,3-0-0-1-5,1,1,1,0,1,0, fiv. mib. Answer,False
+B,native,primary-0878,3,3,3-0-0-1-5,1,0,0,1,0,0, fiv. mib. Answer,False
+B,native,primary-0281,0,4,4-2-3-1-6,1,1,1,0,1,0, rak. dep. dam. Answer,True
+B,native,primary-0281,1,4,4-2-3-1-6,1,0,0,1,0,0, rak. dep. dam. Answer,True
+B,native,primary-0281,2,4,4-2-3-1-6,1,1,1,0,1,0, rak. dep. dam. Answer,True
+B,native,primary-0281,3,4,4-2-3-1-6,1,0,0,1,0,0, rak. dep. dam. Answer,True
+B,native,primary-0618,0,2,2-0-1-1-7,1,1,1,0,1,0, teb. Answer,False
+B,native,primary-0618,1,2,2-0-1-1-7,1,0,0,1,0,0, teb. Answer,False
+B,native,primary-0618,2,2,2-0-1-1-7,1,1,1,0,1,0, teb. Answer,False
+B,native,primary-0618,3,2,2-0-1-1-7,1,0,0,1,0,0, teb. Answer,False
+B,native,primary-0928,0,4,4-1-2-1-5,1,0,0,1,0,0, vek. bex. pup. Answer,False
+B,native,primary-0928,1,4,4-1-2-1-5,1,1,1,0,1,0, vek. bex. pup. Answer,False
+B,native,primary-0928,2,4,4-1-2-1-5,1,1,1,0,1,0, mux. nep. sep. Answer,True
+B,native,primary-0928,3,4,4-1-2-1-5,1,0,0,1,0,0, mux. nep. sep. Answer,True
+B,native,primary-0879,0,3,3-0-0-1-6,1,0,0,1,0,0, piv. fuk. Answer,False
+B,native,primary-0879,1,3,3-0-0-1-6,1,1,1,0,1,0, piv. fuk. Answer,False
+B,native,primary-0879,2,3,3-0-0-1-6,1,0,0,1,0,0, piv. fuk. Answer,False
+B,native,primary-0879,3,3,3-0-0-1-6,1,1,1,0,1,0, piv. fuk. Answer,False
+B,native,primary-0391,0,2,2-0-0-0-8,1,1,1,0,1,0, sex. Answer,False
+B,native,primary-0391,1,2,2-0-0-0-8,1,0,0,1,0,0, sex. Answer,False
+B,native,primary-0391,2,2,2-0-0-0-8,1,1,1,0,1,0, sex. Answer,False
+B,native,primary-0391,3,2,2-0-0-0-8,1,0,0,1,0,0, sex. Answer,False
+B,native,primary-0183,0,3,3-2-1-1-6,1,0,0,1,0,0, mik. lab. Answer,False
+B,native,primary-0183,1,3,3-2-1-1-6,1,1,1,0,1,0, mik. lab. Answer,False
+B,native,primary-0183,2,3,3-2-1-1-6,1,1,1,0,1,0, vox. sev. Answer,True
+B,native,primary-0183,3,3,3-2-1-1-6,1,0,0,1,0,0, vox. sev. Answer,True
+B,native,primary-0062,0,3,3-0-2-1-5,1,1,1,0,1,0, pib. tav. Answer,False
+B,native,primary-0062,1,3,3-0-2-1-5,1,0,0,1,0,0, pib. tav. Answer,False
+B,native,primary-0062,2,3,3-0-2-1-5,1,0,0,1,0,0, zup. mox. Answer,True
+B,native,primary-0062,3,3,3-0-2-1-5,1,1,1,0,1,0, zup. mox. Answer,True
+B,native,primary-0660,0,2,2-1-1-1-5,1,1,1,0,1,0, fak. Answer,True
+B,native,primary-0660,1,2,2-1-1-1-5,1,0,0,1,0,0, fak. Answer,True
+B,native,primary-0660,2,2,2-1-1-1-5,1,1,1,0,1,0, fak. Answer,True
+B,native,primary-0660,3,2,2-1-1-1-5,1,0,0,1,0,0, fak. Answer,True
+B,native,primary-0169,0,2,2-1-1-0-6,1,0,0,1,0,0, fik. Answer,True
+B,native,primary-0169,1,2,2-1-1-0-6,1,1,1,0,1,0, fik. Answer,True
+B,native,primary-0169,2,2,2-1-1-0-6,1,0,0,1,0,0, fik. Answer,True
+B,native,primary-0169,3,2,2-1-1-0-6,1,1,1,0,1,0, fik. Answer,True
+B,native,primary-0814,0,4,4-0-1-1-7,1,1,1,0,1,0, bux. rum. nip. Answer,False
+B,native,primary-0814,1,4,4-0-1-1-7,1,0,0,1,0,0, bux. rum. nip. Answer,False
+B,native,primary-0814,2,4,4-0-1-1-7,1,0,0,1,0,0, nok. zum. sok. Answer,True
+B,native,primary-0814,3,4,4-0-1-1-7,1,1,1,0,1,0, nok. zum. sok. Answer,True
+B,native,primary-0727,0,2,2-1-0-0-8,1,1,1,0,1,0, rap. Answer,False
+B,native,primary-0727,1,2,2-1-0-0-8,1,0,0,1,0,0, rap. Answer,False
+B,native,primary-0727,2,2,2-1-0-0-8,1,0,0,1,0,0, vip. Answer,True
+B,native,primary-0727,3,2,2-1-0-0-8,1,1,1,0,1,0, vip. Answer,True
+B,native,primary-0622,0,4,4-2-1-1-7,1,0,0,1,0,0, zam. zuv. dam. Answer,False
+B,native,primary-0622,1,4,4-2-1-1-7,1,1,1,0,1,0, zam. zuv. dam. Answer,False
+B,native,primary-0622,2,4,4-2-1-1-7,1,0,0,1,0,0, zam. zuv. dam. Answer,False
+B,native,primary-0622,3,4,4-2-1-1-7,1,1,1,0,1,0, zam. zuv. dam. Answer,False
+B,native,primary-0213,0,3,3-2-2-1-8,1,0,0,1,0,0, tax. fiv. Answer,False
+B,native,primary-0213,1,3,3-2-2-1-8,1,1,1,0,1,0, tax. fiv. Answer,False
+B,native,primary-0213,2,3,3-2-2-1-8,1,0,0,1,0,0, tax. fiv. Answer,False
+B,native,primary-0213,3,3,3-2-2-1-8,1,1,1,0,1,0, tax. fiv. Answer,False
+B,native,primary-0583,0,2,2-0-0-0-8,1,0,0,1,0,0, vax. Answer,False
+B,native,primary-0583,1,2,2-0-0-0-8,1,1,1,0,1,0, vax. Answer,False
+B,native,primary-0583,2,2,2-0-0-0-8,1,0,0,1,0,0, vax. Answer,False
+B,native,primary-0583,3,2,2-0-0-0-8,1,1,1,0,1,0, vax. Answer,False
+B,native,primary-0893,0,4,4-1-1-0-6,1,1,1,0,1,0, zob. zam. zip. Answer,True
+B,native,primary-0893,1,4,4-1-1-0-6,1,0,0,1,0,0, zob. zam. zip. Answer,True
+B,native,primary-0893,2,4,4-1-1-0-6,1,1,1,0,1,0, zob. zam. zip. Answer,True
+B,native,primary-0893,3,4,4-1-1-0-6,1,0,0,1,0,0, zob. zam. zip. Answer,True
+B,native,primary-0937,0,2,2-1-1-0-6,1,1,1,0,1,0, dix. Answer,True
+B,native,primary-0937,1,2,2-1-1-0-6,1,0,0,1,0,0, dix. Answer,True
+B,native,primary-0937,2,2,2-1-1-0-6,1,1,1,0,1,0, dix. Answer,True
+B,native,primary-0937,3,2,2-1-1-0-6,1,0,0,1,0,0, dix. Answer,True
+B,native,primary-0186,0,2,2-1-1-1-7,1,0,0,1,0,0, six. Answer,True
+B,native,primary-0186,1,2,2-1-1-1-7,1,1,1,0,1,0, six. Answer,True
+B,native,primary-0186,2,2,2-1-1-1-7,1,0,0,1,0,0, six. Answer,True
+B,native,primary-0186,3,2,2-1-1-1-7,1,1,1,0,1,0, six. Answer,True
+B,native,primary-0620,0,3,3-2-1-1-7,1,0,0,1,0,0, fek. meb. Answer,True
+B,native,primary-0620,1,3,3-2-1-1-7,1,1,1,0,1,0, fek. meb. Answer,True
+B,native,primary-0620,2,3,3-2-1-1-7,1,0,0,1,0,0, fek. meb. Answer,True
+B,native,primary-0620,3,3,3-2-1-1-7,1,1,1,0,1,0, fek. meb. Answer,True
+B,native,primary-0217,0,2,2-0-1-0-6,1,0,0,1,0,0, nem. Answer,True
+B,native,primary-0217,1,2,2-0-1-0-6,1,1,1,0,1,0, nem. Answer,True
+B,native,primary-0217,2,2,2-0-1-0-6,1,0,0,1,0,0, nem. Answer,True
+B,native,primary-0217,3,2,2-0-1-0-6,1,1,1,0,1,0, nem. Answer,True
+B,native,primary-0656,0,3,3-0-0-0-7,1,0,0,1,0,0, dum. vax. Answer,True
+B,native,primary-0656,1,3,3-0-0-0-7,1,1,1,0,1,0, dum. vax. Answer,True
+B,native,primary-0656,2,3,3-0-0-0-7,1,0,0,1,0,0, dum. vax. Answer,True
+B,native,primary-0656,3,3,3-0-0-0-7,1,1,1,0,1,0, dum. vax. Answer,True
+B,native,primary-0799,0,2,2-0-1-0-8,1,1,1,0,1,0, nux. Answer,True
+B,native,primary-0799,1,2,2-0-1-0-8,1,0,0,1,0,0, nux. Answer,True
+B,native,primary-0799,2,2,2-0-1-0-8,1,1,1,0,1,0, nux. Answer,True
+B,native,primary-0799,3,2,2-0-1-0-8,1,0,0,1,0,0, nux. Answer,True
+B,native,primary-0958,0,4,4-1-3-1-7,1,0,0,1,0,0, mob. dok. vip. Answer,True
+B,native,primary-0958,1,4,4-1-3-1-7,1,1,1,0,1,0, mob. dok. vip. Answer,True
+B,native,primary-0958,2,4,4-1-3-1-7,1,0,0,1,0,0, mob. dok. vip. Answer,True
+B,native,primary-0958,3,4,4-1-3-1-7,1,1,1,0,1,0, mob. dok. vip. Answer,True
+B,native,primary-0803,0,4,4-0-1-0-8,1,1,1,0,1,0, nik. bav. dav. Answer,False
+B,native,primary-0803,1,4,4-0-1-0-8,1,0,0,1,0,0, nik. bav. dav. Answer,False
+B,native,primary-0803,2,4,4-0-1-0-8,1,1,1,0,1,0, nik. bav. dav. Answer,False
+B,native,primary-0803,3,4,4-0-1-0-8,1,0,0,1,0,0, nik. bav. dav. Answer,False
+B,native,primary-0920,0,3,3-0-2-0-7,1,1,1,0,1,0, buv. nab. Answer,False
+B,native,primary-0920,1,3,3-0-2-0-7,1,0,0,1,0,0, buv. nab. Answer,False
+B,native,primary-0920,2,3,3-0-2-0-7,1,1,1,0,1,0, buv. nab. Answer,False
+B,native,primary-0920,3,3,3-0-2-0-7,1,0,0,1,0,0, buv. nab. Answer,False
+B,native,primary-0178,0,4,4-1-3-0-7,1,0,0,0,0,0, rek. riv. Answer,True
+B,native,primary-0178,1,4,4-1-3-0-7,1,1,0,0,1,0, rek. riv. Answer,True
+B,native,primary-0178,2,4,4-1-3-0-7,1,1,1,0,1,0, miv. lav. lov. Answer,False
+B,native,primary-0178,3,4,4-1-3-0-7,1,0,0,1,0,0, miv. lav. lov. Answer,False
+B,native,primary-0243,0,3,3-0-1-0-6,1,0,0,1,0,0, vum. nem. Answer,False
+B,native,primary-0243,1,3,3-0-1-0-6,1,1,1,0,1,0, vum. nem. Answer,False
+B,native,primary-0243,2,3,3-0-1-0-6,1,0,0,1,0,0, vum. nem. Answer,False
+B,native,primary-0243,3,3,3-0-1-0-6,1,1,1,0,1,0, vum. nem. Answer,False
+B,native,primary-0305,0,4,4-3-0-1-6,1,0,0,1,0,0, zep. tov. bex. Answer,True
+B,native,primary-0305,1,4,4-3-0-1-6,1,1,1,0,1,0, zep. tov. bex. Answer,True
+B,native,primary-0305,2,4,4-3-0-1-6,1,0,0,1,0,0, zep. tov. bex. Answer,True
+B,native,primary-0305,3,4,4-3-0-1-6,1,1,1,0,1,0, zep. tov. bex. Answer,True
+B,native,primary-0611,0,4,4-2-1-0-8,1,0,0,1,0,0, sim. nab. pax. Answer,True
+B,native,primary-0611,1,4,4-2-1-0-8,1,1,1,0,1,0, sim. nab. pax. Answer,True
+B,native,primary-0611,2,4,4-2-1-0-8,1,1,1,0,1,0, mom. rev. nov. Answer,False
+B,native,primary-0611,3,4,4-2-1-0-8,1,1,1,0,1,0, sim. nab. pax. Answer,True
+B,native,primary-0696,0,2,2-0-1-0-5,1,0,0,1,0,0, pum. Answer,True
+B,native,primary-0696,1,2,2-0-1-0-5,1,1,1,0,1,0, pum. Answer,True
+B,native,primary-0696,2,2,2-0-1-0-5,1,0,0,1,0,0, pum. Answer,True
+B,native,primary-0696,3,2,2-0-1-0-5,1,1,1,0,1,0, pum. Answer,True
+B,native,primary-0835,0,2,2-1-0-1-8,1,0,0,1,0,0, seb. Answer,False
+B,native,primary-0835,1,2,2-1-0-1-8,1,1,1,0,1,0, seb. Answer,False
+B,native,primary-0835,2,2,2-1-0-1-8,1,0,0,1,0,0, seb. Answer,False
+B,native,primary-0835,3,2,2-1-0-1-8,1,1,1,0,1,0, seb. Answer,False
+B,native,primary-0229,0,2,2-0-1-1-6,1,0,0,1,0,0, bip. Answer,True
+B,native,primary-0229,1,2,2-0-1-1-6,1,1,1,0,1,0, bip. Answer,True
+B,native,primary-0229,2,2,2-0-1-1-6,1,0,0,1,0,0, bip. Answer,True
+B,native,primary-0229,3,2,2-0-1-1-6,1,1,1,0,1,0, bip. Answer,True
+B,native,primary-0731,0,4,4-3-2-0-8,1,0,0,1,0,0, nob. zip. tav. Answer,False
+B,native,primary-0731,1,4,4-3-2-0-8,1,1,1,0,1,0, nob. zip. tav. Answer,False
+B,native,primary-0731,2,4,4-3-2-0-8,1,1,1,0,1,0, nab. nok. meb. Answer,True
+B,native,primary-0731,3,4,4-3-2-0-8,1,0,0,1,0,0, nab. nok. meb. Answer,True
+B,native,primary-0995,0,4,4-2-1-0-8,1,1,1,0,1,0, tov. lop. pik. Answer,True
+B,native,primary-0995,1,4,4-2-1-0-8,1,0,0,1,0,0, tov. lop. pik. Answer,True
+B,native,primary-0995,2,4,4-2-1-0-8,1,1,1,0,1,0, tov. lop. pik. Answer,True
+B,native,primary-0995,3,4,4-2-1-0-8,1,0,0,1,0,0, tov. lop. pik. Answer,True
+B,native,primary-0790,0,4,4-0-0-1-7,1,1,1,0,1,0, bev. tim. dax. Answer,True
+B,native,primary-0790,1,4,4-0-0-1-7,1,0,0,1,0,0, bev. tim. dax. Answer,True
+B,native,primary-0790,2,4,4-0-0-1-7,1,1,1,0,1,0, bev. tim. dax. Answer,True
+B,native,primary-0790,3,4,4-0-0-1-7,1,0,0,1,0,0, bev. tim. dax. Answer,True
+B,native,primary-0117,0,3,3-1-1-1-8,1,1,1,0,1,0, dop. zak. Answer,True
+B,native,primary-0117,1,3,3-1-1-1-8,1,0,0,1,0,0, dop. zak. Answer,True
+B,native,primary-0117,2,3,3-1-1-1-8,1,1,1,0,1,0, dop. zak. Answer,True
+B,native,primary-0117,3,3,3-1-1-1-8,1,0,0,1,0,0, dop. zak. Answer,True
+B,native,primary-0923,0,4,4-1-2-0-8,1,0,0,1,0,0, piv. dum. pop. Answer,True
+B,native,primary-0923,1,4,4-1-2-0-8,1,1,1,0,1,0, piv. dum. pop. Answer,True
+B,native,primary-0923,2,4,4-1-2-0-8,1,0,0,1,0,0, piv. dum. pop. Answer,True
+B,native,primary-0923,3,4,4-1-2-0-8,1,1,1,0,1,0, piv. dum. pop. Answer,True
+B,native,primary-0647,0,4,4-2-2-1-8,1,0,0,1,0,0, dab. zap. vap. Answer,False
+B,native,primary-0647,1,4,4-2-2-1-8,1,1,1,0,1,0, dab. zap. vap. Answer,False
+B,native,primary-0647,2,4,4-2-2-1-8,1,1,1,0,1,0, sem. duv. rip. Answer,True
+B,native,primary-0647,3,4,4-2-2-1-8,1,0,0,1,0,0, sem. duv. rip. Answer,True
+B,native,primary-0510,0,2,2-0-1-0-7,1,1,1,0,1,0, bap. Answer,False
+B,native,primary-0510,1,2,2-0-1-0-7,1,0,0,1,0,0, bap. Answer,False
+B,native,primary-0510,2,2,2-0-1-0-7,1,1,1,0,1,0, bap. Answer,False
+B,native,primary-0510,3,2,2-0-1-0-7,1,0,0,1,0,0, bap. Answer,False
+B,native,primary-0524,0,3,3-1-0-1-7,1,0,0,1,0,0, liv. fix. Answer,False
+B,native,primary-0524,1,3,3-1-0-1-7,1,1,1,0,1,0, liv. fix. Answer,False
+B,native,primary-0524,2,3,3-1-0-1-7,1,0,0,1,0,0, liv. fix. Answer,False
+B,native,primary-0524,3,3,3-1-0-1-7,1,1,1,0,1,0, liv. fix. Answer,False
+B,native,primary-0267,0,3,3-0-2-0-6,1,1,1,0,1,0, bop. lov. Answer,False
+B,native,primary-0267,1,3,3-0-2-0-6,1,0,0,1,0,0, bop. lov. Answer,False
+B,native,primary-0267,2,3,3-0-2-0-6,1,1,1,0,1,0, bop. lov. Answer,False
+B,native,primary-0267,3,3,3-0-2-0-6,1,0,0,1,0,0, bop. lov. Answer,False
+B,native,primary-0413,0,4,4-0-1-0-6,1,0,0,1,0,0, vav. sim. pix. Answer,False
+B,native,primary-0413,1,4,4-0-1-0-6,1,1,1,0,1,0, vav. sim. pix. Answer,False
+B,native,primary-0413,2,4,4-0-1-0-6,1,0,0,1,0,0, vav. sim. pix. Answer,False
+B,native,primary-0413,3,4,4-0-1-0-6,1,1,1,0,1,0, vav. sim. pix. Answer,False
+B,native,primary-0746,0,3,3-1-1-0-5,1,0,0,1,0,0, vux. mam. Answer,True
+B,native,primary-0746,1,3,3-1-1-0-5,1,1,1,0,1,0, vux. mam. Answer,True
+B,native,primary-0746,2,3,3-1-1-0-5,1,0,0,1,0,0, vux. mam. Answer,True
+B,native,primary-0746,3,3,3-1-1-0-5,1,1,1,0,1,0, vux. mam. Answer,True
+B,native,primary-0732,0,2,2-1-0-1-5,1,0,0,1,0,0, fok. Answer,False
+B,native,primary-0732,1,2,2-1-0-1-5,1,1,1,0,1,0, fok. Answer,False
+B,native,primary-0732,2,2,2-1-0-1-5,1,0,0,1,0,0, fok. Answer,False
+B,native,primary-0732,3,2,2-1-0-1-5,1,1,1,0,1,0, fok. Answer,False
+B,native,primary-0203,0,4,4-2-0-0-8,1,1,1,0,1,0, bip. nix. rav. Answer,False
+B,native,primary-0203,1,4,4-2-0-0-8,1,0,0,1,0,0, bip. nix. rav. Answer,False
+B,native,primary-0203,2,4,4-2-0-0-8,1,1,1,0,1,0, bip. nix. rav. Answer,False
+B,native,primary-0203,3,4,4-2-0-0-8,1,0,0,1,0,0, bip. nix. rav. Answer,False
+B,native,primary-0700,0,4,4-3-1-0-5,1,0,0,1,0,0, dep. dum. zov. Answer,True
+B,native,primary-0700,1,4,4-3-1-0-5,1,1,1,0,1,0, dep. dum. zov. Answer,True
+B,native,primary-0700,2,4,4-3-1-0-5,1,0,0,1,0,0, dep. dum. zov. Answer,True
+B,native,primary-0700,3,4,4-3-1-0-5,1,1,1,0,1,0, dep. dum. zov. Answer,True
+B,native,primary-0240,0,2,2-1-0-0-5,1,1,1,0,1,0, fep. Answer,True
+B,native,primary-0240,1,2,2-1-0-0-5,1,0,0,1,0,0, fep. Answer,True
+B,native,primary-0240,2,2,2-1-0-0-5,1,1,1,0,1,0, fep. Answer,True
+B,native,primary-0240,3,2,2-1-0-0-5,1,0,0,1,0,0, fep. Answer,True
+B,native,primary-0908,0,3,3-0-1-1-7,1,0,0,1,0,0, vex. pox. Answer,True
+B,native,primary-0908,1,3,3-0-1-1-7,1,1,1,0,1,0, vex. pox. Answer,True
+B,native,primary-0908,2,3,3-0-1-1-7,1,0,0,1,0,0, vex. pox. Answer,True
+B,native,primary-0908,3,3,3-0-1-1-7,1,1,1,0,1,0, vex. pox. Answer,True
+B,native,primary-0296,0,3,3-1-0-0-7,1,0,0,0,0,0, zab. nev. mem. bek. duk. vem. riv. Answer,True
+B,native,primary-0296,1,3,3-1-0-0-7,1,0,0,0,1,0, zab. nev. mem. bek. duk. vem. riv. Answer,True
+B,native,primary-0296,2,3,3-1-0-0-7,1,0,0,0,0,0, zab. nev. mem. bek. duk. vem. riv. Answer,True
+B,native,primary-0296,3,3,3-1-0-0-7,1,0,0,0,1,0, zab. nev. mem. bek. duk. vem. riv. Answer,True
+B,native,primary-0684,0,2,2-0-0-1-5,1,1,1,0,1,0, zox. Answer,False
+B,native,primary-0684,1,2,2-0-0-1-5,1,0,0,1,0,0, zox. Answer,False
+B,native,primary-0684,2,2,2-0-0-1-5,1,1,1,0,1,0, zox. Answer,False
+B,native,primary-0684,3,2,2-0-0-1-5,1,0,0,1,0,0, zox. Answer,False
+B,block,primary-0503,0,4,4-1-0-1-8,1,0,0,1,0,0, zob. mik. mum. Answer,False
+B,block,primary-0503,1,4,4-1-0-1-8,1,1,1,0,1,0, zob. mik. mum. Answer,False
+B,block,primary-0503,2,4,4-1-0-1-8,1,0,0,1,0,0, zob. mik. mum. Answer,False
+B,block,primary-0503,3,4,4-1-0-1-8,1,1,1,0,1,0, zob. mik. mum. Answer,False
+B,block,primary-0385,0,2,2-0-0-0-6,1,0,0,1,0,0, vab. Answer,False
+B,block,primary-0385,1,2,2-0-0-0-6,1,1,1,0,1,0, vab. Answer,False
+B,block,primary-0385,2,2,2-0-0-0-6,1,0,0,1,0,0, vab. Answer,False
+B,block,primary-0385,3,2,2-0-0-0-6,1,1,1,0,1,0, vab. Answer,False
+B,block,primary-0476,0,3,3-0-1-1-7,1,1,1,0,1,0, max. tuv. Answer,True
+B,block,primary-0476,1,3,3-0-1-1-7,1,0,0,1,0,0, max. tuv. Answer,True
+B,block,primary-0476,2,3,3-0-1-1-7,1,0,0,1,0,0, sam. map. Answer,False
+B,block,primary-0476,3,3,3-0-1-1-7,1,1,1,0,1,0, sam. map. Answer,False
+B,block,primary-0488,0,3,3-0-2-0-7,1,1,1,0,1,0, dik. fex. Answer,False
+B,block,primary-0488,1,3,3-0-2-0-7,1,0,0,1,0,0, dik. fex. Answer,False
+B,block,primary-0488,2,3,3-0-2-0-7,1,1,1,0,1,0, dik. fex. Answer,False
+B,block,primary-0488,3,3,3-0-2-0-7,1,0,0,1,0,0, dik. fex. Answer,False
+B,block,primary-0606,0,2,2-0-1-0-7,1,0,0,1,0,0, suv. Answer,False
+B,block,primary-0606,1,2,2-0-1-0-7,1,1,1,0,1,0, suv. Answer,False
+B,block,primary-0606,2,2,2-0-1-0-7,1,0,0,1,0,0, suv. Answer,False
+B,block,primary-0606,3,2,2-0-1-0-7,1,1,1,0,1,0, suv. Answer,False
+B,block,primary-0108,0,2,2-0-0-1-5,1,1,1,0,1,0, lub. Answer,False
+B,block,primary-0108,1,2,2-0-0-1-5,1,1,1,0,1,0, rex. Answer,True
+B,block,primary-0108,2,2,2-0-0-1-5,1,0,0,1,0,0, rex. Answer,True
+B,block,primary-0108,3,2,2-0-0-1-5,1,1,1,0,1,0, rex. Answer,True
+B,block,primary-0252,0,2,2-1-0-1-5,1,1,1,0,1,0, bim. Answer,False
+B,block,primary-0252,1,2,2-1-0-1-5,1,0,0,1,0,0, bim. Answer,False
+B,block,primary-0252,2,2,2-1-0-1-5,1,1,1,0,1,0, bim. Answer,False
+B,block,primary-0252,3,2,2-1-0-1-5,1,0,0,1,0,0, bim. Answer,False
+B,block,primary-0164,0,3,3-2-0-1-7,1,1,1,0,1,0, lok. bux. Answer,False
+B,block,primary-0164,1,3,3-2-0-1-7,1,0,0,1,0,0, lok. bux. Answer,False
+B,block,primary-0164,2,3,3-2-0-1-7,1,1,1,0,1,0, lok. bux. Answer,False
+B,block,primary-0164,3,3,3-2-0-1-7,1,0,0,1,0,0, lok. bux. Answer,False
+B,block,primary-0059,0,4,4-0-2-0-8,1,0,0,1,0,0, fuk. tem. tip. Answer,False
+B,block,primary-0059,1,4,4-0-2-0-8,1,1,1,0,1,0, fuk. tem. tip. Answer,False
+B,block,primary-0059,2,4,4-0-2-0-8,1,0,0,1,0,0, fuk. tem. tip. Answer,False
+B,block,primary-0059,3,4,4-0-2-0-8,1,1,1,0,1,0, fuk. tem. tip. Answer,False
+B,block,primary-0250,0,4,4-2-2-0-7,1,1,1,0,1,0, suk. bix. tim. Answer,False
+B,block,primary-0250,1,4,4-2-2-0-7,1,0,0,1,0,0, suk. bix. tim. Answer,False
+B,block,primary-0250,2,4,4-2-2-0-7,1,1,1,0,1,0, suk. bix. tim. Answer,False
+B,block,primary-0250,3,4,4-2-2-0-7,1,0,0,1,0,0, suk. bix. tim. Answer,False
+B,block,primary-0942,0,2,2-1-1-0-7,1,0,0,1,0,0, dep. Answer,False
+B,block,primary-0942,1,2,2-1-1-0-7,1,1,1,0,1,0, dep. Answer,False
+B,block,primary-0942,2,2,2-1-1-0-7,1,0,0,1,0,0, dep. Answer,False
+B,block,primary-0942,3,2,2-1-1-0-7,1,1,1,0,1,0, dep. Answer,False
+B,block,primary-0523,0,2,2-0-1-1-8,1,0,0,1,0,0, lux. Answer,True
+B,block,primary-0523,1,2,2-0-1-1-8,1,1,1,0,1,0, lux. Answer,True
+B,block,primary-0523,2,2,2-0-1-1-8,1,0,0,1,0,0, lux. Answer,True
+B,block,primary-0523,3,2,2-0-1-1-8,1,1,1,0,1,0, lux. Answer,True
+B,block,primary-0165,0,3,3-2-0-1-8,1,0,0,1,0,0, lub. zuk. Answer,True
+B,block,primary-0165,1,3,3-2-0-1-8,1,1,1,0,1,0, lub. zuk. Answer,True
+B,block,primary-0165,2,3,3-2-0-1-8,1,1,1,0,1,0, rox. sum. Answer,False
+B,block,primary-0165,3,3,3-2-0-1-8,1,0,0,1,0,0, rox. sum. Answer,False
+B,block,primary-0983,0,4,4-2-0-1-8,1,0,0,1,0,0, rev. rek. vib. Answer,True
+B,block,primary-0983,1,4,4-2-0-1-8,1,1,1,0,1,0, rev. rek. vib. Answer,True
+B,block,primary-0983,2,4,4-2-0-1-8,1,0,0,1,0,0, rev. rek. vib. Answer,True
+B,block,primary-0983,3,4,4-2-0-1-8,1,1,1,0,1,0, rev. rek. vib. Answer,True
+B,block,primary-0878,0,3,3-0-0-1-5,1,1,1,0,1,0, fiv. mib. Answer,False
+B,block,primary-0878,1,3,3-0-0-1-5,1,0,0,1,0,0, fiv. mib. Answer,False
+B,block,primary-0878,2,3,3-0-0-1-5,1,1,1,0,1,0, fiv. mib. Answer,False
+B,block,primary-0878,3,3,3-0-0-1-5,1,0,0,1,0,0, fiv. mib. Answer,False
+B,block,primary-0281,0,4,4-2-3-1-6,1,1,1,0,1,0, rak. dep. dam. Answer,True
+B,block,primary-0281,1,4,4-2-3-1-6,1,0,0,1,0,0, rak. dep. dam. Answer,True
+B,block,primary-0281,2,4,4-2-3-1-6,1,1,1,0,1,0, rak. dep. dam. Answer,True
+B,block,primary-0281,3,4,4-2-3-1-6,1,0,0,1,0,0, rak. dep. dam. Answer,True
+B,block,primary-0618,0,2,2-0-1-1-7,1,1,1,0,1,0, teb. Answer,False
+B,block,primary-0618,1,2,2-0-1-1-7,1,0,0,1,0,0, teb. Answer,False
+B,block,primary-0618,2,2,2-0-1-1-7,1,1,1,0,1,0, teb. Answer,False
+B,block,primary-0618,3,2,2-0-1-1-7,1,0,0,1,0,0, teb. Answer,False
+B,block,primary-0928,0,4,4-1-2-1-5,1,0,0,1,0,0, vek. bex. pup. Answer,False
+B,block,primary-0928,1,4,4-1-2-1-5,1,1,1,0,1,0, vek. bex. pup. Answer,False
+B,block,primary-0928,2,4,4-1-2-1-5,1,1,1,0,1,0, mux. nep. sep. Answer,True
+B,block,primary-0928,3,4,4-1-2-1-5,1,1,1,0,1,0, vek. bex. pup. Answer,False
+B,block,primary-0879,0,3,3-0-0-1-6,1,1,1,0,1,0, tap. dop. Answer,True
+B,block,primary-0879,1,3,3-0-0-1-6,1,0,0,1,0,0, tap. dop. Answer,True
+B,block,primary-0879,2,3,3-0-0-1-6,1,1,1,0,1,0, tap. dop. Answer,True
+B,block,primary-0879,3,3,3-0-0-1-6,1,0,0,1,0,0, tap. dop. Answer,True
+B,block,primary-0391,0,2,2-0-0-0-8,1,1,1,0,1,0, sex. Answer,False
+B,block,primary-0391,1,2,2-0-0-0-8,1,0,0,1,0,0, sex. Answer,False
+B,block,primary-0391,2,2,2-0-0-0-8,1,1,1,0,1,0, sex. Answer,False
+B,block,primary-0391,3,2,2-0-0-0-8,1,0,0,1,0,0, sex. Answer,False
+B,block,primary-0183,0,3,3-2-1-1-6,1,0,0,1,0,0, mik. lab. Answer,False
+B,block,primary-0183,1,3,3-2-1-1-6,1,1,1,0,1,0, mik. lab. Answer,False
+B,block,primary-0183,2,3,3-2-1-1-6,1,0,0,1,0,0, mik. lab. Answer,False
+B,block,primary-0183,3,3,3-2-1-1-6,1,1,1,0,1,0, mik. lab. Answer,False
+B,block,primary-0062,0,3,3-0-2-1-5,1,1,1,0,1,0, pib. tav. Answer,False
+B,block,primary-0062,1,3,3-0-2-1-5,1,0,0,1,0,0, pib. tav. Answer,False
+B,block,primary-0062,2,3,3-0-2-1-5,1,1,1,0,1,0, pib. tav. Answer,False
+B,block,primary-0062,3,3,3-0-2-1-5,1,0,0,1,0,0, pib. tav. Answer,False
+B,block,primary-0660,0,2,2-1-1-1-5,1,1,1,0,1,0, fak. Answer,True
+B,block,primary-0660,1,2,2-1-1-1-5,1,0,0,1,0,0, fak. Answer,True
+B,block,primary-0660,2,2,2-1-1-1-5,1,1,1,0,1,0, fak. Answer,True
+B,block,primary-0660,3,2,2-1-1-1-5,1,0,0,1,0,0, fak. Answer,True
+B,block,primary-0169,0,2,2-1-1-0-6,1,0,0,1,0,0, fik. Answer,True
+B,block,primary-0169,1,2,2-1-1-0-6,1,0,0,1,0,0, mok. Answer,False
+B,block,primary-0169,2,2,2-1-1-0-6,1,0,0,1,0,0, fik. Answer,True
+B,block,primary-0169,3,2,2-1-1-0-6,1,1,1,0,1,0, fik. Answer,True
+B,block,primary-0814,0,4,4-0-1-1-7,1,1,1,0,1,0, bux. rum. nip. Answer,False
+B,block,primary-0814,1,4,4-0-1-1-7,1,0,0,1,0,0, bux. rum. nip. Answer,False
+B,block,primary-0814,2,4,4-0-1-1-7,1,0,0,1,0,0, nok. zum. sok. Answer,True
+B,block,primary-0814,3,4,4-0-1-1-7,1,1,1,0,1,0, nok. zum. sok. Answer,True
+B,block,primary-0727,0,2,2-1-0-0-8,1,1,1,0,1,0, rap. Answer,False
+B,block,primary-0727,1,2,2-1-0-0-8,1,0,0,1,0,0, rap. Answer,False
+B,block,primary-0727,2,2,2-1-0-0-8,1,1,1,0,1,0, rap. Answer,False
+B,block,primary-0727,3,2,2-1-0-0-8,1,0,0,1,0,0, rap. Answer,False
+B,block,primary-0622,0,4,4-2-1-1-7,1,0,0,1,0,0, zam. zuv. dam. Answer,False
+B,block,primary-0622,1,4,4-2-1-1-7,1,1,1,0,1,0, zam. zuv. dam. Answer,False
+B,block,primary-0622,2,4,4-2-1-1-7,1,0,0,1,0,0, zam. zuv. dam. Answer,False
+B,block,primary-0622,3,4,4-2-1-1-7,1,1,1,0,1,0, zam. zuv. dam. Answer,False
+B,block,primary-0213,0,3,3-2-2-1-8,1,0,0,1,0,0, tax. fiv. Answer,False
+B,block,primary-0213,1,3,3-2-2-1-8,1,1,1,0,1,0, tax. fiv. Answer,False
+B,block,primary-0213,2,3,3-2-2-1-8,1,0,0,1,0,0, tax. fiv. Answer,False
+B,block,primary-0213,3,3,3-2-2-1-8,1,1,1,0,1,0, tax. fiv. Answer,False
+B,block,primary-0583,0,2,2-0-0-0-8,1,0,0,1,0,0, vax. Answer,False
+B,block,primary-0583,1,2,2-0-0-0-8,1,1,1,0,1,0, vax. Answer,False
+B,block,primary-0583,2,2,2-0-0-0-8,1,0,0,1,0,0, vax. Answer,False
+B,block,primary-0583,3,2,2-0-0-0-8,1,1,1,0,1,0, vax. Answer,False
+B,block,primary-0893,0,4,4-1-1-0-6,1,1,1,0,1,0, zob. zam. zip. Answer,True
+B,block,primary-0893,1,4,4-1-1-0-6,1,0,0,1,0,0, zob. zam. zip. Answer,True
+B,block,primary-0893,2,4,4-1-1-0-6,1,1,1,0,1,0, zob. zam. zip. Answer,True
+B,block,primary-0893,3,4,4-1-1-0-6,1,0,0,1,0,0, zob. zam. zip. Answer,True
+B,block,primary-0937,0,2,2-1-1-0-6,1,1,1,0,1,0, dix. Answer,True
+B,block,primary-0937,1,2,2-1-1-0-6,1,0,0,1,0,0, dix. Answer,True
+B,block,primary-0937,2,2,2-1-1-0-6,1,0,0,1,0,0, rex. Answer,False
+B,block,primary-0937,3,2,2-1-1-0-6,1,1,1,0,1,0, rex. Answer,False
+B,block,primary-0186,0,2,2-1-1-1-7,1,0,0,1,0,0, six. Answer,True
+B,block,primary-0186,1,2,2-1-1-1-7,1,1,1,0,1,0, six. Answer,True
+B,block,primary-0186,2,2,2-1-1-1-7,1,0,0,1,0,0, six. Answer,True
+B,block,primary-0186,3,2,2-1-1-1-7,1,1,1,0,1,0, six. Answer,True
+B,block,primary-0620,0,3,3-2-1-1-7,1,0,0,1,0,0, fek. meb. Answer,True
+B,block,primary-0620,1,3,3-2-1-1-7,1,1,1,0,1,0, fek. meb. Answer,True
+B,block,primary-0620,2,3,3-2-1-1-7,1,0,0,1,0,0, fek. meb. Answer,True
+B,block,primary-0620,3,3,3-2-1-1-7,1,1,1,0,1,0, fek. meb. Answer,True
+B,block,primary-0217,0,2,2-0-1-0-6,1,0,0,1,0,0, nem. Answer,True
+B,block,primary-0217,1,2,2-0-1-0-6,1,1,1,0,1,0, nem. Answer,True
+B,block,primary-0217,2,2,2-0-1-0-6,1,0,0,1,0,0, nem. Answer,True
+B,block,primary-0217,3,2,2-0-1-0-6,1,1,1,0,1,0, nem. Answer,True
+B,block,primary-0656,0,3,3-0-0-0-7,1,0,0,1,0,0, dum. vax. Answer,True
+B,block,primary-0656,1,3,3-0-0-0-7,1,1,1,0,1,0, dum. vax. Answer,True
+B,block,primary-0656,2,3,3-0-0-0-7,1,0,0,1,0,0, dum. vax. Answer,True
+B,block,primary-0656,3,3,3-0-0-0-7,1,1,1,0,1,0, dum. vax. Answer,True
+B,block,primary-0799,0,2,2-0-1-0-8,1,1,1,0,1,0, nux. Answer,True
+B,block,primary-0799,1,2,2-0-1-0-8,1,0,0,1,0,0, nux. Answer,True
+B,block,primary-0799,2,2,2-0-1-0-8,1,1,1,0,1,0, nux. Answer,True
+B,block,primary-0799,3,2,2-0-1-0-8,1,0,0,1,0,0, nux. Answer,True
+B,block,primary-0958,0,4,4-1-3-1-7,1,0,0,1,0,0, mob. dok. vip. Answer,True
+B,block,primary-0958,1,4,4-1-3-1-7,1,1,1,0,1,0, mob. dok. vip. Answer,True
+B,block,primary-0958,2,4,4-1-3-1-7,1,0,0,1,0,0, mob. dok. vip. Answer,True
+B,block,primary-0958,3,4,4-1-3-1-7,1,1,1,0,1,0, mob. dok. vip. Answer,True
+B,block,primary-0803,0,4,4-0-1-0-8,1,1,1,0,1,0, nik. bav. dav. Answer,False
+B,block,primary-0803,1,4,4-0-1-0-8,1,0,0,1,0,0, nik. bav. dav. Answer,False
+B,block,primary-0803,2,4,4-0-1-0-8,1,1,1,0,1,0, nik. bav. dav. Answer,False
+B,block,primary-0803,3,4,4-0-1-0-8,1,0,0,1,0,0, nik. bav. dav. Answer,False
+B,block,primary-0920,0,3,3-0-2-0-7,1,0,0,1,0,0, rom. siv. Answer,True
+B,block,primary-0920,1,3,3-0-2-0-7,1,1,1,0,1,0, rom. siv. Answer,True
+B,block,primary-0920,2,3,3-0-2-0-7,1,0,0,1,0,0, rom. siv. Answer,True
+B,block,primary-0920,3,3,3-0-2-0-7,1,1,1,0,1,0, rom. siv. Answer,True
+B,block,primary-0178,0,4,4-1-3-0-7,1,0,0,0,0,0, rek. riv. Answer,True
+B,block,primary-0178,1,4,4-1-3-0-7,1,1,0,0,1,0, rek. riv. Answer,True
+B,block,primary-0178,2,4,4-1-3-0-7,1,1,1,0,1,0, miv. lav. lov. Answer,False
+B,block,primary-0178,3,4,4-1-3-0-7,1,0,0,1,0,0, miv. lav. lov. Answer,False
+B,block,primary-0243,0,3,3-0-1-0-6,1,0,0,1,0,0, vum. nem. Answer,False
+B,block,primary-0243,1,3,3-0-1-0-6,1,1,1,0,1,0, vum. nem. Answer,False
+B,block,primary-0243,2,3,3-0-1-0-6,1,0,0,1,0,0, vum. nem. Answer,False
+B,block,primary-0243,3,3,3-0-1-0-6,1,1,1,0,1,0, vum. nem. Answer,False
+B,block,primary-0305,0,4,4-3-0-1-6,1,0,0,1,0,0, zep. tov. bex. Answer,True
+B,block,primary-0305,1,4,4-3-0-1-6,1,1,1,0,1,0, zep. tov. bex. Answer,True
+B,block,primary-0305,2,4,4-3-0-1-6,1,0,0,1,0,0, zep. tov. bex. Answer,True
+B,block,primary-0305,3,4,4-3-0-1-6,1,1,1,0,1,0, zep. tov. bex. Answer,True
+B,block,primary-0611,0,4,4-2-1-0-8,1,0,0,1,0,0, sim. nab. pax. Answer,True
+B,block,primary-0611,1,4,4-2-1-0-8,1,1,1,0,1,0, sim. nab. pax. Answer,True
+B,block,primary-0611,2,4,4-2-1-0-8,1,1,1,0,1,0, mom. rev. nov. Answer,False
+B,block,primary-0611,3,4,4-2-1-0-8,1,0,0,1,0,0, mom. rev. nov. Answer,False
+B,block,primary-0696,0,2,2-0-1-0-5,1,0,0,1,0,0, pum. Answer,True
+B,block,primary-0696,1,2,2-0-1-0-5,1,1,1,0,1,0, pum. Answer,True
+B,block,primary-0696,2,2,2-0-1-0-5,1,1,1,0,1,0, vix. Answer,False
+B,block,primary-0696,3,2,2-0-1-0-5,1,1,1,0,1,0, pum. Answer,True
+B,block,primary-0835,0,2,2-1-0-1-8,1,0,0,1,0,0, seb. Answer,False
+B,block,primary-0835,1,2,2-1-0-1-8,1,1,1,0,1,0, seb. Answer,False
+B,block,primary-0835,2,2,2-1-0-1-8,1,0,0,1,0,0, seb. Answer,False
+B,block,primary-0835,3,2,2-1-0-1-8,1,1,1,0,1,0, seb. Answer,False
+B,block,primary-0229,0,2,2-0-1-1-6,1,0,0,1,0,0, bip. Answer,True
+B,block,primary-0229,1,2,2-0-1-1-6,1,1,1,0,1,0, bip. Answer,True
+B,block,primary-0229,2,2,2-0-1-1-6,1,0,0,1,0,0, bip. Answer,True
+B,block,primary-0229,3,2,2-0-1-1-6,1,1,1,0,1,0, bip. Answer,True
+B,block,primary-0731,0,4,4-3-2-0-8,1,0,0,1,0,0, nob. zip. tav. Answer,False
+B,block,primary-0731,1,4,4-3-2-0-8,1,1,1,0,1,0, nob. zip. tav. Answer,False
+B,block,primary-0731,2,4,4-3-2-0-8,1,1,1,0,1,0, nab. nok. meb. Answer,True
+B,block,primary-0731,3,4,4-3-2-0-8,1,0,0,1,0,0, nab. nok. meb. Answer,True
+B,block,primary-0995,0,4,4-2-1-0-8,1,1,1,0,1,0, tov. lop. pik. Answer,True
+B,block,primary-0995,1,4,4-2-1-0-8,1,0,0,1,0,0, tov. lop. pik. Answer,True
+B,block,primary-0995,2,4,4-2-1-0-8,1,1,1,0,1,0, tov. lop. pik. Answer,True
+B,block,primary-0995,3,4,4-2-1-0-8,1,0,0,1,0,0, tov. lop. pik. Answer,True
+B,block,primary-0790,0,4,4-0-0-1-7,1,0,0,1,0,0, rev. lex. pep. Answer,False
+B,block,primary-0790,1,4,4-0-0-1-7,1,1,1,0,1,0, rev. lex. pep. Answer,False
+B,block,primary-0790,2,4,4-0-0-1-7,1,1,1,0,1,0, bev. tim. dax. Answer,True
+B,block,primary-0790,3,4,4-0-0-1-7,1,0,0,1,0,0, bev. tim. dax. Answer,True
+B,block,primary-0117,0,3,3-1-1-1-8,1,1,1,0,1,0, dop. zak. Answer,True
+B,block,primary-0117,1,3,3-1-1-1-8,1,0,0,1,0,0, dop. zak. Answer,True
+B,block,primary-0117,2,3,3-1-1-1-8,1,1,1,0,1,0, dop. zak. Answer,True
+B,block,primary-0117,3,3,3-1-1-1-8,1,0,0,1,0,0, dop. zak. Answer,True
+B,block,primary-0923,0,4,4-1-2-0-8,1,0,0,1,0,0, piv. dum. pop. Answer,True
+B,block,primary-0923,1,4,4-1-2-0-8,1,1,1,0,1,0, piv. dum. pop. Answer,True
+B,block,primary-0923,2,4,4-1-2-0-8,1,1,1,0,1,0, fem. vak. tax. Answer,False
+B,block,primary-0923,3,4,4-1-2-0-8,1,1,1,0,1,0, piv. dum. pop. Answer,True
+B,block,primary-0647,0,4,4-2-2-1-8,1,0,0,1,0,0, dab. zap. vap. Answer,False
+B,block,primary-0647,1,4,4-2-2-1-8,1,1,1,0,1,0, dab. zap. vap. Answer,False
+B,block,primary-0647,2,4,4-2-2-1-8,1,0,0,1,0,0, dab. zap. vap. Answer,False
+B,block,primary-0647,3,4,4-2-2-1-8,1,1,1,0,1,0, dab. zap. vap. Answer,False
+B,block,primary-0510,0,2,2-0-1-0-7,1,1,1,0,1,0, bap. Answer,False
+B,block,primary-0510,1,2,2-0-1-0-7,1,0,0,1,0,0, bap. Answer,False
+B,block,primary-0510,2,2,2-0-1-0-7,1,1,1,0,1,0, bap. Answer,False
+B,block,primary-0510,3,2,2-0-1-0-7,1,0,0,1,0,0, bap. Answer,False
+B,block,primary-0524,0,3,3-1-0-1-7,1,0,0,1,0,0, liv. fix. Answer,False
+B,block,primary-0524,1,3,3-1-0-1-7,1,1,1,0,1,0, liv. fix. Answer,False
+B,block,primary-0524,2,3,3-1-0-1-7,1,0,0,1,0,0, liv. fix. Answer,False
+B,block,primary-0524,3,3,3-1-0-1-7,1,1,1,0,1,0, liv. fix. Answer,False
+B,block,primary-0267,0,3,3-0-2-0-6,1,1,1,0,1,0, bop. lov. Answer,False
+B,block,primary-0267,1,3,3-0-2-0-6,1,0,0,1,0,0, bop. lov. Answer,False
+B,block,primary-0267,2,3,3-0-2-0-6,1,1,1,0,1,0, bop. lov. Answer,False
+B,block,primary-0267,3,3,3-0-2-0-6,1,0,0,1,0,0, bop. lov. Answer,False
+B,block,primary-0413,0,4,4-0-1-0-6,1,0,0,1,0,0, vav. sim. pix. Answer,False
+B,block,primary-0413,1,4,4-0-1-0-6,1,1,1,0,1,0, vav. sim. pix. Answer,False
+B,block,primary-0413,2,4,4-0-1-0-6,1,0,0,1,0,0, vav. sim. pix. Answer,False
+B,block,primary-0413,3,4,4-0-1-0-6,1,1,1,0,1,0, vav. sim. pix. Answer,False
+B,block,primary-0746,0,3,3-1-1-0-5,1,0,0,1,0,0, vux. mam. Answer,True
+B,block,primary-0746,1,3,3-1-1-0-5,1,1,1,0,1,0, vux. mam. Answer,True
+B,block,primary-0746,2,3,3-1-1-0-5,1,0,0,1,0,0, vux. mam. Answer,True
+B,block,primary-0746,3,3,3-1-1-0-5,1,1,1,0,1,0, vux. mam. Answer,True
+B,block,primary-0732,0,2,2-1-0-1-5,1,0,0,1,0,0, fok. Answer,False
+B,block,primary-0732,1,2,2-1-0-1-5,1,1,1,0,1,0, fok. Answer,False
+B,block,primary-0732,2,2,2-1-0-1-5,1,0,0,1,0,0, fok. Answer,False
+B,block,primary-0732,3,2,2-1-0-1-5,1,1,1,0,1,0, fok. Answer,False
+B,block,primary-0203,0,4,4-2-0-0-8,1,1,1,0,1,0, bip. nix. rav. Answer,False
+B,block,primary-0203,1,4,4-2-0-0-8,1,0,0,1,0,0, bip. nix. rav. Answer,False
+B,block,primary-0203,2,4,4-2-0-0-8,1,1,1,0,1,0, bip. nix. rav. Answer,False
+B,block,primary-0203,3,4,4-2-0-0-8,1,0,0,1,0,0, bip. nix. rav. Answer,False
+B,block,primary-0700,0,4,4-3-1-0-5,1,0,0,1,0,0, dep. dum. zov. Answer,True
+B,block,primary-0700,1,4,4-3-1-0-5,1,1,1,0,1,0, dep. dum. zov. Answer,True
+B,block,primary-0700,2,4,4-3-1-0-5,1,0,0,1,0,0, dep. dum. zov. Answer,True
+B,block,primary-0700,3,4,4-3-1-0-5,1,1,1,0,1,0, dep. dum. zov. Answer,True
+B,block,primary-0240,0,2,2-1-0-0-5,1,1,1,0,1,0, fep. Answer,True
+B,block,primary-0240,1,2,2-1-0-0-5,1,0,0,1,0,0, fep. Answer,True
+B,block,primary-0240,2,2,2-1-0-0-5,1,1,1,0,1,0, fep. Answer,True
+B,block,primary-0240,3,2,2-1-0-0-5,1,0,0,1,0,0, fep. Answer,True
+B,block,primary-0908,0,3,3-0-1-1-7,1,0,0,1,0,0, vex. pox. Answer,True
+B,block,primary-0908,1,3,3-0-1-1-7,1,1,1,0,1,0, vex. pox. Answer,True
+B,block,primary-0908,2,3,3-0-1-1-7,1,0,0,1,0,0, vex. pox. Answer,True
+B,block,primary-0908,3,3,3-0-1-1-7,1,1,1,0,1,0, vex. pox. Answer,True
+B,block,primary-0296,0,3,3-1-0-0-7,1,0,0,0,0,0, zab. nev. mem. bek. duk. vem. riv. Answer,True
+B,block,primary-0296,1,3,3-1-0-0-7,1,0,0,0,1,0, zab. nev. mem. bek. duk. vem. riv. Answer,True
+B,block,primary-0296,2,3,3-1-0-0-7,1,0,0,0,0,0, zab. nev. mem. bek. duk. vem. riv. Answer,True
+B,block,primary-0296,3,3,3-1-0-0-7,1,0,0,0,1,0, zab. nev. mem. bek. duk. vem. riv. Answer,True
+B,block,primary-0684,0,2,2-0-0-1-5,1,1,1,0,1,0, zox. Answer,False
+B,block,primary-0684,1,2,2-0-0-1-5,1,0,0,1,0,0, zox. Answer,False
+B,block,primary-0684,2,2,2-0-0-1-5,1,1,1,0,1,0, zox. Answer,False
+B,block,primary-0684,3,2,2-0-0-1-5,1,0,0,1,0,0, zox. Answer,False
+B,first,primary-0503,0,4,4-1-0-1-8,1,0,0,0,1,0, ram. mep. zap. bub. Answer,True
+B,first,primary-0503,1,4,4-1-0-1-8,1,0,0,0,1,0, bop. zob. mik. mum. Answer,False
+B,first,primary-0503,2,4,4-1-0-1-8,1,0,0,0,1,0, ram. mep. zap. bub. Answer,True
+B,first,primary-0503,3,4,4-1-0-1-8,1,0,0,0,1,0, bop. zob. mik. mum. Answer,False
+B,first,primary-0385,0,2,2-0-0-0-6,1,0,0,0,1,0, nem. rip. Answer,True
+B,first,primary-0385,1,2,2-0-0-0-6,1,0,0,0,1,0, mom. vab. Answer,False
+B,first,primary-0385,2,2,2-0-0-0-6,1,0,0,0,1,0, nem. rip. Answer,True
+B,first,primary-0385,3,2,2-0-0-0-6,1,0,0,0,1,0, mom. vab. Answer,False
+B,first,primary-0476,0,3,3-0-1-1-7,1,0,0,0,1,0, fux. max. tuv. Answer,True
+B,first,primary-0476,1,3,3-0-1-1-7,1,0,0,0,1,0, ruv. sam. map. Answer,False
+B,first,primary-0476,2,3,3-0-1-1-7,1,0,0,0,1,0, fux. max. tuv. Answer,True
+B,first,primary-0476,3,3,3-0-1-1-7,1,0,0,0,1,0, ruv. sam. map. Answer,False
+B,first,primary-0488,0,3,3-0-2-0-7,1,0,0,0,1,0, suv. dik. fex. Answer,False
+B,first,primary-0488,1,3,3-0-2-0-7,1,0,0,0,1,0, rax. tiv. deb. Answer,True
+B,first,primary-0488,2,3,3-0-2-0-7,1,0,0,0,1,0, suv. dik. fex. Answer,False
+B,first,primary-0488,3,3,3-0-2-0-7,1,0,0,0,1,0, rax. tiv. deb. Answer,True
+B,first,primary-0606,0,2,2-0-1-0-7,1,0,0,0,1,0, sik. tep. Answer,True
+B,first,primary-0606,1,2,2-0-1-0-7,1,0,0,0,1,0, dom. suv. Answer,False
+B,first,primary-0606,2,2,2-0-1-0-7,1,0,0,0,1,0, sik. tep. Answer,True
+B,first,primary-0606,3,2,2-0-1-0-7,1,0,0,0,1,0, dom. suv. Answer,False
+B,first,primary-0108,0,2,2-0-0-1-5,1,0,0,0,1,0, fap. lub. Answer,False
+B,first,primary-0108,1,2,2-0-0-1-5,1,0,0,0,1,0, dix. rex. Answer,True
+B,first,primary-0108,2,2,2-0-0-1-5,1,0,0,0,1,0, fap. lub. Answer,False
+B,first,primary-0108,3,2,2-0-0-1-5,1,0,0,0,1,0, dix. rex. Answer,True
+B,first,primary-0252,0,2,2-1-0-1-5,1,0,0,0,1,0, tak. bim. Answer,False
+B,first,primary-0252,1,2,2-1-0-1-5,1,0,0,0,1,0, vim. ruv. Answer,True
+B,first,primary-0252,2,2,2-1-0-1-5,1,0,0,0,1,0, tak. bim. Answer,False
+B,first,primary-0252,3,2,2-1-0-1-5,1,0,0,0,1,0, vim. ruv. Answer,True
+B,first,primary-0164,0,3,3-2-0-1-7,1,0,0,0,1,0, dux. lok. bux. Answer,False
+B,first,primary-0164,1,3,3-2-0-1-7,1,0,0,0,1,0, deb. vax. rep. Answer,True
+B,first,primary-0164,2,3,3-2-0-1-7,1,0,0,0,1,0, dux. lok. bux. Answer,False
+B,first,primary-0164,3,3,3-2-0-1-7,1,0,0,0,1,0, deb. vax. rep. Answer,True
+B,first,primary-0059,0,4,4-0-2-0-8,1,0,0,0,0,1, nop. neb. pev. dov. nev. fob. lum. dik. nop. neb. pev. dov,
+B,first,primary-0059,1,4,4-0-2-0-8,1,0,0,0,1,0, sax. fuk. tem. tip. Answer,False
+B,first,primary-0059,2,4,4-0-2-0-8,1,0,0,0,0,1, nop. neb. pev. dov. nev. fob. lum. dik. nop. neb. pev. dov,
+B,first,primary-0059,3,4,4-0-2-0-8,1,0,0,0,1,0, sax. fuk. tem. tip. Answer,False
+B,first,primary-0250,0,4,4-2-2-0-7,1,0,0,0,1,0, mik. suk. bix. tim. Answer,False
+B,first,primary-0250,1,4,4-2-2-0-7,1,0,0,0,1,0, peb. meb. zik. vuv. Answer,True
+B,first,primary-0250,2,4,4-2-2-0-7,1,0,0,0,1,0, mik. suk. bix. tim. Answer,False
+B,first,primary-0250,3,4,4-2-2-0-7,1,0,0,0,1,0, peb. meb. zik. vuv. Answer,True
+B,first,primary-0942,0,2,2-1-1-0-7,1,0,0,0,1,0, leb. fik. Answer,True
+B,first,primary-0942,1,2,2-1-1-0-7,1,0,0,0,1,0, lim. dep. Answer,False
+B,first,primary-0942,2,2,2-1-1-0-7,1,0,0,0,1,0, leb. fik. Answer,True
+B,first,primary-0942,3,2,2-1-1-0-7,1,0,0,0,1,0, lim. dep. Answer,False
+B,first,primary-0523,0,2,2-0-1-1-8,1,0,0,0,0,0, lub. beb. sov. fik. sak. dix. vom. pup. rox.... Answer,True
+B,first,primary-0523,1,2,2-0-1-1-8,1,0,0,0,1,0, tom. lux. Answer,True
+B,first,primary-0523,2,2,2-0-1-1-8,1,0,0,0,0,0, lub. beb. sov. fik. sak. dix. vom. pup. rox.... Answer,True
+B,first,primary-0523,3,2,2-0-1-1-8,1,0,0,0,1,0, tom. lux. Answer,True
+B,first,primary-0165,0,3,3-2-0-1-8,1,0,0,0,1,0, deb. rox. sum. Answer,False
+B,first,primary-0165,1,3,3-2-0-1-8,1,0,0,0,1,0, lax. lub. zuk. Answer,True
+B,first,primary-0165,2,3,3-2-0-1-8,1,0,0,0,1,0, deb. rox. sum. Answer,False
+B,first,primary-0165,3,3,3-2-0-1-8,1,0,0,0,1,0, lax. lub. zuk. Answer,True
+B,first,primary-0983,0,4,4-2-0-1-8,1,0,0,0,1,0, luv. Answer,False
+B,first,primary-0983,1,4,4-2-0-1-8,1,0,0,0,1,0, pem. rev. rek. vib. Answer,True
+B,first,primary-0983,2,4,4-2-0-1-8,1,0,0,0,1,0, luv. Answer,False
+B,first,primary-0983,3,4,4-2-0-1-8,1,0,0,0,1,0, pem. rev. rek. vib. Answer,True
+B,first,primary-0878,0,3,3-0-0-1-5,1,0,0,0,1,0, mek. fiv. mib. Answer,False
+B,first,primary-0878,1,3,3-0-0-1-5,1,0,0,0,1,0, lep. pub. dum. Answer,True
+B,first,primary-0878,2,3,3-0-0-1-5,1,0,0,0,1,0, mek. fiv. mib. Answer,False
+B,first,primary-0878,3,3,3-0-0-1-5,1,0,0,0,1,0, lep. pub. dum. Answer,True
+B,first,primary-0281,0,4,4-2-3-1-6,1,0,0,0,0,0, bik. zox. Answer,False
+B,first,primary-0281,1,4,4-2-3-1-6,1,0,0,0,1,0, miv. nav. bik. zox. Answer,False
+B,first,primary-0281,2,4,4-2-3-1-6,1,0,0,0,1,0, bav. rak. dep. dam. Answer,True
+B,first,primary-0281,3,4,4-2-3-1-6,1,0,0,0,1,0, miv. nav. bik. zox. Answer,False
+B,first,primary-0618,0,2,2-0-1-1-7,1,0,0,0,1,0, vok. teb. Answer,False
+B,first,primary-0618,1,2,2-0-1-1-7,1,0,0,0,1,0, zip. bik. Answer,True
+B,first,primary-0618,2,2,2-0-1-1-7,1,0,0,0,1,0, vok. teb. Answer,False
+B,first,primary-0618,3,2,2-0-1-1-7,1,0,0,0,1,0, zip. bik. Answer,True
+B,first,primary-0928,0,4,4-1-2-1-5,1,0,0,0,1,0, lev. mux. nep. sep. Answer,True
+B,first,primary-0928,1,4,4-1-2-1-5,1,0,0,0,1,0, max. vek. bex. pup. Answer,False
+B,first,primary-0928,2,4,4-1-2-1-5,1,0,0,0,1,0, lev. mux. nep. sep. Answer,True
+B,first,primary-0928,3,4,4-1-2-1-5,1,0,0,0,1,0, max. vek. bex. pup. Answer,False
+B,first,primary-0879,0,3,3-0-0-1-6,1,0,0,0,1,0, pov. tap. dop. Answer,True
+B,first,primary-0879,1,3,3-0-0-1-6,1,0,0,0,1,0, lup. piv. fuk. Answer,False
+B,first,primary-0879,2,3,3-0-0-1-6,1,0,0,0,1,0, pov. tap. dop. Answer,True
+B,first,primary-0879,3,3,3-0-0-1-6,1,0,0,0,1,0, lup. piv. fuk. Answer,False
+B,first,primary-0391,0,2,2-0-0-0-8,1,0,0,0,0,1, zok. pap. fap. nep. rux. sux. teb..............,
+B,first,primary-0391,1,2,2-0-0-0-8,1,0,0,0,1,0, dav. sip. Answer,True
+B,first,primary-0391,2,2,2-0-0-0-8,1,0,0,0,0,1, zok. pap. fap. nep. rux. sux. teb..............,
+B,first,primary-0391,3,2,2-0-0-0-8,1,0,0,0,1,0, dav. sip. Answer,True
+B,first,primary-0183,0,3,3-2-1-1-6,1,0,0,1,0,0, mik. lab. Answer,False
+B,first,primary-0183,1,3,3-2-1-1-6,1,0,0,0,0,0, dav. veb. box. Answer,True
+B,first,primary-0183,2,3,3-2-1-1-6,1,0,0,1,0,0, mik. lab. Answer,False
+B,first,primary-0183,3,3,3-2-1-1-6,1,0,0,0,0,0, dav. veb. box.. Answer,True
+B,first,primary-0062,0,3,3-0-2-1-5,1,0,0,0,1,0, dex. pib. tav. Answer,False
+B,first,primary-0062,1,3,3-0-2-1-5,1,0,0,0,1,0, dib. zup. mox. Answer,True
+B,first,primary-0062,2,3,3-0-2-1-5,1,0,0,0,1,0, dex. pib. tav. Answer,False
+B,first,primary-0062,3,3,3-0-2-1-5,1,0,0,0,1,0, dib. zup. mox. Answer,True
+B,first,primary-0660,0,2,2-1-1-1-5,1,0,0,0,1,0, rav. fak. Answer,True
+B,first,primary-0660,1,2,2-1-1-1-5,1,0,0,0,1,0, rob. rep. Answer,False
+B,first,primary-0660,2,2,2-1-1-1-5,1,0,0,0,1,0, rav. fak. Answer,True
+B,first,primary-0660,3,2,2-1-1-1-5,1,0,0,0,1,0, rob. rep. Answer,False
+B,first,primary-0169,0,2,2-1-1-0-6,1,1,1,0,1,0, mok. Answer,False
+B,first,primary-0169,1,2,2-1-1-0-6,1,0,0,0,1,0, rik. fik. Answer,True
+B,first,primary-0169,2,2,2-1-1-0-6,1,1,1,0,1,0, mok. Answer,False
+B,first,primary-0169,3,2,2-1-1-0-6,1,0,0,0,1,0, rik. fik. Answer,True
+B,first,primary-0814,0,4,4-0-1-1-7,1,0,0,0,1,0, lek. bux. rum. nip. Answer,False
+B,first,primary-0814,1,4,4-0-1-1-7,1,0,0,0,1,0, lup. veb. pom. rem. mam. lux. Answer,True
+B,first,primary-0814,2,4,4-0-1-1-7,1,0,0,0,1,0, lek. bux. rum. nip. Answer,False
+B,first,primary-0814,3,4,4-0-1-1-7,1,0,0,0,1,0, lup. veb. pom. rem. mam. lux. Answer,True
+B,first,primary-0727,0,2,2-1-0-0-8,1,0,0,0,1,0, teb. rap. Answer,False
+B,first,primary-0727,1,2,2-1-0-0-8,1,0,0,0,1,0, pam. vip. Answer,True
+B,first,primary-0727,2,2,2-1-0-0-8,1,0,0,0,1,0, teb. rap. Answer,False
+B,first,primary-0727,3,2,2-1-0-0-8,1,0,0,0,1,0, pam. vip. Answer,True
+B,first,primary-0622,0,4,4-2-1-1-7,1,0,0,0,1,0, fom. sox. lop. tav. Answer,True
+B,first,primary-0622,1,4,4-2-1-1-7,1,0,0,0,1,0, rox. zam. zuv. dam. Answer,False
+B,first,primary-0622,2,4,4-2-1-1-7,1,0,0,0,1,0, fom. sox. lop. tav. Answer,True
+B,first,primary-0622,3,4,4-2-1-1-7,1,0,0,0,1,0, rox. zam. zuv. dam. Answer,False
+B,first,primary-0213,0,3,3-2-2-1-8,1,0,0,0,1,0, vox. lik. lup. rab. vov. bum... Answer,True
+B,first,primary-0213,1,3,3-2-2-1-8,1,0,0,0,1,0, fev. tax. fiv. Answer,False
+B,first,primary-0213,2,3,3-2-2-1-8,1,0,0,0,1,0, vox. lik. lup. rab. vov. bum... Answer,True
+B,first,primary-0213,3,3,3-2-2-1-8,1,0,0,0,1,0, fev. tax. fiv. Answer,False
+B,first,primary-0583,0,2,2-0-0-0-8,1,0,0,1,0,0, vax. Answer,False
+B,first,primary-0583,1,2,2-0-0-0-8,1,0,0,0,1,0, ruk. vax. Answer,False
+B,first,primary-0583,2,2,2-0-0-0-8,1,0,0,1,0,0, vax. Answer,False
+B,first,primary-0583,3,2,2-0-0-0-8,1,0,0,0,1,0, ruk. vax. Answer,False
+B,first,primary-0893,0,4,4-1-1-0-6,1,0,0,0,1,0, sum. zob. zam. zip. Answer,True
+B,first,primary-0893,1,4,4-1-1-0-6,1,0,0,0,1,0, siv. lem. rim. nim. Answer,False
+B,first,primary-0893,2,4,4-1-1-0-6,1,0,0,0,1,0, sum. zob. zam. zip. Answer,True
+B,first,primary-0893,3,4,4-1-1-0-6,1,0,0,0,1,0, siv. lem. rim. nim. Answer,False
+B,first,primary-0937,0,2,2-1-1-0-6,1,0,0,0,1,0, vox. dix. Answer,True
+B,first,primary-0937,1,2,2-1-1-0-6,1,0,0,0,1,0, feb. rex. Answer,False
+B,first,primary-0937,2,2,2-1-1-0-6,1,0,0,0,1,0, vox. dix. Answer,True
+B,first,primary-0937,3,2,2-1-1-0-6,1,0,0,0,1,0, feb. rex. Answer,False
+B,first,primary-0186,0,2,2-1-1-1-7,1,0,0,0,1,0, rox. sev. Answer,False
+B,first,primary-0186,1,2,2-1-1-1-7,1,0,0,0,1,0, vub. six. Answer,True
+B,first,primary-0186,2,2,2-1-1-1-7,1,0,0,0,1,0, rox. sev. Answer,False
+B,first,primary-0186,3,2,2-1-1-1-7,1,0,0,0,1,0, vub. six. Answer,True
+B,first,primary-0620,0,3,3-2-1-1-7,1,0,0,0,1,0, mix. dix. zax. Answer,False
+B,first,primary-0620,1,3,3-2-1-1-7,1,0,0,0,1,0, leb. fek. meb. Answer,True
+B,first,primary-0620,2,3,3-2-1-1-7,1,0,0,0,1,0, mix. dix. zax. Answer,False
+B,first,primary-0620,3,3,3-2-1-1-7,1,0,0,0,1,0, leb. fek. meb. Answer,True
+B,first,primary-0217,0,2,2-0-1-0-6,1,0,0,0,1,0, mik. fup. Answer,False
+B,first,primary-0217,1,2,2-0-1-0-6,1,0,0,0,1,0, zom. nem. Answer,True
+B,first,primary-0217,2,2,2-0-1-0-6,1,0,0,0,1,0, mik. fup. Answer,False
+B,first,primary-0217,3,2,2-0-1-0-6,1,0,0,0,1,0, zom. nem. Answer,True
+B,first,primary-0656,0,3,3-0-0-0-7,1,0,0,0,1,0, bik. pem. zep. Answer,False
+B,first,primary-0656,1,3,3-0-0-0-7,1,0,0,0,1,0, vum. lup. dub. lam. pup. sop.... Answer,True
+B,first,primary-0656,2,3,3-0-0-0-7,1,0,0,0,1,0, bik. pem. zep. Answer,False
+B,first,primary-0656,3,3,3-0-0-0-7,1,0,0,0,1,0, vum. lup. dub. lam. pup. sop..... Answer,True
+B,first,primary-0799,0,2,2-0-1-0-8,1,0,0,0,0,1, mib. rop. mib. rop. mib. rop. mib. rop. mib. rop. mib,
+B,first,primary-0799,1,2,2-0-1-0-8,1,0,0,0,1,0, pax. niv. Answer,False
+B,first,primary-0799,2,2,2-0-1-0-8,1,0,0,0,0,1, mib. rop. mib. rop. mib. rop. mib. rop. mib. rop. mib,
+B,first,primary-0799,3,2,2-0-1-0-8,1,0,0,0,1,0, pax. niv. Answer,False
+B,first,primary-0958,0,4,4-1-3-1-7,1,0,0,0,1,0, vap. tum. zap. lam. Answer,False
+B,first,primary-0958,1,4,4-1-3-1-7,1,0,0,0,1,0, nup. mob. dok. vip. Answer,True
+B,first,primary-0958,2,4,4-1-3-1-7,1,0,0,0,1,0, vap. tum. zap. lam. Answer,False
+B,first,primary-0958,3,4,4-1-3-1-7,1,0,0,0,1,0, nup. mob. dok. vip. Answer,True
+B,first,primary-0803,0,4,4-0-1-0-8,1,0,0,0,1,0, bav. dav. Answer,False
+B,first,primary-0803,1,4,4-0-1-0-8,1,0,0,0,1,0, suk. rik. vek. pab. Answer,True
+B,first,primary-0803,2,4,4-0-1-0-8,1,0,0,0,1,0, bav. dav. Answer,False
+B,first,primary-0803,3,4,4-0-1-0-8,1,0,0,0,1,0, suk. rik. vek. pab. Answer,True
+B,first,primary-0920,0,3,3-0-2-0-7,1,0,0,0,1,0, vuv. buv. nab. Answer,False
+B,first,primary-0920,1,3,3-0-2-0-7,1,0,0,0,1,0, sam. rom. siv. Answer,True
+B,first,primary-0920,2,3,3-0-2-0-7,1,0,0,0,1,0, vuv. buv. nab. Answer,False
+B,first,primary-0920,3,3,3-0-2-0-7,1,0,0,0,1,0, sam. rom. siv. Answer,True
+B,first,primary-0178,0,4,4-1-3-0-7,1,0,0,0,1,0, sem. miv. lav. lov. Answer,False
+B,first,primary-0178,1,4,4-1-3-0-7,1,0,0,0,0,1, dex. rek. riv.........................,
+B,first,primary-0178,2,4,4-1-3-0-7,1,0,0,0,1,0, sem. miv. lav. lov. Answer,False
+B,first,primary-0178,3,4,4-1-3-0-7,1,0,0,0,0,1, dex. rek. riv.........................,
+B,first,primary-0243,0,3,3-0-1-0-6,1,0,0,0,1,0, mam. pov. tub. Answer,True
+B,first,primary-0243,1,3,3-0-1-0-6,1,0,0,0,1,0, riv. vum. nem. Answer,False
+B,first,primary-0243,2,3,3-0-1-0-6,1,0,0,0,1,0, mam. pov. tub. Answer,True
+B,first,primary-0243,3,3,3-0-1-0-6,1,0,0,0,1,0, riv. vum. nem. Answer,False
+B,first,primary-0305,0,4,4-3-0-1-6,1,0,0,0,0,0, mev. beb. sax. Answer,True
+B,first,primary-0305,1,4,4-3-0-1-6,1,0,0,0,1,0, dek. zep. tov. bex. Answer,True
+B,first,primary-0305,2,4,4-3-0-1-6,1,0,0,0,0,0, mev. beb. sax.. Answer,True
+B,first,primary-0305,3,4,4-3-0-1-6,1,0,0,0,1,0, dek. zep. tov. bex. Answer,True
+B,first,primary-0611,0,4,4-2-1-0-8,1,0,0,0,1,0, vim. mom. rev. nov. Answer,False
+B,first,primary-0611,1,4,4-2-1-0-8,1,0,0,0,1,0, sox. sim. nab. pax. Answer,True
+B,first,primary-0611,2,4,4-2-1-0-8,1,0,0,0,1,0, vim. mom. rev. nov. Answer,False
+B,first,primary-0611,3,4,4-2-1-0-8,1,0,0,0,1,0, sox. sim. nab. pax. Answer,True
+B,first,primary-0696,0,2,2-0-1-0-5,1,1,1,0,1,0, vix. Answer,False
+B,first,primary-0696,1,2,2-0-1-0-5,1,0,0,1,0,0, vix. Answer,False
+B,first,primary-0696,2,2,2-0-1-0-5,1,1,1,0,1,0, vix. Answer,False
+B,first,primary-0696,3,2,2-0-1-0-5,1,0,0,1,0,0, vix. Answer,False
+B,first,primary-0835,0,2,2-1-0-1-8,1,0,0,0,1,0, dob. lim. Answer,True
+B,first,primary-0835,1,2,2-1-0-1-8,1,0,0,0,1,0, lax. seb. Answer,False
+B,first,primary-0835,2,2,2-1-0-1-8,1,0,0,0,1,0, dob. lim. Answer,True
+B,first,primary-0835,3,2,2-1-0-1-8,1,0,0,0,1,0, lax. seb. Answer,False
+B,first,primary-0229,0,2,2-0-1-1-6,1,0,0,0,0,0, puv. Answer,True
+B,first,primary-0229,1,2,2-0-1-1-6,1,0,0,0,1,0, lop. bip. Answer,True
+B,first,primary-0229,2,2,2-0-1-1-6,1,0,0,0,0,0, puv. Answer,True
+B,first,primary-0229,3,2,2-0-1-1-6,1,0,0,0,1,0, lop. bip. Answer,True
+B,first,primary-0731,0,4,4-3-2-0-8,1,0,0,0,1,0, nex. mam. Answer,True
+B,first,primary-0731,1,4,4-3-2-0-8,1,0,0,0,1,0, vep. nob. zip. tav. Answer,False
+B,first,primary-0731,2,4,4-3-2-0-8,1,0,0,0,1,0, nex. mam. Answer,True
+B,first,primary-0731,3,4,4-3-2-0-8,1,0,0,0,1,0, vep. nob. zip. tav. Answer,False
+B,first,primary-0995,0,4,4-2-1-0-8,1,0,0,0,1,0, suk. tov. lop. pik. Answer,True
+B,first,primary-0995,1,4,4-2-1-0-8,1,0,0,0,1,0, mik. fom. tuk. tup. pox. rop. lob. Answer,False
+B,first,primary-0995,2,4,4-2-1-0-8,1,0,0,0,1,0, suk. tov. lop. pik. Answer,True
+B,first,primary-0995,3,4,4-2-1-0-8,1,0,0,0,1,0, mik. fom. tuk. tup. pox. rop. lob. Answer,False
+B,first,primary-0790,0,4,4-0-0-1-7,1,0,0,0,1,0, zax. bev. tim. dax. Answer,True
+B,first,primary-0790,1,4,4-0-0-1-7,1,0,0,0,1,0, dub. rev. lex. pep. Answer,False
+B,first,primary-0790,2,4,4-0-0-1-7,1,0,0,0,1,0, zax. bev. tim. dax. Answer,True
+B,first,primary-0790,3,4,4-0-0-1-7,1,0,0,0,1,0, dub. rev. lex. pep. Answer,False
+B,first,primary-0117,0,3,3-1-1-1-8,1,0,0,0,1,0, zak. Answer,True
+B,first,primary-0117,1,3,3-1-1-1-8,1,0,0,0,1,0, tox. nib. vip. Answer,False
+B,first,primary-0117,2,3,3-1-1-1-8,1,0,0,0,1,0, zak. Answer,True
+B,first,primary-0117,3,3,3-1-1-1-8,1,0,0,0,1,0, tox. nib. vip. Answer,False
+B,first,primary-0923,0,4,4-1-2-0-8,1,0,0,0,1,0, sob. fem. vak. tax. Answer,False
+B,first,primary-0923,1,4,4-1-2-0-8,1,0,0,0,1,0, buk. piv. dum. pop. Answer,True
+B,first,primary-0923,2,4,4-1-2-0-8,1,0,0,0,1,0, sob. fem. vak. tax. Answer,False
+B,first,primary-0923,3,4,4-1-2-0-8,1,0,0,0,1,0, buk. piv. dum. pop. Answer,True
+B,first,primary-0647,0,4,4-2-2-1-8,1,0,0,0,1,0, sek. sem. duv. rip. Answer,True
+B,first,primary-0647,1,4,4-2-2-1-8,1,0,0,0,1,0, tum. dab. zap. vap. Answer,False
+B,first,primary-0647,2,4,4-2-2-1-8,1,0,0,0,1,0, sek. sem. duv. rip. Answer,True
+B,first,primary-0647,3,4,4-2-2-1-8,1,0,0,0,1,0, tum. dab. zap. vap. Answer,False
+B,first,primary-0510,0,2,2-0-1-0-7,1,0,0,0,1,0, nav. bap. Answer,False
+B,first,primary-0510,1,2,2-0-1-0-7,1,0,0,0,1,0, mov. fux. Answer,True
+B,first,primary-0510,2,2,2-0-1-0-7,1,0,0,0,1,0, nav. bap. Answer,False
+B,first,primary-0510,3,2,2-0-1-0-7,1,0,0,0,1,0, mov. fux. Answer,True
+B,first,primary-0524,0,3,3-1-0-1-7,1,0,0,0,1,0, vab. fam. rub. Answer,True
+B,first,primary-0524,1,3,3-1-0-1-7,1,0,0,0,1,0, nex. liv. fix. Answer,False
+B,first,primary-0524,2,3,3-1-0-1-7,1,0,0,0,1,0, vab. fam. rub. Answer,True
+B,first,primary-0524,3,3,3-1-0-1-7,1,0,0,0,1,0, nex. liv. fix. Answer,False
+B,first,primary-0267,0,3,3-0-2-0-6,1,0,0,0,1,0, tum. bop. lov. Answer,False
+B,first,primary-0267,1,3,3-0-2-0-6,1,0,0,0,1,0, feb. puv. rap. Answer,True
+B,first,primary-0267,2,3,3-0-2-0-6,1,0,0,0,1,0, tum. bop. lov. Answer,False
+B,first,primary-0267,3,3,3-0-2-0-6,1,0,0,0,1,0, feb. puv. rap. Answer,True
+B,first,primary-0413,0,4,4-0-1-0-6,1,0,0,0,1,0, dom. dux. tok. lep. Answer,True
+B,first,primary-0413,1,4,4-0-1-0-6,1,0,0,0,1,0, bab. vav. sim. pix. Answer,False
+B,first,primary-0413,2,4,4-0-1-0-6,1,0,0,0,1,0, dom. dux. tok. lep. Answer,True
+B,first,primary-0413,3,4,4-0-1-0-6,1,0,0,0,1,0, bab. vav. sim. pix. Answer,False
+B,first,primary-0746,0,3,3-1-1-0-5,1,0,0,0,1,0, zok. dik. mov. Answer,False
+B,first,primary-0746,1,3,3-1-1-0-5,1,0,0,0,1,0, nav. vux. mam. Answer,True
+B,first,primary-0746,2,3,3-1-1-0-5,1,0,0,0,0,0, zak. rev. dop. muk. lok. dub. Answer,True
+B,first,primary-0746,3,3,3-1-1-0-5,1,0,0,0,1,0, nav. vux. mam. Answer,True
+B,first,primary-0732,0,2,2-1-0-1-5,1,0,0,0,1,0, teb. sep. Answer,True
+B,first,primary-0732,1,2,2-1-0-1-5,1,0,0,0,1,0, tap. fok. Answer,False
+B,first,primary-0732,2,2,2-1-0-1-5,1,0,0,0,1,0, teb. sep. Answer,True
+B,first,primary-0732,3,2,2-1-0-1-5,1,0,0,0,1,0, tap. fok. Answer,False
+B,first,primary-0203,0,4,4-2-0-0-8,1,0,0,0,0,0, zax. zep. dak. tob. pep. rak. Answer,True
+B,first,primary-0203,1,4,4-2-0-0-8,1,0,0,0,1,0, mix. dax. sup. dok. Answer,True
+B,first,primary-0203,2,4,4-2-0-0-8,1,0,0,0,0,0, zax. zep. dak. tob. pep. rak. Answer,True
+B,first,primary-0203,3,4,4-2-0-0-8,1,0,0,0,1,0, mix. dax. sup. dok. Answer,True
+B,first,primary-0700,0,4,4-3-1-0-5,1,1,1,0,1,0, top. nuk. box. Answer,False
+B,first,primary-0700,1,4,4-3-1-0-5,1,0,0,0,1,0, pov. dep. dum. zov. Answer,True
+B,first,primary-0700,2,4,4-3-1-0-5,1,1,1,0,1,0, top. nuk. box. Answer,False
+B,first,primary-0700,3,4,4-3-1-0-5,1,0,0,0,1,0, pov. dep. dum. zov. Answer,True
+B,first,primary-0240,0,2,2-1-0-0-5,1,0,0,0,1,0, nok. sav. dob. deb. Answer,True
+B,first,primary-0240,1,2,2-1-0-0-5,1,0,0,0,1,0, bap. bex. Answer,False
+B,first,primary-0240,2,2,2-1-0-0-5,1,0,0,0,1,0, nok. sav. dob. deb. Answer,True
+B,first,primary-0240,3,2,2-1-0-0-5,1,0,0,0,1,0, bap. bex. Answer,False
+B,first,primary-0908,0,3,3-0-1-1-7,1,0,0,0,0,0, tub. zav. tap. lox...... Answer,True
+B,first,primary-0908,1,3,3-0-1-1-7,1,0,0,0,1,0, mob. vex. pox. Answer,True
+B,first,primary-0908,2,3,3-0-1-1-7,1,0,0,0,0,0, tub. zav. tap. lox...... Answer,True
+B,first,primary-0908,3,3,3-0-1-1-7,1,0,0,0,1,0, mob. vex. pox. Answer,True
+B,first,primary-0296,0,3,3-1-0-0-7,1,0,0,0,1,0, rum. pip. lob. Answer,False
+B,first,primary-0296,1,3,3-1-0-0-7,1,0,0,0,1,0, mex. ruk. vok. Answer,True
+B,first,primary-0296,2,3,3-1-0-0-7,1,0,0,0,1,0, rum. pip. lob. Answer,False
+B,first,primary-0296,3,3,3-1-0-0-7,1,0,0,0,1,0, mex. ruk. vok. Answer,True
+B,first,primary-0684,0,2,2-0-0-1-5,1,0,0,0,1,0, tob. zox. Answer,False
+B,first,primary-0684,1,2,2-0-0-1-5,1,0,0,0,1,0, fuv. vox. Answer,True
+B,first,primary-0684,2,2,2-0-0-1-5,1,0,0,0,1,0, tob. zox. Answer,False
+B,first,primary-0684,3,2,2-0-0-1-5,1,0,0,0,1,0, fuv. vox. Answer,True
+B,foil,primary-0503,0,4,4-1-0-1-8,1,0,0,0,0,0, bop. zob. mik. mum. Answer,False
+B,foil,primary-0503,1,4,4-1-0-1-8,1,0,0,0,0,0, ram. mep. zap. bub. Answer,True
+B,foil,primary-0503,2,4,4-1-0-1-8,1,0,0,0,0,0, bop. zob. mik. mum. Answer,False
+B,foil,primary-0503,3,4,4-1-0-1-8,1,0,0,0,0,0, ram. mep. zap. bub. Answer,True
+B,foil,primary-0385,0,2,2-0-0-0-6,1,0,0,0,0,0, mom. vab. Answer,False
+B,foil,primary-0385,1,2,2-0-0-0-6,1,0,0,0,0,0, nem. rip. Answer,True
+B,foil,primary-0385,2,2,2-0-0-0-6,1,0,0,0,0,0, mom. vab. Answer,False
+B,foil,primary-0385,3,2,2-0-0-0-6,1,0,0,0,0,0, nem. rip. Answer,True
+B,foil,primary-0476,0,3,3-0-1-1-7,1,0,0,0,0,0, ruv. sam. map. Answer,False
+B,foil,primary-0476,1,3,3-0-1-1-7,1,0,0,0,0,0, fux. max. tuv. Answer,True
+B,foil,primary-0476,2,3,3-0-1-1-7,1,0,0,0,0,0, ruv. sam. map. Answer,False
+B,foil,primary-0476,3,3,3-0-1-1-7,1,0,0,0,0,0, fux. max. tuv. Answer,True
+B,foil,primary-0488,0,3,3-0-2-0-7,1,0,0,0,0,0, rax. tiv. deb. Answer,True
+B,foil,primary-0488,1,3,3-0-2-0-7,1,0,0,0,0,0, suv. dik. fex. Answer,False
+B,foil,primary-0488,2,3,3-0-2-0-7,1,0,0,0,0,0, rax. tiv. deb. Answer,True
+B,foil,primary-0488,3,3,3-0-2-0-7,1,0,0,0,0,0, suv. dik. fex. Answer,False
+B,foil,primary-0606,0,2,2-0-1-0-7,1,0,0,0,0,0, dom. suv. Answer,False
+B,foil,primary-0606,1,2,2-0-1-0-7,1,0,0,0,0,0, sik. tep. Answer,True
+B,foil,primary-0606,2,2,2-0-1-0-7,1,0,0,0,0,0, dom. suv. Answer,False
+B,foil,primary-0606,3,2,2-0-1-0-7,1,0,0,0,0,0, sik. tep. Answer,True
+B,foil,primary-0108,0,2,2-0-0-1-5,1,0,0,0,0,0, dix. rex. Answer,True
+B,foil,primary-0108,1,2,2-0-0-1-5,1,0,0,0,0,0, fap. lub. Answer,False
+B,foil,primary-0108,2,2,2-0-0-1-5,1,0,0,0,0,0, dix. rex. Answer,True
+B,foil,primary-0108,3,2,2-0-0-1-5,1,0,0,0,0,0, fap. lub. Answer,False
+B,foil,primary-0252,0,2,2-1-0-1-5,1,0,0,0,0,0, vim. ruv. Answer,True
+B,foil,primary-0252,1,2,2-1-0-1-5,1,0,0,0,0,0, tak. bim. Answer,False
+B,foil,primary-0252,2,2,2-1-0-1-5,1,0,0,0,0,0, vim. ruv. Answer,True
+B,foil,primary-0252,3,2,2-1-0-1-5,1,0,0,0,0,0, tak. bim. Answer,False
+B,foil,primary-0164,0,3,3-2-0-1-7,1,0,0,0,0,0, deb. vax. rep. Answer,True
+B,foil,primary-0164,1,3,3-2-0-1-7,1,0,0,0,0,0, dux. lok. bux. Answer,False
+B,foil,primary-0164,2,3,3-2-0-1-7,1,0,0,0,0,0, deb. vax. rep. Answer,True
+B,foil,primary-0164,3,3,3-2-0-1-7,1,0,0,0,0,0, dux. lok. bux. Answer,False
+B,foil,primary-0059,0,4,4-0-2-0-8,1,0,0,0,0,0, sax. fuk. tem. tip. Answer,False
+B,foil,primary-0059,1,4,4-0-2-0-8,1,0,0,0,0,1, nop. neb. pev. dov. nev. fob. lum. dik. nop. neb. pev. dov,
+B,foil,primary-0059,2,4,4-0-2-0-8,1,0,0,0,0,0, sax. fuk. tem. tip. Answer,False
+B,foil,primary-0059,3,4,4-0-2-0-8,1,0,0,0,0,1, nop. neb. pev. dov. nev. fob. lum. dik. nop. neb. pev. dov,
+B,foil,primary-0250,0,4,4-2-2-0-7,1,0,0,0,0,0, peb. meb. zik. vuv. Answer,True
+B,foil,primary-0250,1,4,4-2-2-0-7,1,0,0,0,0,0, mik. suk. bix. tim. Answer,False
+B,foil,primary-0250,2,4,4-2-2-0-7,1,0,0,0,0,0, peb. meb. zik. vuv. Answer,True
+B,foil,primary-0250,3,4,4-2-2-0-7,1,0,0,0,0,0, mik. suk. bix. tim. Answer,False
+B,foil,primary-0942,0,2,2-1-1-0-7,1,0,0,0,0,0, lim. dep. Answer,False
+B,foil,primary-0942,1,2,2-1-1-0-7,1,0,0,0,0,0, leb. fik. Answer,True
+B,foil,primary-0942,2,2,2-1-1-0-7,1,0,0,0,0,0, lim. dep. Answer,False
+B,foil,primary-0942,3,2,2-1-1-0-7,1,0,0,0,0,0, leb. fik. Answer,True
+B,foil,primary-0523,0,2,2-0-1-1-8,1,0,0,0,0,0, tom. lux. Answer,True
+B,foil,primary-0523,1,2,2-0-1-1-8,1,0,0,0,1,0, lub. beb. sov. fik. sak. dix. vom. pup. rox.... Answer,True
+B,foil,primary-0523,2,2,2-0-1-1-8,1,0,0,0,0,0, tom. lux. Answer,True
+B,foil,primary-0523,3,2,2-0-1-1-8,1,0,0,0,1,0, lub. beb. sov. fik. sak. dix. vom. pup. rox.... Answer,True
+B,foil,primary-0165,0,3,3-2-0-1-8,1,0,0,0,0,0, lax. lub. zuk. Answer,True
+B,foil,primary-0165,1,3,3-2-0-1-8,1,0,0,0,0,0, deb. rox. sum. Answer,False
+B,foil,primary-0165,2,3,3-2-0-1-8,1,0,0,0,0,0, lax. lub. zuk. Answer,True
+B,foil,primary-0165,3,3,3-2-0-1-8,1,0,0,0,0,0, deb. rox. sum. Answer,False
+B,foil,primary-0983,0,4,4-2-0-1-8,1,0,0,0,0,0, pem. rev. rek. vib. Answer,True
+B,foil,primary-0983,1,4,4-2-0-1-8,1,0,0,0,0,0, luv. Answer,False
+B,foil,primary-0983,2,4,4-2-0-1-8,1,0,0,0,0,0, pem. rev. rek. vib. Answer,True
+B,foil,primary-0983,3,4,4-2-0-1-8,1,0,0,0,0,0, luv. Answer,False
+B,foil,primary-0878,0,3,3-0-0-1-5,1,0,0,0,0,0, lep. pub. dum. Answer,True
+B,foil,primary-0878,1,3,3-0-0-1-5,1,0,0,0,0,0, mek. fiv. mib. Answer,False
+B,foil,primary-0878,2,3,3-0-0-1-5,1,0,0,0,0,0, lep. pub. dum........ Answer,True
+B,foil,primary-0878,3,3,3-0-0-1-5,1,0,0,0,0,0, mek. fiv. mib. Answer,False
+B,foil,primary-0281,0,4,4-2-3-1-6,1,0,0,0,0,0, miv. nav. bik. zox. Answer,False
+B,foil,primary-0281,1,4,4-2-3-1-6,1,0,0,0,1,0, bik. zox. Answer,False
+B,foil,primary-0281,2,4,4-2-3-1-6,1,0,0,0,0,0, miv. nav. bik. zox. Answer,False
+B,foil,primary-0281,3,4,4-2-3-1-6,1,0,0,0,1,0, bik. zox. Answer,False
+B,foil,primary-0618,0,2,2-0-1-1-7,1,0,0,0,0,0, zip. bik. Answer,True
+B,foil,primary-0618,1,2,2-0-1-1-7,1,0,0,0,0,0, vok. teb. Answer,False
+B,foil,primary-0618,2,2,2-0-1-1-7,1,0,0,0,0,0, zip. bik. Answer,True
+B,foil,primary-0618,3,2,2-0-1-1-7,1,0,0,0,0,0, vok. teb. Answer,False
+B,foil,primary-0928,0,4,4-1-2-1-5,1,0,0,0,0,0, max. vek. bex. pup. Answer,False
+B,foil,primary-0928,1,4,4-1-2-1-5,1,0,0,0,0,0, lev. mux. nep. sep. Answer,True
+B,foil,primary-0928,2,4,4-1-2-1-5,1,0,0,0,0,0, max. vek. bex. pup. Answer,False
+B,foil,primary-0928,3,4,4-1-2-1-5,1,0,0,0,0,0, lev. mux. nep. sep. Answer,True
+B,foil,primary-0879,0,3,3-0-0-1-6,1,0,0,0,0,0, lup. piv. fuk. Answer,False
+B,foil,primary-0879,1,3,3-0-0-1-6,1,0,0,0,0,0, pov. tap. dop. Answer,True
+B,foil,primary-0879,2,3,3-0-0-1-6,1,0,0,0,0,0, lup. piv. fuk. Answer,False
+B,foil,primary-0879,3,3,3-0-0-1-6,1,0,0,0,0,0, pov. tap. dop. Answer,True
+B,foil,primary-0391,0,2,2-0-0-0-8,1,0,0,0,0,0, dav. sip. Answer,True
+B,foil,primary-0391,1,2,2-0-0-0-8,1,0,0,0,0,1, zok. pap. fap. nep. rux. sux. teb..............,
+B,foil,primary-0391,2,2,2-0-0-0-8,1,0,0,0,0,0, dav. sip. Answer,True
+B,foil,primary-0391,3,2,2-0-0-0-8,1,0,0,0,0,1, zok. pap. fap. nep. rux. sux. teb..............,
+B,foil,primary-0183,0,3,3-2-1-1-6,1,0,0,0,1,0, dav. veb. box.. Answer,True
+B,foil,primary-0183,1,3,3-2-1-1-6,1,1,1,0,1,0, mik. lab. Answer,False
+B,foil,primary-0183,2,3,3-2-1-1-6,1,0,0,0,1,0, dav. veb. box.. Answer,True
+B,foil,primary-0183,3,3,3-2-1-1-6,1,1,1,0,1,0, mik. lab. Answer,False
+B,foil,primary-0062,0,3,3-0-2-1-5,1,0,0,0,0,0, dib. zup. mox. Answer,True
+B,foil,primary-0062,1,3,3-0-2-1-5,1,0,0,0,0,0, dex. pib. tav. Answer,False
+B,foil,primary-0062,2,3,3-0-2-1-5,1,0,0,0,0,0, dib. zup. mox. Answer,True
+B,foil,primary-0062,3,3,3-0-2-1-5,1,0,0,0,0,0, dex. pib. tav. Answer,False
+B,foil,primary-0660,0,2,2-1-1-1-5,1,0,0,0,0,0, rob. rep. Answer,False
+B,foil,primary-0660,1,2,2-1-1-1-5,1,0,0,0,0,0, rav. fak. Answer,True
+B,foil,primary-0660,2,2,2-1-1-1-5,1,0,0,0,0,0, rob. rep. Answer,False
+B,foil,primary-0660,3,2,2-1-1-1-5,1,0,0,0,0,0, rav. fak. Answer,True
+B,foil,primary-0169,0,2,2-1-1-0-6,1,0,0,0,0,0, rik. fik. Answer,True
+B,foil,primary-0169,1,2,2-1-1-0-6,1,0,0,1,0,0, mok. Answer,False
+B,foil,primary-0169,2,2,2-1-1-0-6,1,0,0,0,0,0, rik. fik. Answer,True
+B,foil,primary-0169,3,2,2-1-1-0-6,1,0,0,1,0,0, mok. Answer,False
+B,foil,primary-0814,0,4,4-0-1-1-7,1,0,0,0,0,0, lup. veb. pom. rem. mam. lux. Answer,True
+B,foil,primary-0814,1,4,4-0-1-1-7,1,0,0,0,0,0, lek. bux. rum. nip. Answer,False
+B,foil,primary-0814,2,4,4-0-1-1-7,1,0,0,0,0,0, lup. veb. pom. rem. mam. lux. Answer,True
+B,foil,primary-0814,3,4,4-0-1-1-7,1,0,0,0,0,0, lek. bux. rum. nip. Answer,False
+B,foil,primary-0727,0,2,2-1-0-0-8,1,0,0,0,0,0, pam. vip. Answer,True
+B,foil,primary-0727,1,2,2-1-0-0-8,1,0,0,0,0,0, teb. rap. Answer,False
+B,foil,primary-0727,2,2,2-1-0-0-8,1,0,0,0,0,0, pam. vip. Answer,True
+B,foil,primary-0727,3,2,2-1-0-0-8,1,0,0,0,0,0, teb. rap. Answer,False
+B,foil,primary-0622,0,4,4-2-1-1-7,1,0,0,0,0,0, rox. zam. zuv. dam. Answer,False
+B,foil,primary-0622,1,4,4-2-1-1-7,1,0,0,0,0,0, fom. sox. lop. tav. Answer,True
+B,foil,primary-0622,2,4,4-2-1-1-7,1,0,0,0,0,0, rox. zam. zuv. dam. Answer,False
+B,foil,primary-0622,3,4,4-2-1-1-7,1,0,0,0,0,0, fom. sox. lop. tav. Answer,True
+B,foil,primary-0213,0,3,3-2-2-1-8,1,0,0,0,0,0, fev. tax. fiv. Answer,False
+B,foil,primary-0213,1,3,3-2-2-1-8,1,0,0,0,0,0, vox. lik. lup. rab. vov. bum.... Answer,True
+B,foil,primary-0213,2,3,3-2-2-1-8,1,0,0,0,0,0, fev. tax. fiv. Answer,False
+B,foil,primary-0213,3,3,3-2-2-1-8,1,0,0,0,0,0, vox. lik. lup. rab. vov. bum.... Answer,True
+B,foil,primary-0583,0,2,2-0-0-0-8,1,0,0,0,0,0, ruk. vax. Answer,False
+B,foil,primary-0583,1,2,2-0-0-0-8,1,1,1,0,1,0, vax. Answer,False
+B,foil,primary-0583,2,2,2-0-0-0-8,1,0,0,0,0,0, ruk. vax. Answer,False
+B,foil,primary-0583,3,2,2-0-0-0-8,1,1,1,0,1,0, vax. Answer,False
+B,foil,primary-0893,0,4,4-1-1-0-6,1,0,0,0,0,0, siv. lem. rim. nim. Answer,False
+B,foil,primary-0893,1,4,4-1-1-0-6,1,0,0,0,0,0, sum. zob. zam. zip. Answer,True
+B,foil,primary-0893,2,4,4-1-1-0-6,1,0,0,0,0,0, siv. lem. rim. nim. Answer,False
+B,foil,primary-0893,3,4,4-1-1-0-6,1,0,0,0,0,0, sum. zob. zam. zip. Answer,True
+B,foil,primary-0937,0,2,2-1-1-0-6,1,0,0,0,0,0, feb. rex. Answer,False
+B,foil,primary-0937,1,2,2-1-1-0-6,1,0,0,0,0,0, vox. dix. Answer,True
+B,foil,primary-0937,2,2,2-1-1-0-6,1,0,0,0,0,0, feb. rex. Answer,False
+B,foil,primary-0937,3,2,2-1-1-0-6,1,0,0,0,0,0, vox. dix. Answer,True
+B,foil,primary-0186,0,2,2-1-1-1-7,1,0,0,0,0,0, vub. six. Answer,True
+B,foil,primary-0186,1,2,2-1-1-1-7,1,0,0,0,0,0, rox. sev. Answer,False
+B,foil,primary-0186,2,2,2-1-1-1-7,1,0,0,0,0,0, vub. six. Answer,True
+B,foil,primary-0186,3,2,2-1-1-1-7,1,0,0,0,0,0, rox. sev. Answer,False
+B,foil,primary-0620,0,3,3-2-1-1-7,1,0,0,0,0,0, leb. fek. meb. Answer,True
+B,foil,primary-0620,1,3,3-2-1-1-7,1,0,0,0,0,0, mix. dix. zax. Answer,False
+B,foil,primary-0620,2,3,3-2-1-1-7,1,0,0,0,0,0, leb. fek. meb. Answer,True
+B,foil,primary-0620,3,3,3-2-1-1-7,1,0,0,0,0,0, mix. dix. zax. Answer,False
+B,foil,primary-0217,0,2,2-0-1-0-6,1,0,0,0,0,0, zom. nem. Answer,True
+B,foil,primary-0217,1,2,2-0-1-0-6,1,0,0,0,0,0, mik. fup. Answer,False
+B,foil,primary-0217,2,2,2-0-1-0-6,1,0,0,0,0,0, zom. nem. Answer,True
+B,foil,primary-0217,3,2,2-0-1-0-6,1,0,0,0,0,0, mik. fup. Answer,False
+B,foil,primary-0656,0,3,3-0-0-0-7,1,0,0,0,0,0, vum. lup. dub. lam. pup. sop..... Answer,True
+B,foil,primary-0656,1,3,3-0-0-0-7,1,0,0,0,0,0, bik. pem. zep. Answer,False
+B,foil,primary-0656,2,3,3-0-0-0-7,1,0,0,0,0,0, vum. lup. dub. lam. pup. sop..... Answer,True
+B,foil,primary-0656,3,3,3-0-0-0-7,1,0,0,0,0,0, bik. pem. zep. Answer,False
+B,foil,primary-0799,0,2,2-0-1-0-8,1,0,0,0,0,0, pax. niv. Answer,False
+B,foil,primary-0799,1,2,2-0-1-0-8,1,0,0,0,0,1, mib. rop. mib. rop. mib. rop. mib. rop. mib. rop. mib,
+B,foil,primary-0799,2,2,2-0-1-0-8,1,0,0,0,0,0, pax. niv. Answer,False
+B,foil,primary-0799,3,2,2-0-1-0-8,1,0,0,0,0,1, mib. rop. mib. rop. mib. rop. mib. rop. mib. rop. mib,
+B,foil,primary-0958,0,4,4-1-3-1-7,1,0,0,0,0,0, nup. mob. dok. vip. Answer,True
+B,foil,primary-0958,1,4,4-1-3-1-7,1,0,0,0,0,0, vap. tum. zap. lam. Answer,False
+B,foil,primary-0958,2,4,4-1-3-1-7,1,0,0,0,0,0, nup. mob. dok. vip. Answer,True
+B,foil,primary-0958,3,4,4-1-3-1-7,1,0,0,0,0,0, vap. tum. zap. lam. Answer,False
+B,foil,primary-0803,0,4,4-0-1-0-8,1,0,0,0,0,0, suk. rik. vek. pab. Answer,True
+B,foil,primary-0803,1,4,4-0-1-0-8,1,0,0,0,0,0, bav. dav. Answer,False
+B,foil,primary-0803,2,4,4-0-1-0-8,1,0,0,0,0,0, suk. rik. vek. pab. Answer,True
+B,foil,primary-0803,3,4,4-0-1-0-8,1,0,0,0,0,0, bav. dav. Answer,False
+B,foil,primary-0920,0,3,3-0-2-0-7,1,0,0,0,0,0, sam. rom. siv. Answer,True
+B,foil,primary-0920,1,3,3-0-2-0-7,1,0,0,0,0,0, vuv. buv. nab. Answer,False
+B,foil,primary-0920,2,3,3-0-2-0-7,1,0,0,0,0,0, sam. rom. siv. Answer,True
+B,foil,primary-0920,3,3,3-0-2-0-7,1,0,0,0,0,0, vuv. buv. nab. Answer,False
+B,foil,primary-0178,0,4,4-1-3-0-7,1,0,0,0,0,1, dex. rek. riv.........................,
+B,foil,primary-0178,1,4,4-1-3-0-7,1,0,0,0,0,0, sem. miv. lav. lov. Answer,False
+B,foil,primary-0178,2,4,4-1-3-0-7,1,0,0,0,0,1, dex. rek. riv.........................,
+B,foil,primary-0178,3,4,4-1-3-0-7,1,0,0,0,0,0, sem. miv. lav. lov. Answer,False
+B,foil,primary-0243,0,3,3-0-1-0-6,1,0,0,0,0,0, riv. vum. nem. Answer,False
+B,foil,primary-0243,1,3,3-0-1-0-6,1,0,0,0,0,0, mam. pov. tub. Answer,True
+B,foil,primary-0243,2,3,3-0-1-0-6,1,0,0,0,0,0, riv. vum. nem. Answer,False
+B,foil,primary-0243,3,3,3-0-1-0-6,1,0,0,0,0,0, mam. pov. tub. Answer,True
+B,foil,primary-0305,0,4,4-3-0-1-6,1,0,0,0,0,0, dek. zep. tov. bex. Answer,True
+B,foil,primary-0305,1,4,4-3-0-1-6,1,0,0,0,1,0, mev. beb. sax. Answer,True
+B,foil,primary-0305,2,4,4-3-0-1-6,1,0,0,0,0,0, dek. zep. tov. bex. Answer,True
+B,foil,primary-0305,3,4,4-3-0-1-6,1,0,0,0,1,0, mev. beb. sax.. Answer,True
+B,foil,primary-0611,0,4,4-2-1-0-8,1,0,0,0,0,0, sox. sim. nab. pax. Answer,True
+B,foil,primary-0611,1,4,4-2-1-0-8,1,0,0,0,0,0, vim. mom. rev. nov. Answer,False
+B,foil,primary-0611,2,4,4-2-1-0-8,1,0,0,0,0,0, sox. sim. nab. pax. Answer,True
+B,foil,primary-0611,3,4,4-2-1-0-8,1,0,0,0,0,0, vim. mom. rev. nov. Answer,False
+B,foil,primary-0696,0,2,2-0-1-0-5,1,1,1,0,1,0, vix. Answer,False
+B,foil,primary-0696,1,2,2-0-1-0-5,1,0,0,1,0,0, vix. Answer,False
+B,foil,primary-0696,2,2,2-0-1-0-5,1,1,1,0,1,0, vix. Answer,False
+B,foil,primary-0696,3,2,2-0-1-0-5,1,0,0,1,0,0, vix. Answer,False
+B,foil,primary-0835,0,2,2-1-0-1-8,1,0,0,0,0,0, lax. seb. Answer,False
+B,foil,primary-0835,1,2,2-1-0-1-8,1,0,0,0,0,0, dob. lim. Answer,True
+B,foil,primary-0835,2,2,2-1-0-1-8,1,0,0,0,0,0, lax. seb. Answer,False
+B,foil,primary-0835,3,2,2-1-0-1-8,1,0,0,0,0,0, dob. lim. Answer,True
+B,foil,primary-0229,0,2,2-0-1-1-6,1,0,0,0,0,0, lop. bip. Answer,True
+B,foil,primary-0229,1,2,2-0-1-1-6,1,0,0,0,1,0, puv. Answer,True
+B,foil,primary-0229,2,2,2-0-1-1-6,1,0,0,0,0,0, lop. bip. Answer,True
+B,foil,primary-0229,3,2,2-0-1-1-6,1,0,0,0,1,0, puv. Answer,True
+B,foil,primary-0731,0,4,4-3-2-0-8,1,0,0,0,0,0, vep. nob. zip. tav. Answer,False
+B,foil,primary-0731,1,4,4-3-2-0-8,1,0,0,0,0,0, nex. mam. Answer,True
+B,foil,primary-0731,2,4,4-3-2-0-8,1,0,0,0,0,0, vep. nob. zip. tav. Answer,False
+B,foil,primary-0731,3,4,4-3-2-0-8,1,0,0,0,0,0, nex. mam. Answer,True
+B,foil,primary-0995,0,4,4-2-1-0-8,1,0,0,0,0,0, mik. fom. tuk. tup. pox. rop. lob. Answer,False
+B,foil,primary-0995,1,4,4-2-1-0-8,1,0,0,0,0,0, suk. tov. lop. pik. Answer,True
+B,foil,primary-0995,2,4,4-2-1-0-8,1,0,0,0,0,0, mik. fom. tuk. tup. pox. rop. lob. Answer,False
+B,foil,primary-0995,3,4,4-2-1-0-8,1,0,0,0,0,0, suk. tov. lop. pik. Answer,True
+B,foil,primary-0790,0,4,4-0-0-1-7,1,0,0,0,0,0, dub. rev. lex. pep. Answer,False
+B,foil,primary-0790,1,4,4-0-0-1-7,1,0,0,0,0,0, zax. bev. tim. dax. Answer,True
+B,foil,primary-0790,2,4,4-0-0-1-7,1,0,0,0,0,0, dub. rev. lex. pep. Answer,False
+B,foil,primary-0790,3,4,4-0-0-1-7,1,0,0,0,0,0, zax. bev. tim. dax. Answer,True
+B,foil,primary-0117,0,3,3-1-1-1-8,1,0,0,0,0,0, tox. nib. vip. Answer,False
+B,foil,primary-0117,1,3,3-1-1-1-8,1,0,0,0,0,0, zak. Answer,True
+B,foil,primary-0117,2,3,3-1-1-1-8,1,0,0,0,0,0, tox. nib. vip. Answer,False
+B,foil,primary-0117,3,3,3-1-1-1-8,1,0,0,0,0,0, zak. Answer,True
+B,foil,primary-0923,0,4,4-1-2-0-8,1,0,0,0,0,0, buk. piv. dum. pop. Answer,True
+B,foil,primary-0923,1,4,4-1-2-0-8,1,0,0,0,0,0, sob. fem. vak. tax. Answer,False
+B,foil,primary-0923,2,4,4-1-2-0-8,1,0,0,0,0,0, buk. piv. dum. pop. Answer,True
+B,foil,primary-0923,3,4,4-1-2-0-8,1,0,0,0,0,0, sob. fem. vak. tax. Answer,False
+B,foil,primary-0647,0,4,4-2-2-1-8,1,0,0,0,0,0, tum. dab. zap. vap. Answer,False
+B,foil,primary-0647,1,4,4-2-2-1-8,1,0,0,0,0,0, sek. sem. duv. rip. Answer,True
+B,foil,primary-0647,2,4,4-2-2-1-8,1,0,0,0,0,0, tum. dab. zap. vap. Answer,False
+B,foil,primary-0647,3,4,4-2-2-1-8,1,0,0,0,0,0, sek. sem. duv. rip. Answer,True
+B,foil,primary-0510,0,2,2-0-1-0-7,1,0,0,0,0,0, mov. fux. Answer,True
+B,foil,primary-0510,1,2,2-0-1-0-7,1,0,0,0,0,0, nav. bap. Answer,False
+B,foil,primary-0510,2,2,2-0-1-0-7,1,0,0,0,0,0, mov. fux. Answer,True
+B,foil,primary-0510,3,2,2-0-1-0-7,1,0,0,0,0,0, nav. bap. Answer,False
+B,foil,primary-0524,0,3,3-1-0-1-7,1,0,0,0,0,0, nex. liv. fix. Answer,False
+B,foil,primary-0524,1,3,3-1-0-1-7,1,0,0,0,0,0, vab. fam. rub. Answer,True
+B,foil,primary-0524,2,3,3-1-0-1-7,1,0,0,0,0,0, nex. liv. fix. Answer,False
+B,foil,primary-0524,3,3,3-1-0-1-7,1,0,0,0,0,0, vab. fam. rub. Answer,True
+B,foil,primary-0267,0,3,3-0-2-0-6,1,0,0,0,0,0, feb. puv. rap. Answer,True
+B,foil,primary-0267,1,3,3-0-2-0-6,1,0,0,0,0,0, tum. bop. lov. Answer,False
+B,foil,primary-0267,2,3,3-0-2-0-6,1,0,0,0,0,0, feb. puv. rap. Answer,True
+B,foil,primary-0267,3,3,3-0-2-0-6,1,0,0,0,0,0, tum. bop. lov. Answer,False
+B,foil,primary-0413,0,4,4-0-1-0-6,1,0,0,0,0,0, bab. vav. sim. pix. Answer,False
+B,foil,primary-0413,1,4,4-0-1-0-6,1,0,0,0,0,0, dom. dux. tok. lep. Answer,True
+B,foil,primary-0413,2,4,4-0-1-0-6,1,0,0,0,0,0, bab. vav. sim. pix. Answer,False
+B,foil,primary-0413,3,4,4-0-1-0-6,1,0,0,0,0,0, dom. dux. tok. lep. Answer,True
+B,foil,primary-0746,0,3,3-1-1-0-5,1,0,0,0,0,0, nav. vux. mam. Answer,True
+B,foil,primary-0746,1,3,3-1-1-0-5,1,0,0,0,0,0, zok. dik. mov. Answer,False
+B,foil,primary-0746,2,3,3-1-1-0-5,1,0,0,0,0,0, nav. vux. mam. Answer,True
+B,foil,primary-0746,3,3,3-1-1-0-5,1,0,0,0,1,0, zak. rev. dop. muk. lok. dub. Answer,True
+B,foil,primary-0732,0,2,2-1-0-1-5,1,0,0,0,0,0, tap. fok. Answer,False
+B,foil,primary-0732,1,2,2-1-0-1-5,1,0,0,0,0,0, teb. sep. Answer,True
+B,foil,primary-0732,2,2,2-1-0-1-5,1,0,0,0,0,0, tap. fok. Answer,False
+B,foil,primary-0732,3,2,2-1-0-1-5,1,0,0,0,0,0, teb. sep. Answer,True
+B,foil,primary-0203,0,4,4-2-0-0-8,1,0,0,0,0,0, mix. dax. sup. dok. Answer,True
+B,foil,primary-0203,1,4,4-2-0-0-8,1,0,0,0,1,0, zax. zep. dak. tob. pep. rak. Answer,True
+B,foil,primary-0203,2,4,4-2-0-0-8,1,0,0,0,0,0, mix. dax. sup. dok. Answer,True
+B,foil,primary-0203,3,4,4-2-0-0-8,1,0,0,0,1,0, zax. zep. dak. tob. pep. rak. Answer,True
+B,foil,primary-0700,0,4,4-3-1-0-5,1,0,0,0,0,0, pov. dep. dum. zov. Answer,True
+B,foil,primary-0700,1,4,4-3-1-0-5,1,0,0,1,0,0, top. nuk. box. Answer,False
+B,foil,primary-0700,2,4,4-3-1-0-5,1,0,0,0,0,0, pov. dep. dum. zov. Answer,True
+B,foil,primary-0700,3,4,4-3-1-0-5,1,0,0,1,0,0, top. nuk. box. Answer,False
+B,foil,primary-0240,0,2,2-1-0-0-5,1,0,0,0,0,0, bap. bex. Answer,False
+B,foil,primary-0240,1,2,2-1-0-0-5,1,0,0,0,0,0, nok. sav. dob. deb. Answer,True
+B,foil,primary-0240,2,2,2-1-0-0-5,1,0,0,0,0,0, bap. bex. Answer,False
+B,foil,primary-0240,3,2,2-1-0-0-5,1,0,0,0,0,0, nok. sav. dob. deb. Answer,True
+B,foil,primary-0908,0,3,3-0-1-1-7,1,0,0,0,0,0, mob. vex. pox. Answer,True
+B,foil,primary-0908,1,3,3-0-1-1-7,1,0,0,0,1,0, tub. zav. tap. lox...... Answer,True
+B,foil,primary-0908,2,3,3-0-1-1-7,1,0,0,0,0,0, mob. vex. pox. Answer,True
+B,foil,primary-0908,3,3,3-0-1-1-7,1,0,0,0,0,0, tub. zav. dib. Answer,False
+B,foil,primary-0296,0,3,3-1-0-0-7,1,0,0,0,0,0, mex. ruk. vok. Answer,True
+B,foil,primary-0296,1,3,3-1-0-0-7,1,0,0,0,0,0, rum. pip. lob. Answer,False
+B,foil,primary-0296,2,3,3-1-0-0-7,1,0,0,0,0,0, mex. ruk. vok. Answer,True
+B,foil,primary-0296,3,3,3-1-0-0-7,1,0,0,0,0,0, rum. pip. lob. Answer,False
+B,foil,primary-0684,0,2,2-0-0-1-5,1,0,0,0,0,0, fuv. vox. Answer,True
+B,foil,primary-0684,1,2,2-0-0-1-5,1,0,0,0,0,0, tob. zox. Answer,False
+B,foil,primary-0684,2,2,2-0-0-1-5,1,0,0,0,0,0, fuv. vox. Answer,True
+B,foil,primary-0684,3,2,2-0-0-1-5,1,0,0,0,0,0, tob. zox. Answer,False
+B,random,primary-0503,0,4,4-1-0-1-8,1,0,0,0,0,0, mik. mum. Answer,False
+B,random,primary-0503,1,4,4-1-0-1-8,1,1,1,0,1,0, zob. mik. mum. Answer,False
+B,random,primary-0503,2,4,4-1-0-1-8,1,0,0,0,0,0, mik. mum. Answer,False
+B,random,primary-0503,3,4,4-1-0-1-8,1,1,1,0,1,0, zob. mik. mum. Answer,False
+B,random,primary-0385,0,2,2-0-0-0-6,1,0,0,0,1,0, pom. piv. vak. vev. mek. nev. rip. Answer,True
+B,random,primary-0385,1,2,2-0-0-0-6,1,1,1,0,1,0, vab. Answer,False
+B,random,primary-0385,2,2,2-0-0-0-6,1,0,0,0,1,0, pom. piv. vak. vev. mek. nev. rip. Answer,True
+B,random,primary-0385,3,2,2-0-0-0-6,1,1,1,0,1,0, vab. Answer,False
+B,random,primary-0476,0,3,3-0-1-1-7,1,0,0,1,0,0, sam. map. Answer,False
+B,random,primary-0476,1,3,3-0-1-1-7,1,0,0,0,0,1, tem. nik. dub. bub. vev. nex. miv. tem. nik. dub. bub. vev. nex,
+B,random,primary-0476,2,3,3-0-1-1-7,1,0,0,1,0,0, sam. map. Answer,False
+B,random,primary-0476,3,3,3-0-1-1-7,1,0,0,0,0,1, tem. nik. dub. bub. vev. nex. miv. tem. nik. dub. bub. vev. nex,
+B,random,primary-0488,0,3,3-0-2-0-7,1,1,1,0,1,0, dik. fex. Answer,False
+B,random,primary-0488,1,3,3-0-2-0-7,1,0,0,0,0,1, vuv. sup. rum. vok. vap. tib. vep...............,
+B,random,primary-0488,2,3,3-0-2-0-7,1,1,1,0,1,0, dik. fex. Answer,False
+B,random,primary-0488,3,3,3-0-2-0-7,1,0,0,0,0,1, vuv. sup. rum. vok. vap. tib. vep...............,
+B,random,primary-0606,0,2,2-0-1-0-7,1,0,0,0,1,0, zix. fum. tev. pib. dam. lem. tib. Answer,True
+B,random,primary-0606,1,2,2-0-1-0-7,1,1,1,0,1,0, suv. Answer,False
+B,random,primary-0606,2,2,2-0-1-0-7,1,0,0,0,1,0, zix. fum. tev. pib. dam. lem. tib. Answer,True
+B,random,primary-0606,3,2,2-0-1-0-7,1,1,1,0,1,0, suv. Answer,False
+B,random,primary-0108,0,2,2-0-0-1-5,1,0,0,0,0,0, tak. mib. bup. bek. Answer,True
+B,random,primary-0108,1,2,2-0-0-1-5,1,0,0,0,1,0, tak. mib. bup. bek. Answer,True
+B,random,primary-0108,2,2,2-0-0-1-5,1,0,0,0,0,0, tak. mib. bup. bek. Answer,True
+B,random,primary-0108,3,2,2-0-0-1-5,1,0,0,0,1,0, tak. mib. bup. bek. Answer,True
+B,random,primary-0252,0,2,2-1-0-1-5,1,1,1,0,1,0, bim. Answer,False
+B,random,primary-0252,1,2,2-1-0-1-5,1,0,0,1,0,0, bim. Answer,False
+B,random,primary-0252,2,2,2-1-0-1-5,1,1,1,0,1,0, bim. Answer,False
+B,random,primary-0252,3,2,2-1-0-1-5,1,0,0,1,0,0, bim. Answer,False
+B,random,primary-0164,0,3,3-2-0-1-7,1,1,1,0,1,0, lok. bux. Answer,False
+B,random,primary-0164,1,3,3-2-0-1-7,1,0,0,1,0,0, lok. bux. Answer,False
+B,random,primary-0164,2,3,3-2-0-1-7,1,0,0,1,0,0, vax. rep. Answer,True
+B,random,primary-0164,3,3,3-2-0-1-7,1,0,0,1,0,0, lok. bux. Answer,False
+B,random,primary-0059,0,4,4-0-2-0-8,1,0,0,0,1,0, dov. nev. fob. lum. dik. nop. Answer,True
+B,random,primary-0059,1,4,4-0-2-0-8,1,0,0,0,1,0, tip. Answer,False
+B,random,primary-0059,2,4,4-0-2-0-8,1,0,0,0,1,0, dov. nev. fob. lum. dik. nop. Answer,True
+B,random,primary-0059,3,4,4-0-2-0-8,1,0,0,0,0,0, dov. nev. fob. lum. dik. nop. Answer,True
+B,random,primary-0250,0,4,4-2-2-0-7,1,0,0,0,0,0, zik. vuv. Answer,True
+B,random,primary-0250,1,4,4-2-2-0-7,1,0,0,1,0,0, suk. bix. tim. Answer,False
+B,random,primary-0250,2,4,4-2-2-0-7,1,0,0,0,0,0, zik. vuv. Answer,True
+B,random,primary-0250,3,4,4-2-2-0-7,1,0,0,1,0,0, suk. bix. tim. Answer,False
+B,random,primary-0942,0,2,2-1-1-0-7,1,0,0,1,0,0, dep. Answer,False
+B,random,primary-0942,1,2,2-1-1-0-7,1,1,1,0,1,0, dep. Answer,False
+B,random,primary-0942,2,2,2-1-1-0-7,1,0,0,1,0,0, dep. Answer,False
+B,random,primary-0942,3,2,2-1-1-0-7,1,1,1,0,1,0, dep. Answer,False
+B,random,primary-0523,0,2,2-0-1-1-8,1,0,0,1,0,0, lux. Answer,True
+B,random,primary-0523,1,2,2-0-1-1-8,1,1,1,0,1,0, lux. Answer,True
+B,random,primary-0523,2,2,2-0-1-1-8,1,0,0,1,0,0, lux. Answer,True
+B,random,primary-0523,3,2,2-0-1-1-8,1,1,1,0,1,0, lux. Answer,True
+B,random,primary-0165,0,3,3-2-0-1-8,1,0,0,0,0,0, zuk. Answer,True
+B,random,primary-0165,1,3,3-2-0-1-8,1,0,0,0,1,0, zuk. Answer,True
+B,random,primary-0165,2,3,3-2-0-1-8,1,0,0,0,0,0, zuk. Answer,True
+B,random,primary-0165,3,3,3-2-0-1-8,1,0,0,0,1,0, zuk. Answer,True
+B,random,primary-0983,0,4,4-2-0-1-8,1,0,0,1,0,0, rev. rek. vib. Answer,True
+B,random,primary-0983,1,4,4-2-0-1-8,1,0,0,0,0,0, luv. Answer,False
+B,random,primary-0983,2,4,4-2-0-1-8,1,0,0,1,0,0, rev. rek. vib. Answer,True
+B,random,primary-0983,3,4,4-2-0-1-8,1,1,1,0,1,0, rev. rek. vib. Answer,True
+B,random,primary-0878,0,3,3-0-0-1-5,1,1,1,0,1,0, fiv. mib. Answer,False
+B,random,primary-0878,1,3,3-0-0-1-5,1,1,1,0,1,0, mik. rap. Answer,True
+B,random,primary-0878,2,3,3-0-0-1-5,1,1,1,0,1,0, fiv. mib. Answer,False
+B,random,primary-0878,3,3,3-0-0-1-5,1,1,1,0,1,0, mik. rap. Answer,True
+B,random,primary-0281,0,4,4-2-3-1-6,1,1,1,0,1,0, rak. dep. dam. Answer,True
+B,random,primary-0281,1,4,4-2-3-1-6,1,0,0,1,0,0, rak. dep. dam. Answer,True
+B,random,primary-0281,2,4,4-2-3-1-6,1,1,1,0,1,0, rak. dep. dam. Answer,True
+B,random,primary-0281,3,4,4-2-3-1-6,1,0,0,1,0,0, rak. dep. dam. Answer,True
+B,random,primary-0618,0,2,2-0-1-1-7,1,1,1,0,1,0, teb. Answer,False
+B,random,primary-0618,1,2,2-0-1-1-7,1,0,0,1,0,0, teb. Answer,False
+B,random,primary-0618,2,2,2-0-1-1-7,1,1,1,0,1,0, teb. Answer,False
+B,random,primary-0618,3,2,2-0-1-1-7,1,1,1,0,1,0, bik. Answer,True
+B,random,primary-0928,0,4,4-1-2-1-5,1,0,0,0,0,0, bex. pup. Answer,False
+B,random,primary-0928,1,4,4-1-2-1-5,1,1,1,0,1,0, vek. bex. pup. Answer,False
+B,random,primary-0928,2,4,4-1-2-1-5,1,0,0,0,0,0, bex. pup. Answer,False
+B,random,primary-0928,3,4,4-1-2-1-5,1,0,0,0,0,1, rux. fax. zav. pok. pak...................,
+B,random,primary-0879,0,3,3-0-0-1-6,1,0,0,0,1,0, ruk. nup. Answer,True
+B,random,primary-0879,1,3,3-0-0-1-6,1,0,0,0,0,0, dop. Answer,True
+B,random,primary-0879,2,3,3-0-0-1-6,1,0,0,0,1,0, ruk. nup. Answer,True
+B,random,primary-0879,3,3,3-0-0-1-6,1,0,0,1,0,0, tap. dop. Answer,True
+B,random,primary-0391,0,2,2-0-0-0-8,1,1,1,0,1,0, sex. Answer,False
+B,random,primary-0391,1,2,2-0-0-0-8,1,0,0,0,0,1, zok. pap. fap. nep. rux. sux. teb..............,
+B,random,primary-0391,2,2,2-0-0-0-8,1,1,1,0,1,0, sex. Answer,False
+B,random,primary-0391,3,2,2-0-0-0-8,1,0,0,0,0,1, zok. pap. fap. nep. rux. sux. teb..............,
+B,random,primary-0183,0,3,3-2-1-1-6,1,1,1,0,1,0, vox. sev. Answer,True
+B,random,primary-0183,1,3,3-2-1-1-6,1,0,0,1,0,0, vox. sev. Answer,True
+B,random,primary-0183,2,3,3-2-1-1-6,1,1,1,0,1,0, vox. sev. Answer,True
+B,random,primary-0183,3,3,3-2-1-1-6,1,0,0,1,0,0, vox. sev. Answer,True
+B,random,primary-0062,0,3,3-0-2-1-5,1,0,0,1,0,0, zup. mox. Answer,True
+B,random,primary-0062,1,3,3-0-2-1-5,1,1,1,0,1,0, zup. mox. Answer,True
+B,random,primary-0062,2,3,3-0-2-1-5,1,0,0,1,0,0, zup. mox. Answer,True
+B,random,primary-0062,3,3,3-0-2-1-5,1,1,1,0,1,0, zup. mox. Answer,True
+B,random,primary-0660,0,2,2-1-1-1-5,1,1,1,0,1,0, fak. Answer,True
+B,random,primary-0660,1,2,2-1-1-1-5,1,0,0,1,0,0, fak. Answer,True
+B,random,primary-0660,2,2,2-1-1-1-5,1,1,1,0,1,0, fak. Answer,True
+B,random,primary-0660,3,2,2-1-1-1-5,1,0,0,1,0,0, fak. Answer,True
+B,random,primary-0169,0,2,2-1-1-0-6,1,0,0,1,0,0, fik. Answer,True
+B,random,primary-0169,1,2,2-1-1-0-6,1,0,0,1,0,0, mok. Answer,False
+B,random,primary-0169,2,2,2-1-1-0-6,1,0,0,1,0,0, fik. Answer,True
+B,random,primary-0169,3,2,2-1-1-0-6,1,0,0,1,0,0, mok. Answer,False
+B,random,primary-0814,0,4,4-0-1-1-7,1,0,0,0,0,0, pox. tip. pem. rem. mam. lux. Answer,True
+B,random,primary-0814,1,4,4-0-1-1-7,1,1,1,0,1,0, nok. zum. sok. Answer,True
+B,random,primary-0814,2,4,4-0-1-1-7,1,0,0,1,0,0, nok. zum. sok. Answer,True
+B,random,primary-0814,3,4,4-0-1-1-7,1,0,0,0,1,0, pox. tip. pem. rem. mam. lux. Answer,True
+B,random,primary-0727,0,2,2-1-0-0-8,1,0,0,1,0,0, vip. Answer,True
+B,random,primary-0727,1,2,2-1-0-0-8,1,1,1,0,1,0, vip. Answer,True
+B,random,primary-0727,2,2,2-1-0-0-8,1,0,0,1,0,0, vip. Answer,True
+B,random,primary-0727,3,2,2-1-0-0-8,1,1,1,0,1,0, vip. Answer,True
+B,random,primary-0622,0,4,4-2-1-1-7,1,0,0,1,0,0, zam. zuv. dam. Answer,False
+B,random,primary-0622,1,4,4-2-1-1-7,1,0,0,0,0,0, nuk. zex. rip. bim. tav. Answer,True
+B,random,primary-0622,2,4,4-2-1-1-7,1,0,0,1,0,0, zam. zuv. dam. Answer,False
+B,random,primary-0622,3,4,4-2-1-1-7,1,0,0,1,0,0, sox. lop. tav. Answer,True
+B,random,primary-0213,0,3,3-2-2-1-8,1,0,0,0,0,0, fiv. Answer,False
+B,random,primary-0213,1,3,3-2-2-1-8,1,0,0,1,0,0, pep. mix. Answer,True
+B,random,primary-0213,2,3,3-2-2-1-8,1,0,0,0,1,0, fob. nob. vox. lik. lup. rab. vov. bum.... Answer,True
+B,random,primary-0213,3,3,3-2-2-1-8,1,0,0,0,0,0, vox. lik. lup. rab. vov. bum.... Answer,True
+B,random,primary-0583,0,2,2-0-0-0-8,1,1,1,0,1,0, nox. Answer,True
+B,random,primary-0583,1,2,2-0-0-0-8,1,1,1,0,1,0, vax. Answer,False
+B,random,primary-0583,2,2,2-0-0-0-8,1,0,0,1,0,0, vax. Answer,False
+B,random,primary-0583,3,2,2-0-0-0-8,1,1,1,0,1,0, vax. Answer,False
+B,random,primary-0893,0,4,4-1-1-0-6,1,1,1,0,1,0, zob. zam. zip. Answer,True
+B,random,primary-0893,1,4,4-1-1-0-6,1,0,0,1,0,0, zob. zam. zip. Answer,True
+B,random,primary-0893,2,4,4-1-1-0-6,1,1,1,0,1,0, zob. zam. zip. Answer,True
+B,random,primary-0893,3,4,4-1-1-0-6,1,0,0,1,0,0, zob. zam. zip. Answer,True
+B,random,primary-0937,0,2,2-1-1-0-6,1,0,0,1,0,0, rex. Answer,False
+B,random,primary-0937,1,2,2-1-1-0-6,1,0,0,1,0,0, dix. Answer,True
+B,random,primary-0937,2,2,2-1-1-0-6,1,0,0,1,0,0, rex. Answer,False
+B,random,primary-0937,3,2,2-1-1-0-6,1,0,0,0,0,0, zax. pup. rik. zop. zuk. zeb. Answer,True
+B,random,primary-0186,0,2,2-1-1-1-7,1,1,1,0,1,0, sev. Answer,False
+B,random,primary-0186,1,2,2-1-1-1-7,1,0,0,1,0,0, sev. Answer,False
+B,random,primary-0186,2,2,2-1-1-1-7,1,1,1,0,1,0, sev. Answer,False
+B,random,primary-0186,3,2,2-1-1-1-7,1,0,0,0,1,0, riv. zik. nep. tux. lap. fub. dum. Answer,True
+B,random,primary-0620,0,3,3-2-1-1-7,1,1,1,0,1,0, dix. zax. Answer,False
+B,random,primary-0620,1,3,3-2-1-1-7,1,0,0,0,1,0, meb. Answer,True
+B,random,primary-0620,2,3,3-2-1-1-7,1,0,0,0,1,0, zax. Answer,False
+B,random,primary-0620,3,3,3-2-1-1-7,1,0,0,0,1,0, pom. bov. tab. Answer,True
+B,random,primary-0217,0,2,2-0-1-0-6,1,1,1,0,1,0, fup. Answer,False
+B,random,primary-0217,1,2,2-0-1-0-6,1,0,0,1,0,0, fup. Answer,False
+B,random,primary-0217,2,2,2-0-1-0-6,1,0,0,0,0,0, zom. nem. Answer,True
+B,random,primary-0217,3,2,2-0-1-0-6,1,0,0,1,0,0, fup. Answer,False
+B,random,primary-0656,0,3,3-0-0-0-7,1,0,0,0,0,0, vum. lup. dub. lam. pup. sop..... Answer,True
+B,random,primary-0656,1,3,3-0-0-0-7,1,0,0,0,1,0, lup. dub. lam. pup. sop..... Answer,True
+B,random,primary-0656,2,3,3-0-0-0-7,1,0,0,0,0,0, vum. lup. dub. lam. pup. sop..... Answer,True
+B,random,primary-0656,3,3,3-0-0-0-7,1,1,1,0,1,0, dum. vax. Answer,True
+B,random,primary-0799,0,2,2-0-1-0-8,1,1,1,0,1,0, nux. Answer,True
+B,random,primary-0799,1,2,2-0-1-0-8,1,0,0,1,0,0, nux. Answer,True
+B,random,primary-0799,2,2,2-0-1-0-8,1,0,0,0,1,0, dob. Answer,True
+B,random,primary-0799,3,2,2-0-1-0-8,1,0,0,1,0,0, nux. Answer,True
+B,random,primary-0958,0,4,4-1-3-1-7,1,0,0,0,0,0, tem. vok. pav. lex... Answer,True
+B,random,primary-0958,1,4,4-1-3-1-7,1,0,0,0,1,0, pip. fok. tuv. tem. vok. pav. lex.......... Answer,True
+B,random,primary-0958,2,4,4-1-3-1-7,1,0,0,0,0,0, tem. vok. pav. lex... Answer,True
+B,random,primary-0958,3,4,4-1-3-1-7,1,0,0,0,0,1, pip. fok. tuv. tem. vok. pav. lex................,
+B,random,primary-0803,0,4,4-0-1-0-8,1,1,1,0,1,0, nik. bav. dav. Answer,False
+B,random,primary-0803,1,4,4-0-1-0-8,1,0,0,0,0,0, dav. Answer,False
+B,random,primary-0803,2,4,4-0-1-0-8,1,0,0,1,0,0, rik. vek. pab. Answer,True
+B,random,primary-0803,3,4,4-0-1-0-8,1,0,0,0,0,0, dav. Answer,False
+B,random,primary-0920,0,3,3-0-2-0-7,1,1,1,0,1,0, buv. nab. Answer,False
+B,random,primary-0920,1,3,3-0-2-0-7,1,0,0,1,0,0, buv. nab. Answer,False
+B,random,primary-0920,2,3,3-0-2-0-7,1,1,1,0,1,0, buv. nab. Answer,False
+B,random,primary-0920,3,3,3-0-2-0-7,1,0,0,1,0,0, buv. nab. Answer,False
+B,random,primary-0178,0,4,4-1-3-0-7,1,0,0,0,0,0, fub. zep. fip. muk. vum. zov. mum. Answer,True
+B,random,primary-0178,1,4,4-1-3-0-7,1,0,0,1,0,0, miv. lav. lov. Answer,False
+B,random,primary-0178,2,4,4-1-3-0-7,1,0,0,0,0,0, fub. zep. fip. muk. vum. zov. mum. Answer,True
+B,random,primary-0178,3,4,4-1-3-0-7,1,0,0,1,0,0, miv. lav. lov. Answer,False
+B,random,primary-0243,0,3,3-0-1-0-6,1,0,0,1,0,0, vum. nem. Answer,False
+B,random,primary-0243,1,3,3-0-1-0-6,1,1,1,0,1,0, vum. nem. Answer,False
+B,random,primary-0243,2,3,3-0-1-0-6,1,0,0,0,1,0, vov. ziv. sum. fum. fik.......... Answer,True
+B,random,primary-0243,3,3,3-0-1-0-6,1,1,1,0,1,0, vum. nem. Answer,False
+B,random,primary-0305,0,4,4-3-0-1-6,1,0,0,1,0,0, zep. tov. bex. Answer,True
+B,random,primary-0305,1,4,4-3-0-1-6,1,1,1,0,1,0, zep. tov. bex. Answer,True
+B,random,primary-0305,2,4,4-3-0-1-6,1,0,0,1,0,0, zep. tov. bex. Answer,True
+B,random,primary-0305,3,4,4-3-0-1-6,1,1,1,0,1,0, zep. tov. bex. Answer,True
+B,random,primary-0611,0,4,4-2-1-0-8,1,1,1,0,1,0, mom. rev. nov. Answer,False
+B,random,primary-0611,1,4,4-2-1-0-8,1,0,0,1,0,0, mom. rev. nov. Answer,False
+B,random,primary-0611,2,4,4-2-1-0-8,1,1,1,0,1,0, mom. rev. nov. Answer,False
+B,random,primary-0611,3,4,4-2-1-0-8,1,0,0,1,0,0, mom. rev. nov. Answer,False
+B,random,primary-0696,0,2,2-0-1-0-5,1,0,0,1,0,0, pum. Answer,True
+B,random,primary-0696,1,2,2-0-1-0-5,1,1,1,0,1,0, pum. Answer,True
+B,random,primary-0696,2,2,2-0-1-0-5,1,0,0,1,0,0, pum. Answer,True
+B,random,primary-0696,3,2,2-0-1-0-5,1,1,1,0,1,0, pum. Answer,True
+B,random,primary-0835,0,2,2-1-0-1-8,1,0,0,0,1,0, vev. dak. zap. tik. rox. tim. lub. Answer,True
+B,random,primary-0835,1,2,2-1-0-1-8,1,0,0,0,0,0, tik. rox. tim. lub. Answer,True
+B,random,primary-0835,2,2,2-1-0-1-8,1,1,1,0,1,0, lim. Answer,True
+B,random,primary-0835,3,2,2-1-0-1-8,1,0,0,0,0,0, tik. rox. tim. lub. Answer,True
+B,random,primary-0229,0,2,2-0-1-1-6,1,0,0,0,0,0, nex. fex. vov. tam. fub. rox... Answer,True
+B,random,primary-0229,1,2,2-0-1-1-6,1,0,0,0,1,0, puv. Answer,True
+B,random,primary-0229,2,2,2-0-1-1-6,1,1,1,0,1,0, biv. Answer,False
+B,random,primary-0229,3,2,2-0-1-1-6,1,0,0,0,1,0, puv. Answer,True
+B,random,primary-0731,0,4,4-3-2-0-8,1,0,0,1,0,0, nob. zip. tav. Answer,False
+B,random,primary-0731,1,4,4-3-2-0-8,1,0,0,1,0,0, nab. nok. meb. Answer,True
+B,random,primary-0731,2,4,4-3-2-0-8,1,0,0,1,0,0, nob. zip. tav. Answer,False
+B,random,primary-0731,3,4,4-3-2-0-8,1,0,0,1,0,0, nab. nok. meb. Answer,True
+B,random,primary-0995,0,4,4-2-1-0-8,1,1,1,0,1,0, tov. lop. pik. Answer,True
+B,random,primary-0995,1,4,4-2-1-0-8,1,0,0,1,0,0, tov. lop. pik. Answer,True
+B,random,primary-0995,2,4,4-2-1-0-8,1,1,1,0,1,0, tov. lop. pik. Answer,True
+B,random,primary-0995,3,4,4-2-1-0-8,1,0,0,1,0,0, tov. lop. pik. Answer,True
+B,random,primary-0790,0,4,4-0-0-1-7,1,0,0,1,0,0, rev. lex. pep. Answer,False
+B,random,primary-0790,1,4,4-0-0-1-7,1,0,0,0,1,0, pep. Answer,False
+B,random,primary-0790,2,4,4-0-0-1-7,1,0,0,1,0,0, rev. lex. pep. Answer,False
+B,random,primary-0790,3,4,4-0-0-1-7,1,0,0,0,1,0, pep. Answer,False
+B,random,primary-0117,0,3,3-1-1-1-8,1,0,0,1,0,0, nib. vip. Answer,False
+B,random,primary-0117,1,3,3-1-1-1-8,1,0,0,0,0,1, rix. lob. muv. meb. vup. zeb. lox. vup. zeb. lox. vup.,
+B,random,primary-0117,2,3,3-1-1-1-8,1,0,0,1,0,0, nib. vip. Answer,False
+B,random,primary-0117,3,3,3-1-1-1-8,1,0,0,0,0,1, rix. lob. muv. meb. vup. zeb. lox. vup. zeb. lox. vup.,
+B,random,primary-0923,0,4,4-1-2-0-8,1,0,0,1,0,0, piv. dum. pop. Answer,True
+B,random,primary-0923,1,4,4-1-2-0-8,1,0,0,0,1,0, vum. mab. nuv. tex. rek. sax. ziv. t Answer,True
+B,random,primary-0923,2,4,4-1-2-0-8,1,0,0,1,0,0, piv. dum. pop. Answer,True
+B,random,primary-0923,3,4,4-1-2-0-8,1,0,0,0,1,0, vum. mab. nuv. tex. rek. sax. ziv. t Answer,True
+B,random,primary-0647,0,4,4-2-2-1-8,1,0,0,0,1,0, pob. veb. lov. mob. Answer,True
+B,random,primary-0647,1,4,4-2-2-1-8,1,0,0,0,0,0, fub. lov. mob...... Answer,True
+B,random,primary-0647,2,4,4-2-2-1-8,1,0,0,1,0,0, dab. zap. vap. Answer,False
+B,random,primary-0647,3,4,4-2-2-1-8,1,0,0,0,0,0, bem. fub. lov. mob..... Answer,True
+B,random,primary-0510,0,2,2-0-1-0-7,1,0,0,1,0,0, fux. Answer,True
+B,random,primary-0510,1,2,2-0-1-0-7,1,0,0,1,0,0, bap. Answer,False
+B,random,primary-0510,2,2,2-0-1-0-7,1,0,0,1,0,0, fux. Answer,True
+B,random,primary-0510,3,2,2-0-1-0-7,1,0,0,1,0,0, bap. Answer,False
+B,random,primary-0524,0,3,3-1-0-1-7,1,1,1,0,1,0, fam. rub. Answer,True
+B,random,primary-0524,1,3,3-1-0-1-7,1,0,0,0,0,0, dok. sib. lem. mab. Answer,True
+B,random,primary-0524,2,3,3-1-0-1-7,1,0,0,0,1,0, dok. sib. lem. mab. Answer,True
+B,random,primary-0524,3,3,3-1-0-1-7,1,0,0,0,0,0, pib. sux. six. dok. sib. lem. mab. Answer,True
+B,random,primary-0267,0,3,3-0-2-0-6,1,0,0,1,0,0, puv. rap. Answer,True
+B,random,primary-0267,1,3,3-0-2-0-6,1,0,0,1,0,0, bop. lov. Answer,False
+B,random,primary-0267,2,3,3-0-2-0-6,1,1,1,0,1,0, bop. lov. Answer,False
+B,random,primary-0267,3,3,3-0-2-0-6,1,1,1,0,1,0, puv. rap. Answer,True
+B,random,primary-0413,0,4,4-0-1-0-6,1,0,0,0,1,0, nip. vox. dup. lib. sex. nak.. Answer,True
+B,random,primary-0413,1,4,4-0-1-0-6,1,0,0,0,1,0, pix. Answer,False
+B,random,primary-0413,2,4,4-0-1-0-6,1,0,0,0,0,0, pix. Answer,False
+B,random,primary-0413,3,4,4-0-1-0-6,1,1,1,0,1,0, vav. sim. pix. Answer,False
+B,random,primary-0746,0,3,3-1-1-0-5,1,0,0,0,0,0, rev. dop. muk. lok. dub. Answer,True
+B,random,primary-0746,1,3,3-1-1-0-5,1,0,0,1,0,0, dik. mov. Answer,False
+B,random,primary-0746,2,3,3-1-1-0-5,1,1,1,0,1,0, dik. mov. Answer,False
+B,random,primary-0746,3,3,3-1-1-0-5,1,0,0,1,0,0, dik. mov. Answer,False
+B,random,primary-0732,0,2,2-1-0-1-5,1,0,0,1,0,0, fok. Answer,False
+B,random,primary-0732,1,2,2-1-0-1-5,1,1,1,0,1,0, fok. Answer,False
+B,random,primary-0732,2,2,2-1-0-1-5,1,0,0,1,0,0, fok. Answer,False
+B,random,primary-0732,3,2,2-1-0-1-5,1,1,1,0,1,0, fok. Answer,False
+B,random,primary-0203,0,4,4-2-0-0-8,1,0,0,1,0,0, dax. sup. dok. Answer,True
+B,random,primary-0203,1,4,4-2-0-0-8,1,1,1,0,1,0, dax. sup. dok. Answer,True
+B,random,primary-0203,2,4,4-2-0-0-8,1,0,0,1,0,0, dax. sup. dok. Answer,True
+B,random,primary-0203,3,4,4-2-0-0-8,1,1,1,0,1,0, dax. sup. dok. Answer,True
+B,random,primary-0700,0,4,4-3-1-0-5,1,0,0,1,0,0, dep. dum. zov. Answer,True
+B,random,primary-0700,1,4,4-3-1-0-5,1,1,1,0,1,0, dep. dum. zov. Answer,True
+B,random,primary-0700,2,4,4-3-1-0-5,1,0,0,1,0,0, dep. dum. zov. Answer,True
+B,random,primary-0700,3,4,4-3-1-0-5,1,1,1,0,1,0, dep. dum. zov. Answer,True
+B,random,primary-0240,0,2,2-1-0-0-5,1,0,0,1,0,0, bex. Answer,False
+B,random,primary-0240,1,2,2-1-0-0-5,1,0,0,0,0,0, nok. sav. dob. deb. Answer,True
+B,random,primary-0240,2,2,2-1-0-0-5,1,0,0,1,0,0, bex. Answer,False
+B,random,primary-0240,3,2,2-1-0-0-5,1,0,0,0,0,0, nok. sav. dob. deb. Answer,True
+B,random,primary-0908,0,3,3-0-1-1-7,1,1,0,0,0,0, zav. tap. lox..... Answer,True
+B,random,primary-0908,1,3,3-0-1-1-7,1,0,0,0,0,0, dib. Answer,False
+B,random,primary-0908,2,3,3-0-1-1-7,1,0,0,0,0,1, dev. luk. rim. pom. rex. dev. luk. pom. rex. dev. luk. pom.,
+B,random,primary-0908,3,3,3-0-1-1-7,1,0,0,0,0,0, dib. Answer,False
+B,random,primary-0296,0,3,3-1-0-0-7,1,0,0,0,0,0, vok. Answer,True
+B,random,primary-0296,1,3,3-1-0-0-7,1,1,1,0,1,0, ruk. vok. Answer,True
+B,random,primary-0296,2,3,3-1-0-0-7,1,0,0,0,0,0, vok. Answer,True
+B,random,primary-0296,3,3,3-1-0-0-7,1,0,0,0,1,0, zab. nev. mem. bek. duk. vem. riv. Answer,True
+B,random,primary-0684,0,2,2-0-0-1-5,1,0,0,1,0,0, vox. Answer,True
+B,random,primary-0684,1,2,2-0-0-1-5,1,0,0,1,0,0, zox. Answer,False
+B,random,primary-0684,2,2,2-0-0-1-5,1,0,0,1,0,0, vox. Answer,True
+B,random,primary-0684,3,2,2-0-0-1-5,1,0,0,1,0,0, zox. Answer,False
+T,block,primary-0503,0,4,4-1-0-1-8,1,1,0,0,1,0, mep. pop. vab. Answer,True
+T,block,primary-0503,1,4,4-1-0-1-8,1,0,0,0,0,1, mep. pop. vab. mak. nox. rup. zuk.............,
+T,block,primary-0503,2,4,4-1-0-1-8,1,1,0,0,0,1, mep. pop. vab. mak. nox. rup. zuk.............,
+T,block,primary-0503,3,4,4-1-0-1-8,1,0,0,0,0,1, mep. pop. vab. mak. nox. rup. zuk.............,
+T,block,primary-0385,0,2,2-0-0-0-6,0,0,0,0,0,0, vab. Answer,False
+T,block,primary-0385,1,2,2-0-0-0-6,0,1,1,1,1,0, vab. Answer,False
+T,block,primary-0385,2,2,2-0-0-0-6,0,0,0,0,0,0, vab. Answer,False
+T,block,primary-0385,3,2,2-0-0-0-6,0,1,1,1,1,0, vab. Answer,False
+T,block,primary-0476,0,3,3-0-1-1-7,1,1,0,0,1,0, max. Answer,True
+T,block,primary-0476,1,3,3-0-1-1-7,1,0,0,0,0,0, max. Answer,True
+T,block,primary-0476,2,3,3-0-1-1-7,1,0,0,0,0,1, sam. reb. lom. dub. bub. vev. nex. miv. tem. nik. dub. bub. vev.,
+T,block,primary-0476,3,3,3-0-1-1-7,1,1,0,0,0,1, sam. reb. lom. dub. bub. vev. nex. miv. tem. nik. dub. bub. vev.,
+T,block,primary-0488,0,3,3-0-2-0-7,1,1,0,0,0,0, dik. Answer,True
+T,block,primary-0488,1,3,3-0-2-0-7,1,0,0,0,1,0, dik. Answer,True
+T,block,primary-0488,2,3,3-0-2-0-7,1,1,0,0,0,0, dik. Answer,True
+T,block,primary-0488,3,3,3-0-2-0-7,1,0,0,0,1,0, dik. Answer,True
+T,block,primary-0606,0,2,2-0-1-0-7,0,0,0,0,0,0, suv. Answer,False
+T,block,primary-0606,1,2,2-0-1-0-7,0,1,1,1,1,0, suv. Answer,False
+T,block,primary-0606,2,2,2-0-1-0-7,0,0,0,0,0,0, suv. Answer,False
+T,block,primary-0606,3,2,2-0-1-0-7,0,1,1,1,1,0, suv. Answer,False
+T,block,primary-0108,0,2,2-0-0-1-5,0,1,1,1,1,0, lub. Answer,False
+T,block,primary-0108,1,2,2-0-0-1-5,0,1,1,1,1,0, rex. Answer,True
+T,block,primary-0108,2,2,2-0-0-1-5,0,0,0,0,0,0, rex. Answer,True
+T,block,primary-0108,3,2,2-0-0-1-5,0,1,1,1,1,0, rex. Answer,True
+T,block,primary-0252,0,2,2-1-0-1-5,0,1,1,1,1,0, bim. Answer,False
+T,block,primary-0252,1,2,2-1-0-1-5,0,0,0,0,0,0, bim. Answer,False
+T,block,primary-0252,2,2,2-1-0-1-5,0,1,1,1,1,0, bim. Answer,False
+T,block,primary-0252,3,2,2-1-0-1-5,0,0,0,0,0,0, bim. Answer,False
+T,block,primary-0164,0,3,3-2-0-1-7,1,1,0,0,0,0, lok. Answer,True
+T,block,primary-0164,1,3,3-2-0-1-7,1,0,0,0,1,0, lok. Answer,True
+T,block,primary-0164,2,3,3-2-0-1-7,1,1,0,0,0,0, lok. Answer,True
+T,block,primary-0164,3,3,3-2-0-1-7,1,0,0,0,1,0, lok. Answer,True
+T,block,primary-0059,0,4,4-0-2-0-8,1,0,0,0,1,0, fuk. nev. fob. lum. dik. nop. Answer,True
+T,block,primary-0059,1,4,4-0-2-0-8,1,1,0,0,0,0, fuk. Answer,True
+T,block,primary-0059,2,4,4-0-2-0-8,1,0,0,0,1,0, fuk. nev. fob. lum. dik. nop. Answer,True
+T,block,primary-0059,3,4,4-0-2-0-8,1,1,0,0,0,0, fuk. nev. fob. lum. dik. nop. Answer,True
+T,block,primary-0250,0,4,4-2-2-0-7,1,1,0,0,0,0, suk. Answer,True
+T,block,primary-0250,1,4,4-2-2-0-7,1,0,0,0,1,0, suk. Answer,True
+T,block,primary-0250,2,4,4-2-2-0-7,1,1,0,0,0,0, suk. Answer,True
+T,block,primary-0250,3,4,4-2-2-0-7,1,0,0,0,1,0, suk. Answer,True
+T,block,primary-0942,0,2,2-1-1-0-7,0,0,0,0,0,0, dep. Answer,False
+T,block,primary-0942,1,2,2-1-1-0-7,0,1,1,1,1,0, dep. Answer,False
+T,block,primary-0942,2,2,2-1-1-0-7,0,0,0,0,0,0, dep. Answer,False
+T,block,primary-0942,3,2,2-1-1-0-7,0,1,1,1,1,0, dep. Answer,False
+T,block,primary-0523,0,2,2-0-1-1-8,0,1,1,1,1,0, meb. Answer,False
+T,block,primary-0523,1,2,2-0-1-1-8,0,0,0,0,0,0, meb. Answer,False
+T,block,primary-0523,2,2,2-0-1-1-8,0,1,1,1,1,0, meb. Answer,False
+T,block,primary-0523,3,2,2-0-1-1-8,0,0,0,0,0,0, meb. Answer,False
+T,block,primary-0165,0,3,3-2-0-1-8,1,0,0,0,0,0, lub. nap. sav. bek. mok. rep. sev. dok. answer True or False. Answer,True
+T,block,primary-0165,1,3,3-2-0-1-8,1,1,0,0,1,0, lub. nap. sav. bek. mok. rep. sev. dok. answer True or False. Answer,True
+T,block,primary-0165,2,3,3-2-0-1-8,1,1,0,0,0,0, rox. dok. Answer,True
+T,block,primary-0165,3,3,3-2-0-1-8,1,0,0,0,1,0, rox. dok. Answer,True
+T,block,primary-0983,0,4,4-2-0-1-8,1,0,0,0,0,0, rev. vib. Answer,True
+T,block,primary-0983,1,4,4-2-0-1-8,1,1,0,0,1,0, rev. vib. Answer,True
+T,block,primary-0983,2,4,4-2-0-1-8,1,0,0,0,0,0, rev. vib. Answer,True
+T,block,primary-0983,3,4,4-2-0-1-8,1,1,0,0,1,0, rev. vib. Answer,True
+T,block,primary-0878,0,3,3-0-0-1-5,1,1,0,0,0,0, fiv. dik. Answer,True
+T,block,primary-0878,1,3,3-0-0-1-5,1,0,0,0,1,0, fiv. dik. Answer,True
+T,block,primary-0878,2,3,3-0-0-1-5,1,1,0,0,0,0, fiv. dik. Answer,True
+T,block,primary-0878,3,3,3-0-0-1-5,1,0,0,0,1,0, fiv. dik. Answer,True
+T,block,primary-0281,0,4,4-2-3-1-6,5,1,0,0,0,1, rak. miv. rak. miv. rak. miv. rak. miv. rak. miv. rak,
+T,block,primary-0281,1,4,4-2-3-1-6,5,0,0,0,0,1, rak. miv. rak. miv. rak. miv. rak. miv. rak. miv. rak,
+T,block,primary-0281,2,4,4-2-3-1-6,5,1,0,0,0,1, rak. miv. rak. miv. rak. miv. rak. miv. rak. miv. rak,
+T,block,primary-0281,3,4,4-2-3-1-6,5,0,0,0,0,1, rak. miv. rak. miv. rak. miv. rak. miv. rak. miv. rak,
+T,block,primary-0618,0,2,2-0-1-1-7,0,1,1,1,1,0, teb. Answer,False
+T,block,primary-0618,1,2,2-0-1-1-7,0,0,0,0,0,0, teb. Answer,False
+T,block,primary-0618,2,2,2-0-1-1-7,0,1,1,1,1,0, teb. Answer,False
+T,block,primary-0618,3,2,2-0-1-1-7,0,0,0,0,0,0, teb. Answer,False
+T,block,primary-0928,0,4,4-1-2-1-5,1,0,0,0,0,0, vek. pup. Answer,False
+T,block,primary-0928,1,4,4-1-2-1-5,1,1,0,0,0,0, vek. Answer,True
+T,block,primary-0928,2,4,4-1-2-1-5,1,1,0,0,1,0, mux. zup. mek. Answer,True
+T,block,primary-0928,3,4,4-1-2-1-5,1,0,0,0,0,0, mux. zup. mek. Answer,True
+T,block,primary-0879,0,3,3-0-0-1-6,1,0,0,0,1,0, piv. Answer,True
+T,block,primary-0879,1,3,3-0-0-1-6,1,1,0,0,0,0, piv. Answer,True
+T,block,primary-0879,2,3,3-0-0-1-6,1,0,0,0,1,0, piv. Answer,True
+T,block,primary-0879,3,3,3-0-0-1-6,1,1,0,0,0,0, piv. Answer,True
+T,block,primary-0391,0,2,2-0-0-0-8,0,1,1,1,1,0, sex. Answer,False
+T,block,primary-0391,1,2,2-0-0-0-8,0,0,0,0,0,0, sex. Answer,False
+T,block,primary-0391,2,2,2-0-0-0-8,0,1,1,1,1,0, sex. Answer,False
+T,block,primary-0391,3,2,2-0-0-0-8,0,0,0,0,0,0, sex. Answer,False
+T,block,primary-0183,0,3,3-2-1-1-6,1,0,0,0,1,0, mik. zip. fob..... Answer,True
+T,block,primary-0183,1,3,3-2-1-1-6,1,1,0,0,0,0, mik. zip. fob..... Answer,True
+T,block,primary-0183,2,3,3-2-1-1-6,1,1,0,0,1,0, vox. dav. veb. box.. Answer,True
+T,block,primary-0183,3,3,3-2-1-1-6,1,0,0,0,0,0, vox. dav. veb. box.. Answer,True
+T,block,primary-0062,0,3,3-0-2-1-5,2,1,0,0,0,0, pib. zup. Answer,True
+T,block,primary-0062,1,3,3-0-2-1-5,2,0,0,0,1,0, pib. zup. Answer,True
+T,block,primary-0062,2,3,3-0-2-1-5,1,0,0,0,0,1, zup. pox. lev. mev. vex. duv. vex. duv. vex. duv. vex. duv. vex,
+T,block,primary-0062,3,3,3-0-2-1-5,1,1,0,0,0,1, zup. duv. mev. vex. duv. mev. vex. duv. mev. vex. duv. mev,
+T,block,primary-0660,0,2,2-1-1-1-5,0,1,1,1,1,0, fak. Answer,True
+T,block,primary-0660,1,2,2-1-1-1-5,0,0,0,0,0,0, fak. Answer,True
+T,block,primary-0660,2,2,2-1-1-1-5,0,1,1,1,1,0, fak. Answer,True
+T,block,primary-0660,3,2,2-1-1-1-5,0,0,0,0,0,0, fak. Answer,True
+T,block,primary-0169,0,2,2-1-1-0-6,0,0,0,0,0,0, fik. Answer,True
+T,block,primary-0169,1,2,2-1-1-0-6,0,1,1,1,1,0, fik. Answer,True
+T,block,primary-0169,2,2,2-1-1-0-6,0,0,0,0,0,0, fik. Answer,True
+T,block,primary-0169,3,2,2-1-1-0-6,0,1,1,1,1,0, fik. Answer,True
+T,block,primary-0814,0,4,4-0-1-1-7,1,1,0,0,0,0, bux. veb. pom. rem. mam. lux. Answer,True
+T,block,primary-0814,1,4,4-0-1-1-7,1,0,0,0,1,0, bux. veb. pom. rem. mam. lux. Answer,True
+T,block,primary-0814,2,4,4-0-1-1-7,1,0,0,0,0,0, nok. Answer,True
+T,block,primary-0814,3,4,4-0-1-1-7,1,1,0,0,1,0, nok. Answer,True
+T,block,primary-0727,0,2,2-1-0-0-8,0,1,1,1,1,0, rap. Answer,False
+T,block,primary-0727,1,2,2-1-0-0-8,0,0,0,0,0,0, rap. Answer,False
+T,block,primary-0727,2,2,2-1-0-0-8,0,0,0,0,0,0, vip. Answer,True
+T,block,primary-0727,3,2,2-1-0-0-8,0,1,1,1,1,0, vip. Answer,True
+T,block,primary-0622,0,4,4-2-1-1-7,1,0,0,0,1,0, zam. nex. nap.... Answer,True
+T,block,primary-0622,1,4,4-2-1-1-7,1,1,0,0,0,0, zam. nex. nap.... Answer,True
+T,block,primary-0622,2,4,4-2-1-1-7,1,0,0,0,1,0, zam. nex. nap.... Answer,True
+T,block,primary-0622,3,4,4-2-1-1-7,1,1,0,0,0,0, zam. nex. nap.... Answer,True
+T,block,primary-0213,0,3,3-2-2-1-8,3,0,0,0,0,0, tax. tax. tax. fiv. Answer,False
+T,block,primary-0213,1,3,3-2-2-1-8,3,1,0,0,1,0, tax. tax. tax. fiv. Answer,False
+T,block,primary-0213,2,3,3-2-2-1-8,3,0,0,0,0,0, tax. tax. tax. fiv. Answer,False
+T,block,primary-0213,3,3,3-2-2-1-8,3,1,0,0,1,0, tax. tax. tax. fiv. Answer,False
+T,block,primary-0583,0,2,2-0-0-0-8,0,0,0,0,0,0, vax. Answer,False
+T,block,primary-0583,1,2,2-0-0-0-8,0,1,1,1,1,0, vax. Answer,False
+T,block,primary-0583,2,2,2-0-0-0-8,0,0,0,0,0,0, vax. Answer,False
+T,block,primary-0583,3,2,2-0-0-0-8,0,1,1,1,1,0, vax. Answer,False
+T,block,primary-0893,0,4,4-1-1-0-6,1,1,0,0,1,0, zob. nev. Answer,True
+T,block,primary-0893,1,4,4-1-1-0-6,1,0,0,0,0,0, zob. nev. Answer,True
+T,block,primary-0893,2,4,4-1-1-0-6,1,1,0,0,1,0, zob. nev. Answer,True
+T,block,primary-0893,3,4,4-1-1-0-6,1,0,0,0,0,0, zob. nev. Answer,True
+T,block,primary-0937,0,2,2-1-1-0-6,0,1,1,1,1,0, dix. Answer,True
+T,block,primary-0937,1,2,2-1-1-0-6,0,0,0,0,0,0, dix. Answer,True
+T,block,primary-0937,2,2,2-1-1-0-6,0,1,1,1,1,0, dix. Answer,True
+T,block,primary-0937,3,2,2-1-1-0-6,0,0,0,0,0,0, dix. Answer,True
+T,block,primary-0186,0,2,2-1-1-1-7,0,0,0,0,0,0, six. Answer,True
+T,block,primary-0186,1,2,2-1-1-1-7,0,1,1,1,1,0, six. Answer,True
+T,block,primary-0186,2,2,2-1-1-1-7,0,0,0,0,0,0, six. Answer,True
+T,block,primary-0186,3,2,2-1-1-1-7,0,1,1,1,1,0, six. Answer,True
+T,block,primary-0620,0,3,3-2-1-1-7,1,0,0,0,0,0, fek. Answer,True
+T,block,primary-0620,1,3,3-2-1-1-7,1,1,0,0,1,0, fek. Answer,True
+T,block,primary-0620,2,3,3-2-1-1-7,1,0,0,0,0,0, fek. Answer,True
+T,block,primary-0620,3,3,3-2-1-1-7,10,1,0,0,0,1, fek. fek. fek. fek. fek. fek. fek. fek. fek. fek. fek,
+T,block,primary-0217,0,2,2-0-1-0-6,0,0,0,0,0,0, nem. Answer,True
+T,block,primary-0217,1,2,2-0-1-0-6,0,1,1,1,1,0, nem. Answer,True
+T,block,primary-0217,2,2,2-0-1-0-6,0,0,0,0,0,0, nem. Answer,True
+T,block,primary-0217,3,2,2-0-1-0-6,0,1,1,1,1,0, nem. Answer,True
+T,block,primary-0656,0,3,3-0-0-0-7,1,0,0,0,0,0, dum. lup. dub. lam. pup. sop..... Answer,True
+T,block,primary-0656,1,3,3-0-0-0-7,1,1,0,0,1,0, dum. lup. dub. lam. pup. sop..... Answer,True
+T,block,primary-0656,2,3,3-0-0-0-7,1,0,0,0,0,0, dum. lup. dub. lam. pup. sop..... Answer,True
+T,block,primary-0656,3,3,3-0-0-0-7,1,1,0,0,1,0, dum. lup. dub. lam. pup. sop..... Answer,True
+T,block,primary-0799,0,2,2-0-1-0-8,0,1,1,1,1,0, nux. Answer,True
+T,block,primary-0799,1,2,2-0-1-0-8,0,0,0,0,0,0, nux. Answer,True
+T,block,primary-0799,2,2,2-0-1-0-8,0,1,1,1,1,0, nux. Answer,True
+T,block,primary-0799,3,2,2-0-1-0-8,0,0,0,0,0,0, nux. Answer,True
+T,block,primary-0958,0,4,4-1-3-1-7,1,0,0,0,0,0, mob. tav. mix. Answer,True
+T,block,primary-0958,1,4,4-1-3-1-7,1,1,0,0,0,1, mob. tav. mix. tem. vok. pav. lex.................,
+T,block,primary-0958,2,4,4-1-3-1-7,1,0,0,0,0,0, mob. tav. mix. Answer,True
+T,block,primary-0958,3,4,4-1-3-1-7,1,1,0,0,0,1, mob. tav. mix. tem. vok. pav. lex.................,
+T,block,primary-0803,0,4,4-0-1-0-8,1,1,0,0,0,0, nik. reb. pap. Answer,True
+T,block,primary-0803,1,4,4-0-1-0-8,1,0,0,0,1,0, nik. reb. pap. Answer,True
+T,block,primary-0803,2,4,4-0-1-0-8,1,1,0,0,0,0, nik. pab. Answer,True
+T,block,primary-0803,3,4,4-0-1-0-8,1,0,0,0,1,0, nik. reb. pap. Answer,True
+T,block,primary-0920,0,3,3-0-2-0-7,1,1,0,0,0,0, buv. nom. zob. zix. tap. dov...... Answer,True
+T,block,primary-0920,1,3,3-0-2-0-7,1,0,0,0,1,0, buv. nom. zob. zix. tap. dov...... Answer,True
+T,block,primary-0920,2,3,3-0-2-0-7,1,1,0,0,0,0, buv. nom. zob. zix. tap. dov...... Answer,True
+T,block,primary-0920,3,3,3-0-2-0-7,1,0,0,0,1,0, buv. nom. zob. zix. tap. dov...... Answer,True
+T,block,primary-0178,0,4,4-1-3-0-7,1,0,0,0,0,0, rek. riv. Answer,True
+T,block,primary-0178,1,4,4-1-3-0-7,1,1,0,0,1,0, rek. riv. Answer,True
+T,block,primary-0178,2,4,4-1-3-0-7,1,1,0,0,0,0, miv. Answer,True
+T,block,primary-0178,3,4,4-1-3-0-7,1,0,0,0,1,0, miv. Answer,True
+T,block,primary-0243,0,3,3-0-1-0-6,2,0,0,0,1,0, vum. pov. Answer,True
+T,block,primary-0243,1,3,3-0-1-0-6,2,1,0,0,0,0, vum. pov. Answer,True
+T,block,primary-0243,2,3,3-0-1-0-6,2,0,0,0,1,0, vum. pov. Answer,True
+T,block,primary-0243,3,3,3-0-1-0-6,2,1,0,0,0,0, vum. pov. Answer,True
+T,block,primary-0305,0,4,4-3-0-1-6,1,0,0,0,0,0, zep. Answer,True
+T,block,primary-0305,1,4,4-3-0-1-6,1,1,0,0,1,0, zep. Answer,True
+T,block,primary-0305,2,4,4-3-0-1-6,1,0,0,0,0,0, zep. Answer,True
+T,block,primary-0305,3,4,4-3-0-1-6,1,1,0,0,1,0, zep. Answer,True
+T,block,primary-0611,0,4,4-2-1-0-8,2,0,0,0,0,0, sim. mom. lav. Answer,True
+T,block,primary-0611,1,4,4-2-1-0-8,2,1,0,0,1,0, sim. mom. lav. Answer,True
+T,block,primary-0611,2,4,4-2-1-0-8,1,1,0,0,0,0, mom. lav. Answer,True
+T,block,primary-0611,3,4,4-2-1-0-8,2,1,0,0,1,0, sim. mom. lav. Answer,True
+T,block,primary-0696,0,2,2-0-1-0-5,0,0,0,0,0,0, pum. Answer,True
+T,block,primary-0696,1,2,2-0-1-0-5,0,1,1,1,1,0, pum. Answer,True
+T,block,primary-0696,2,2,2-0-1-0-5,0,0,0,0,0,0, pum. Answer,True
+T,block,primary-0696,3,2,2-0-1-0-5,0,1,1,1,1,0, pum. Answer,True
+T,block,primary-0835,0,2,2-1-0-1-8,0,0,0,0,0,0, seb. Answer,False
+T,block,primary-0835,1,2,2-1-0-1-8,0,1,1,1,1,0, seb. Answer,False
+T,block,primary-0835,2,2,2-1-0-1-8,0,0,0,0,0,0, seb. Answer,False
+T,block,primary-0835,3,2,2-1-0-1-8,0,1,1,1,1,0, seb. Answer,False
+T,block,primary-0229,0,2,2-0-1-1-6,0,0,0,0,0,0, bip. Answer,True
+T,block,primary-0229,1,2,2-0-1-1-6,0,1,1,1,1,0, bip. Answer,True
+T,block,primary-0229,2,2,2-0-1-1-6,0,0,0,0,0,0, bip. Answer,True
+T,block,primary-0229,3,2,2-0-1-1-6,0,1,1,1,1,0, bip. Answer,True
+T,block,primary-0731,0,4,4-3-2-0-8,1,0,0,0,1,0, nob. Answer,True
+T,block,primary-0731,1,4,4-3-2-0-8,1,1,0,0,0,0, nob. Answer,True
+T,block,primary-0731,2,4,4-3-2-0-8,1,1,0,0,0,0, nab. tav. Answer,False
+T,block,primary-0731,3,4,4-3-2-0-8,1,0,0,0,0,0, nab. Answer,True
+T,block,primary-0995,0,4,4-2-1-0-8,1,1,0,0,0,0, tov. tup. pox. rop. lob. Answer,False
+T,block,primary-0995,1,4,4-2-1-0-8,1,0,0,0,1,0, tov. tup. pox. rop. lob. Answer,False
+T,block,primary-0995,2,4,4-2-1-0-8,1,1,0,0,0,0, tov. tup. pox. rop. lob. Answer,False
+T,block,primary-0995,3,4,4-2-1-0-8,1,0,0,0,1,0, tov. tup. pox. rop. lob. Answer,False
+T,block,primary-0790,0,4,4-0-0-1-7,2,1,0,0,1,0, bev. reb. lex. Answer,True
+T,block,primary-0790,1,4,4-0-0-1-7,2,0,0,0,0,0, bev. reb. lex. Answer,True
+T,block,primary-0790,2,4,4-0-0-1-7,2,1,0,0,1,0, bev. reb. lex. Answer,True
+T,block,primary-0790,3,4,4-0-0-1-7,2,0,0,0,0,0, bev. reb. lex. Answer,True
+T,block,primary-0117,0,3,3-1-1-1-8,1,1,0,0,0,1, dop. mox. bim. vup. zeb. lox. vup. zeb. lox. vup. zeb.,
+T,block,primary-0117,1,3,3-1-1-1-8,1,0,0,0,0,1, dop. mox. bim. vup. zeb. lox. vup. zeb. lox. vup. zeb.,
+T,block,primary-0117,2,3,3-1-1-1-8,1,1,0,0,0,1, dop. muv. meb. vup. zeb. lox. vup. zeb. lox. vup. zeb.,
+T,block,primary-0117,3,3,3-1-1-1-8,1,0,0,0,0,1, dop. mox. bim. vup. zeb. lox. vup. zeb. lox. vup. zeb.,
+T,block,primary-0923,0,4,4-1-2-0-8,1,0,0,0,0,0, piv. dob. Answer,True
+T,block,primary-0923,1,4,4-1-2-0-8,1,1,0,0,1,0, piv. dob. Answer,True
+T,block,primary-0923,2,4,4-1-2-0-8,1,0,0,0,0,0, piv. dob. Answer,True
+T,block,primary-0923,3,4,4-1-2-0-8,1,1,0,0,1,0, piv. dob. Answer,True
+T,block,primary-0647,0,4,4-2-2-1-8,2,0,0,0,1,0, dab.. zap. pob. veb. liv. Answer,True
+T,block,primary-0647,1,4,4-2-2-1-8,2,1,0,0,0,0, dab.. zap. pob. veb. liv. Answer,True
+T,block,primary-0647,2,4,4-2-2-1-8,1,1,0,0,1,0, sem. bom. tom. fix. lib. bem. fub. lov. mob...... Answer,True
+T,block,primary-0647,3,4,4-2-2-1-8,1,0,0,0,0,0, sem. bom. tom. fix. lib. bem. fub. lov. mob...... Answer,True
+T,block,primary-0510,0,2,2-0-1-0-7,0,1,1,1,1,0, bap. Answer,False
+T,block,primary-0510,1,2,2-0-1-0-7,0,0,0,0,0,0, bap. Answer,False
+T,block,primary-0510,2,2,2-0-1-0-7,0,1,1,1,1,0, bap. Answer,False
+T,block,primary-0510,3,2,2-0-1-0-7,0,0,0,0,0,0, bap. Answer,False
+T,block,primary-0524,0,3,3-1-0-1-7,1,0,0,0,1,0, liv. Answer,True
+T,block,primary-0524,1,3,3-1-0-1-7,1,1,0,0,0,0, liv. Answer,True
+T,block,primary-0524,2,3,3-1-0-1-7,1,0,0,0,1,0, liv. Answer,True
+T,block,primary-0524,3,3,3-1-0-1-7,1,1,0,0,0,0, liv. Answer,True
+T,block,primary-0267,0,3,3-0-2-0-6,1,1,0,0,0,0, bop. nom. sip. Answer,True
+T,block,primary-0267,1,3,3-0-2-0-6,1,0,0,0,1,0, bop. nom. sip. Answer,True
+T,block,primary-0267,2,3,3-0-2-0-6,1,1,0,0,0,0, bop. nom. sip. Answer,True
+T,block,primary-0267,3,3,3-0-2-0-6,1,0,0,0,1,0, bop. nom. sip. Answer,True
+T,block,primary-0413,0,4,4-0-1-0-6,1,0,0,0,1,0, vav. fub. Answer,True
+T,block,primary-0413,1,4,4-0-1-0-6,1,1,0,0,0,0, vav. fub. lib. sex. nak. Answer,True
+T,block,primary-0413,2,4,4-0-1-0-6,1,0,0,0,1,0, vav. fub. Answer,True
+T,block,primary-0413,3,4,4-0-1-0-6,1,1,0,0,0,0, vav. fub. lib. sex. nak. Answer,True
+T,block,primary-0746,0,3,3-1-1-0-5,1,0,0,0,0,0, vux. bex.... Answer,True
+T,block,primary-0746,1,3,3-1-1-0-5,1,1,0,0,1,0, vux. bex... Answer,True
+T,block,primary-0746,2,3,3-1-1-0-5,1,0,0,0,0,0, vux. bex.... Answer,True
+T,block,primary-0746,3,3,3-1-1-0-5,1,1,0,0,1,0, vux. bex... Answer,True
+T,block,primary-0732,0,2,2-1-0-1-5,0,0,0,0,0,0, fok. Answer,False
+T,block,primary-0732,1,2,2-1-0-1-5,0,1,1,1,1,0, fok. Answer,False
+T,block,primary-0732,2,2,2-1-0-1-5,0,0,0,0,0,0, fok. Answer,False
+T,block,primary-0732,3,2,2-1-0-1-5,0,1,1,1,1,0, fok. Answer,False
+T,block,primary-0203,0,4,4-2-0-0-8,1,1,0,0,0,0, bip. dok. Answer,True
+T,block,primary-0203,1,4,4-2-0-0-8,1,0,0,0,1,0, bip. dok. Answer,True
+T,block,primary-0203,2,4,4-2-0-0-8,1,1,0,0,0,0, bip. dok. Answer,True
+T,block,primary-0203,3,4,4-2-0-0-8,1,0,0,0,1,0, bip. dok. Answer,True
+T,block,primary-0700,0,4,4-3-1-0-5,1,0,0,0,0,0, dep. Answer,True
+T,block,primary-0700,1,4,4-3-1-0-5,1,1,0,0,1,0, dep. Answer,True
+T,block,primary-0700,2,4,4-3-1-0-5,1,0,0,0,0,0, dep. Answer,True
+T,block,primary-0700,3,4,4-3-1-0-5,1,1,0,0,1,0, dep. Answer,True
+T,block,primary-0240,0,2,2-1-0-0-5,0,1,1,1,1,0, fep. Answer,True
+T,block,primary-0240,1,2,2-1-0-0-5,0,0,0,0,0,0, fep. Answer,True
+T,block,primary-0240,2,2,2-1-0-0-5,0,1,1,1,1,0, fep. Answer,True
+T,block,primary-0240,3,2,2-1-0-0-5,0,0,0,0,0,0, fep. Answer,True
+T,block,primary-0908,0,3,3-0-1-1-7,1,0,0,0,0,0, vex. Answer,True
+T,block,primary-0908,1,3,3-0-1-1-7,1,1,0,0,1,0, vex. Answer,True
+T,block,primary-0908,2,3,3-0-1-1-7,1,0,0,0,0,0, vex. Answer,True
+T,block,primary-0908,3,3,3-0-1-1-7,1,1,0,0,1,0, vex. Answer,True
+T,block,primary-0296,0,3,3-1-0-0-7,0,0,0,0,0,0, zab. nev. mem. bek. duk. vem. riv. Answer,True
+T,block,primary-0296,1,3,3-1-0-0-7,0,0,0,0,1,0, zab. nev. mem. bek. duk. vem. riv. Answer,True
+T,block,primary-0296,2,3,3-1-0-0-7,0,0,0,0,0,0, zab. nev. mem. bek. duk. vem. riv. Answer,True
+T,block,primary-0296,3,3,3-1-0-0-7,0,0,0,0,1,0, zab. nev. mem. bek. duk. vem. riv. Answer,True
+T,block,primary-0684,0,2,2-0-0-1-5,0,1,1,1,1,0, zox. Answer,False
+T,block,primary-0684,1,2,2-0-0-1-5,0,0,0,0,0,0, zox. Answer,False
+T,block,primary-0684,2,2,2-0-0-1-5,0,1,1,1,1,0, zox. Answer,False
+T,block,primary-0684,3,2,2-0-0-1-5,0,0,0,0,0,0, zox. Answer,False
+T,first,primary-0503,0,4,4-1-0-1-8,2,1,1,0,1,0, mep. zap. bub. Answer,True
+T,first,primary-0503,1,4,4-1-0-1-8,2,0,0,0,0,0, mep. zap. bub. Answer,True
+T,first,primary-0503,2,4,4-1-0-1-8,2,1,1,0,1,0, mep. zap. bub. Answer,True
+T,first,primary-0503,3,4,4-1-0-1-8,2,0,0,0,0,0, mep. zap. bub. Answer,True
+T,first,primary-0385,0,2,2-0-0-0-6,0,0,0,0,0,0, vab. Answer,False
+T,first,primary-0385,1,2,2-0-0-0-6,0,1,1,1,1,0, vab. Answer,False
+T,first,primary-0385,2,2,2-0-0-0-6,0,0,0,0,0,0, vab. Answer,False
+T,first,primary-0385,3,2,2-0-0-0-6,0,1,1,1,1,0, vab. Answer,False
+T,first,primary-0476,0,3,3-0-1-1-7,1,1,1,0,1,0, max. tuv. Answer,True
+T,first,primary-0476,1,3,3-0-1-1-7,1,0,0,0,0,0, max. tuv. Answer,True
+T,first,primary-0476,2,3,3-0-1-1-7,1,0,0,0,0,0, sam. map. Answer,False
+T,first,primary-0476,3,3,3-0-1-1-7,1,1,1,0,1,0, sam. map. Answer,False
+T,first,primary-0488,0,3,3-0-2-0-7,1,1,1,0,1,0, dik. fex. Answer,False
+T,first,primary-0488,1,3,3-0-2-0-7,1,0,0,0,0,0, dik. fex. Answer,False
+T,first,primary-0488,2,3,3-0-2-0-7,1,1,1,0,1,0, dik. fex. Answer,False
+T,first,primary-0488,3,3,3-0-2-0-7,1,0,0,0,0,0, dik. fex. Answer,False
+T,first,primary-0606,0,2,2-0-1-0-7,0,0,0,0,0,0, suv. Answer,False
+T,first,primary-0606,1,2,2-0-1-0-7,0,1,1,1,1,0, suv. Answer,False
+T,first,primary-0606,2,2,2-0-1-0-7,0,0,0,0,0,0, suv. Answer,False
+T,first,primary-0606,3,2,2-0-1-0-7,0,1,1,1,1,0, suv. Answer,False
+T,first,primary-0108,0,2,2-0-0-1-5,0,1,1,1,1,0, lub. Answer,False
+T,first,primary-0108,1,2,2-0-0-1-5,0,1,1,1,1,0, rex. Answer,True
+T,first,primary-0108,2,2,2-0-0-1-5,0,0,0,0,0,0, rex. Answer,True
+T,first,primary-0108,3,2,2-0-0-1-5,0,1,1,1,1,0, rex. Answer,True
+T,first,primary-0252,0,2,2-1-0-1-5,0,1,1,1,1,0, bim. Answer,False
+T,first,primary-0252,1,2,2-1-0-1-5,0,0,0,0,0,0, bim. Answer,False
+T,first,primary-0252,2,2,2-1-0-1-5,0,1,1,1,1,0, bim. Answer,False
+T,first,primary-0252,3,2,2-1-0-1-5,0,0,0,0,0,0, bim. Answer,False
+T,first,primary-0164,0,3,3-2-0-1-7,1,1,1,0,1,0, lok. bux. Answer,False
+T,first,primary-0164,1,3,3-2-0-1-7,1,0,0,0,0,0, lok. bux. Answer,False
+T,first,primary-0164,2,3,3-2-0-1-7,1,1,1,0,1,0, lok. bux. Answer,False
+T,first,primary-0164,3,3,3-2-0-1-7,1,0,0,0,0,0, lok. bux. Answer,False
+T,first,primary-0059,0,4,4-0-2-0-8,2,0,0,0,0,0, fuk. tem. tip. Answer,False
+T,first,primary-0059,1,4,4-0-2-0-8,2,1,1,0,1,0, fuk. tem. tip. Answer,False
+T,first,primary-0059,2,4,4-0-2-0-8,2,0,0,0,0,0, fuk. tem. tip. Answer,False
+T,first,primary-0059,3,4,4-0-2-0-8,2,1,1,0,1,0, fuk. tem. tip. Answer,False
+T,first,primary-0250,0,4,4-2-2-0-7,2,1,1,0,1,0, suk. bix. tim. Answer,False
+T,first,primary-0250,1,4,4-2-2-0-7,2,0,0,0,0,0, suk. bix. tim. Answer,False
+T,first,primary-0250,2,4,4-2-2-0-7,2,1,1,0,1,0, suk. bix. tim. Answer,False
+T,first,primary-0250,3,4,4-2-2-0-7,2,0,0,0,0,0, suk. bix. tim. Answer,False
+T,first,primary-0942,0,2,2-1-1-0-7,0,0,0,0,0,0, dep. Answer,False
+T,first,primary-0942,1,2,2-1-1-0-7,0,1,1,1,1,0, dep. Answer,False
+T,first,primary-0942,2,2,2-1-1-0-7,0,0,0,0,0,0, dep. Answer,False
+T,first,primary-0942,3,2,2-1-1-0-7,0,1,1,1,1,0, dep. Answer,False
+T,first,primary-0523,0,2,2-0-1-1-8,0,1,1,1,1,0, meb. Answer,False
+T,first,primary-0523,1,2,2-0-1-1-8,0,0,0,0,0,0, meb. Answer,False
+T,first,primary-0523,2,2,2-0-1-1-8,0,1,1,1,1,0, meb. Answer,False
+T,first,primary-0523,3,2,2-0-1-1-8,0,0,0,0,0,0, meb. Answer,False
+T,first,primary-0165,0,3,3-2-0-1-8,1,0,0,0,0,0, lub. zuk. Answer,True
+T,first,primary-0165,1,3,3-2-0-1-8,1,1,1,0,1,0, lub. zuk. Answer,True
+T,first,primary-0165,2,3,3-2-0-1-8,1,1,1,0,1,0, rox. sum. Answer,False
+T,first,primary-0165,3,3,3-2-0-1-8,1,0,0,0,0,0, rox. sum. Answer,False
+T,first,primary-0983,0,4,4-2-0-1-8,2,0,0,0,0,0, rev. rek. vib. Answer,True
+T,first,primary-0983,1,4,4-2-0-1-8,2,1,1,0,1,0, rev. rek. vib. Answer,True
+T,first,primary-0983,2,4,4-2-0-1-8,2,0,0,0,0,0, rev. rek. vib. Answer,True
+T,first,primary-0983,3,4,4-2-0-1-8,2,1,1,0,1,0, rev. rek. vib. Answer,True
+T,first,primary-0878,0,3,3-0-0-1-5,1,1,1,0,1,0, fiv. mib. Answer,False
+T,first,primary-0878,1,3,3-0-0-1-5,1,0,0,0,0,0, fiv. mib. Answer,False
+T,first,primary-0878,2,3,3-0-0-1-5,1,1,1,0,1,0, fiv. mib. Answer,False
+T,first,primary-0878,3,3,3-0-0-1-5,1,0,0,0,0,0, fiv. mib. Answer,False
+T,first,primary-0281,0,4,4-2-3-1-6,2,1,1,0,1,0, rak. dep. dam. Answer,True
+T,first,primary-0281,1,4,4-2-3-1-6,2,0,0,0,0,0, rak. dep. dam. Answer,True
+T,first,primary-0281,2,4,4-2-3-1-6,2,1,1,0,1,0, rak. dep. dam. Answer,True
+T,first,primary-0281,3,4,4-2-3-1-6,2,0,0,0,0,0, rak. dep. dam. Answer,True
+T,first,primary-0618,0,2,2-0-1-1-7,0,1,1,1,1,0, teb. Answer,False
+T,first,primary-0618,1,2,2-0-1-1-7,0,0,0,0,0,0, teb. Answer,False
+T,first,primary-0618,2,2,2-0-1-1-7,0,1,1,1,1,0, teb. Answer,False
+T,first,primary-0618,3,2,2-0-1-1-7,0,0,0,0,0,0, teb. Answer,False
+T,first,primary-0928,0,4,4-1-2-1-5,2,0,0,0,0,0, vek. bex. pup. Answer,False
+T,first,primary-0928,1,4,4-1-2-1-5,2,1,1,0,1,0, vek. bex. pup. Answer,False
+T,first,primary-0928,2,4,4-1-2-1-5,2,1,1,0,1,0, mux. nep. sep. Answer,True
+T,first,primary-0928,3,4,4-1-2-1-5,2,0,0,0,0,0, mux. nep. sep. Answer,True
+T,first,primary-0879,0,3,3-0-0-1-6,1,0,0,0,0,0, piv. fuk. Answer,False
+T,first,primary-0879,1,3,3-0-0-1-6,1,1,1,0,1,0, piv. fuk. Answer,False
+T,first,primary-0879,2,3,3-0-0-1-6,1,0,0,0,0,0, piv. fuk. Answer,False
+T,first,primary-0879,3,3,3-0-0-1-6,1,1,1,0,1,0, piv. fuk. Answer,False
+T,first,primary-0391,0,2,2-0-0-0-8,0,1,1,1,1,0, sex. Answer,False
+T,first,primary-0391,1,2,2-0-0-0-8,0,0,0,0,0,0, sex. Answer,False
+T,first,primary-0391,2,2,2-0-0-0-8,0,1,1,1,1,0, sex. Answer,False
+T,first,primary-0391,3,2,2-0-0-0-8,0,0,0,0,0,0, sex. Answer,False
+T,first,primary-0183,0,3,3-2-1-1-6,1,0,0,0,0,0, mik. lab. Answer,False
+T,first,primary-0183,1,3,3-2-1-1-6,1,1,1,0,1,0, mik. lab. Answer,False
+T,first,primary-0183,2,3,3-2-1-1-6,1,1,1,0,1,0, vox. sev. Answer,True
+T,first,primary-0183,3,3,3-2-1-1-6,1,0,0,0,0,0, vox. sev. Answer,True
+T,first,primary-0062,0,3,3-0-2-1-5,1,1,1,0,1,0, pib. tav. Answer,False
+T,first,primary-0062,1,3,3-0-2-1-5,1,0,0,0,0,0, pib. tav. Answer,False
+T,first,primary-0062,2,3,3-0-2-1-5,1,0,0,0,0,0, zup. mox. Answer,True
+T,first,primary-0062,3,3,3-0-2-1-5,1,1,1,0,1,0, zup. mox. Answer,True
+T,first,primary-0660,0,2,2-1-1-1-5,0,1,1,1,1,0, fak. Answer,True
+T,first,primary-0660,1,2,2-1-1-1-5,0,0,0,0,0,0, fak. Answer,True
+T,first,primary-0660,2,2,2-1-1-1-5,0,1,1,1,1,0, fak. Answer,True
+T,first,primary-0660,3,2,2-1-1-1-5,0,0,0,0,0,0, fak. Answer,True
+T,first,primary-0169,0,2,2-1-1-0-6,0,0,0,0,0,0, fik. Answer,True
+T,first,primary-0169,1,2,2-1-1-0-6,0,1,1,1,1,0, fik. Answer,True
+T,first,primary-0169,2,2,2-1-1-0-6,0,0,0,0,0,0, fik. Answer,True
+T,first,primary-0169,3,2,2-1-1-0-6,0,1,1,1,1,0, fik. Answer,True
+T,first,primary-0814,0,4,4-0-1-1-7,2,1,1,0,1,0, bux. rum. nip. Answer,False
+T,first,primary-0814,1,4,4-0-1-1-7,2,0,0,0,0,0, bux. rum. nip. Answer,False
+T,first,primary-0814,2,4,4-0-1-1-7,2,0,0,0,0,0, nok. zum. sok. Answer,True
+T,first,primary-0814,3,4,4-0-1-1-7,2,1,1,0,1,0, nok. zum. sok. Answer,True
+T,first,primary-0727,0,2,2-1-0-0-8,0,1,1,1,1,0, rap. Answer,False
+T,first,primary-0727,1,2,2-1-0-0-8,0,0,0,0,0,0, rap. Answer,False
+T,first,primary-0727,2,2,2-1-0-0-8,0,0,0,0,0,0, vip. Answer,True
+T,first,primary-0727,3,2,2-1-0-0-8,0,1,1,1,1,0, vip. Answer,True
+T,first,primary-0622,0,4,4-2-1-1-7,2,0,0,0,0,0, zam. zuv. dam. Answer,False
+T,first,primary-0622,1,4,4-2-1-1-7,2,1,1,0,1,0, zam. zuv. dam. Answer,False
+T,first,primary-0622,2,4,4-2-1-1-7,2,0,0,0,0,0, zam. zuv. dam. Answer,False
+T,first,primary-0622,3,4,4-2-1-1-7,2,1,1,0,1,0, zam. zuv. dam. Answer,False
+T,first,primary-0213,0,3,3-2-2-1-8,1,0,0,0,0,0, tax. fiv. Answer,False
+T,first,primary-0213,1,3,3-2-2-1-8,1,1,1,0,1,0, tax. fiv. Answer,False
+T,first,primary-0213,2,3,3-2-2-1-8,1,0,0,0,0,0, tax. fiv. Answer,False
+T,first,primary-0213,3,3,3-2-2-1-8,1,1,1,0,1,0, tax. fiv. Answer,False
+T,first,primary-0583,0,2,2-0-0-0-8,0,0,0,0,0,0, vax. Answer,False
+T,first,primary-0583,1,2,2-0-0-0-8,0,1,1,1,1,0, vax. Answer,False
+T,first,primary-0583,2,2,2-0-0-0-8,0,0,0,0,0,0, vax. Answer,False
+T,first,primary-0583,3,2,2-0-0-0-8,0,1,1,1,1,0, vax. Answer,False
+T,first,primary-0893,0,4,4-1-1-0-6,2,1,1,0,1,0, zob. zam. zip. Answer,True
+T,first,primary-0893,1,4,4-1-1-0-6,2,0,0,0,0,0, zob. zam. zip. Answer,True
+T,first,primary-0893,2,4,4-1-1-0-6,2,1,1,0,1,0, zob. zam. zip. Answer,True
+T,first,primary-0893,3,4,4-1-1-0-6,2,0,0,0,0,0, zob. zam. zip. Answer,True
+T,first,primary-0937,0,2,2-1-1-0-6,0,1,1,1,1,0, dix. Answer,True
+T,first,primary-0937,1,2,2-1-1-0-6,0,0,0,0,0,0, dix. Answer,True
+T,first,primary-0937,2,2,2-1-1-0-6,0,1,1,1,1,0, dix. Answer,True
+T,first,primary-0937,3,2,2-1-1-0-6,0,0,0,0,0,0, dix. Answer,True
+T,first,primary-0186,0,2,2-1-1-1-7,0,0,0,0,0,0, six. Answer,True
+T,first,primary-0186,1,2,2-1-1-1-7,0,1,1,1,1,0, six. Answer,True
+T,first,primary-0186,2,2,2-1-1-1-7,0,0,0,0,0,0, six. Answer,True
+T,first,primary-0186,3,2,2-1-1-1-7,0,1,1,1,1,0, six. Answer,True
+T,first,primary-0620,0,3,3-2-1-1-7,1,0,0,0,0,0, fek. meb. Answer,True
+T,first,primary-0620,1,3,3-2-1-1-7,1,1,1,0,1,0, fek. meb. Answer,True
+T,first,primary-0620,2,3,3-2-1-1-7,1,0,0,0,0,0, fek. meb. Answer,True
+T,first,primary-0620,3,3,3-2-1-1-7,1,1,1,0,1,0, fek. meb. Answer,True
+T,first,primary-0217,0,2,2-0-1-0-6,0,0,0,0,0,0, nem. Answer,True
+T,first,primary-0217,1,2,2-0-1-0-6,0,1,1,1,1,0, nem. Answer,True
+T,first,primary-0217,2,2,2-0-1-0-6,0,0,0,0,0,0, nem. Answer,True
+T,first,primary-0217,3,2,2-0-1-0-6,0,1,1,1,1,0, nem. Answer,True
+T,first,primary-0656,0,3,3-0-0-0-7,1,0,0,0,0,0, dum. vax. Answer,True
+T,first,primary-0656,1,3,3-0-0-0-7,1,1,1,0,1,0, dum. vax. Answer,True
+T,first,primary-0656,2,3,3-0-0-0-7,1,0,0,0,0,0, dum. vax. Answer,True
+T,first,primary-0656,3,3,3-0-0-0-7,1,1,1,0,1,0, dum. vax. Answer,True
+T,first,primary-0799,0,2,2-0-1-0-8,0,1,1,1,1,0, nux. Answer,True
+T,first,primary-0799,1,2,2-0-1-0-8,0,0,0,0,0,0, nux. Answer,True
+T,first,primary-0799,2,2,2-0-1-0-8,0,1,1,1,1,0, nux. Answer,True
+T,first,primary-0799,3,2,2-0-1-0-8,0,0,0,0,0,0, nux. Answer,True
+T,first,primary-0958,0,4,4-1-3-1-7,2,0,0,0,0,0, mob. dok. vip. Answer,True
+T,first,primary-0958,1,4,4-1-3-1-7,2,1,1,0,1,0, mob. dok. vip. Answer,True
+T,first,primary-0958,2,4,4-1-3-1-7,2,0,0,0,0,0, mob. dok. vip. Answer,True
+T,first,primary-0958,3,4,4-1-3-1-7,2,1,1,0,1,0, mob. dok. vip. Answer,True
+T,first,primary-0803,0,4,4-0-1-0-8,2,1,1,0,1,0, nik. bav. dav. Answer,False
+T,first,primary-0803,1,4,4-0-1-0-8,2,0,0,0,0,0, nik. bav. dav. Answer,False
+T,first,primary-0803,2,4,4-0-1-0-8,2,1,1,0,1,0, nik. bav. dav. Answer,False
+T,first,primary-0803,3,4,4-0-1-0-8,2,0,0,0,0,0, nik. bav. dav. Answer,False
+T,first,primary-0920,0,3,3-0-2-0-7,1,1,1,0,1,0, buv. nab. Answer,False
+T,first,primary-0920,1,3,3-0-2-0-7,1,0,0,0,0,0, buv. nab. Answer,False
+T,first,primary-0920,2,3,3-0-2-0-7,1,1,1,0,1,0, buv. nab. Answer,False
+T,first,primary-0920,3,3,3-0-2-0-7,1,0,0,0,0,0, buv. nab. Answer,False
+T,first,primary-0178,0,4,4-1-3-0-7,2,0,0,0,0,0, rek. bep. bem. Answer,True
+T,first,primary-0178,1,4,4-1-3-0-7,2,1,1,0,1,0, rek. bep. bem. Answer,True
+T,first,primary-0178,2,4,4-1-3-0-7,2,1,1,0,1,0, miv. lav. lov. Answer,False
+T,first,primary-0178,3,4,4-1-3-0-7,2,0,0,0,0,0, miv. lav. lov. Answer,False
+T,first,primary-0243,0,3,3-0-1-0-6,1,0,0,0,0,0, vum. nem. Answer,False
+T,first,primary-0243,1,3,3-0-1-0-6,1,1,1,0,1,0, vum. nem. Answer,False
+T,first,primary-0243,2,3,3-0-1-0-6,1,0,0,0,0,0, vum. nem. Answer,False
+T,first,primary-0243,3,3,3-0-1-0-6,1,1,1,0,1,0, vum. nem. Answer,False
+T,first,primary-0305,0,4,4-3-0-1-6,2,0,0,0,0,0, zep. tov. bex. Answer,True
+T,first,primary-0305,1,4,4-3-0-1-6,2,1,1,0,1,0, zep. tov. bex. Answer,True
+T,first,primary-0305,2,4,4-3-0-1-6,2,0,0,0,0,0, zep. tov. bex. Answer,True
+T,first,primary-0305,3,4,4-3-0-1-6,2,1,1,0,1,0, zep. tov. bex. Answer,True
+T,first,primary-0611,0,4,4-2-1-0-8,2,0,0,0,0,0, sim. nab. pax. Answer,True
+T,first,primary-0611,1,4,4-2-1-0-8,2,1,1,0,1,0, sim. nab. pax. Answer,True
+T,first,primary-0611,2,4,4-2-1-0-8,2,1,1,0,1,0, mom. rev. nov. Answer,False
+T,first,primary-0611,3,4,4-2-1-0-8,2,1,1,0,1,0, sim. nab. pax. Answer,True
+T,first,primary-0696,0,2,2-0-1-0-5,0,0,0,0,0,0, pum. Answer,True
+T,first,primary-0696,1,2,2-0-1-0-5,0,1,1,1,1,0, pum. Answer,True
+T,first,primary-0696,2,2,2-0-1-0-5,0,0,0,0,0,0, pum. Answer,True
+T,first,primary-0696,3,2,2-0-1-0-5,0,1,1,1,1,0, pum. Answer,True
+T,first,primary-0835,0,2,2-1-0-1-8,0,0,0,0,0,0, seb. Answer,False
+T,first,primary-0835,1,2,2-1-0-1-8,0,1,1,1,1,0, seb. Answer,False
+T,first,primary-0835,2,2,2-1-0-1-8,0,0,0,0,0,0, seb. Answer,False
+T,first,primary-0835,3,2,2-1-0-1-8,0,1,1,1,1,0, seb. Answer,False
+T,first,primary-0229,0,2,2-0-1-1-6,0,0,0,0,0,0, bip. Answer,True
+T,first,primary-0229,1,2,2-0-1-1-6,0,1,1,1,1,0, bip. Answer,True
+T,first,primary-0229,2,2,2-0-1-1-6,0,0,0,0,0,0, bip. Answer,True
+T,first,primary-0229,3,2,2-0-1-1-6,0,1,1,1,1,0, bip. Answer,True
+T,first,primary-0731,0,4,4-3-2-0-8,2,0,0,0,0,0, nob. zip. tav. Answer,False
+T,first,primary-0731,1,4,4-3-2-0-8,2,1,1,0,1,0, nob. zip. tav. Answer,False
+T,first,primary-0731,2,4,4-3-2-0-8,2,1,1,0,1,0, nab. nok. meb. Answer,True
+T,first,primary-0731,3,4,4-3-2-0-8,2,0,0,0,0,0, nab. nok. meb. Answer,True
+T,first,primary-0995,0,4,4-2-1-0-8,2,1,1,0,1,0, tov. lop. pik. Answer,True
+T,first,primary-0995,1,4,4-2-1-0-8,2,0,0,0,0,0, tov. lop. pik. Answer,True
+T,first,primary-0995,2,4,4-2-1-0-8,2,1,1,0,1,0, tov. lop. pik. Answer,True
+T,first,primary-0995,3,4,4-2-1-0-8,2,0,0,0,0,0, tov. lop. pik. Answer,True
+T,first,primary-0790,0,4,4-0-0-1-7,2,1,1,0,1,0, bev. tim. dax. Answer,True
+T,first,primary-0790,1,4,4-0-0-1-7,2,0,0,0,0,0, bev. tim. dax. Answer,True
+T,first,primary-0790,2,4,4-0-0-1-7,2,1,1,0,1,0, bev. tim. dax. Answer,True
+T,first,primary-0790,3,4,4-0-0-1-7,2,0,0,0,0,0, bev. tim. dax. Answer,True
+T,first,primary-0117,0,3,3-1-1-1-8,1,1,1,0,1,0, dop. zak. Answer,True
+T,first,primary-0117,1,3,3-1-1-1-8,1,0,0,0,0,0, dop. zak. Answer,True
+T,first,primary-0117,2,3,3-1-1-1-8,1,1,1,0,1,0, dop. zak. Answer,True
+T,first,primary-0117,3,3,3-1-1-1-8,1,0,0,0,0,0, dop. zak. Answer,True
+T,first,primary-0923,0,4,4-1-2-0-8,2,0,0,0,0,0, piv. dum. pop. Answer,True
+T,first,primary-0923,1,4,4-1-2-0-8,2,1,1,0,1,0, piv. dum. pop. Answer,True
+T,first,primary-0923,2,4,4-1-2-0-8,2,0,0,0,0,0, piv. dum. pop. Answer,True
+T,first,primary-0923,3,4,4-1-2-0-8,2,1,1,0,1,0, piv. dum. pop. Answer,True
+T,first,primary-0647,0,4,4-2-2-1-8,2,0,0,0,0,0, dab. zap. vap. Answer,False
+T,first,primary-0647,1,4,4-2-2-1-8,2,1,1,0,1,0, dab. zap. vap. Answer,False
+T,first,primary-0647,2,4,4-2-2-1-8,2,1,1,0,1,0, sem. duv. rip. Answer,True
+T,first,primary-0647,3,4,4-2-2-1-8,2,0,0,0,0,0, sem. duv. rip. Answer,True
+T,first,primary-0510,0,2,2-0-1-0-7,0,1,1,1,1,0, bap. Answer,False
+T,first,primary-0510,1,2,2-0-1-0-7,0,0,0,0,0,0, bap. Answer,False
+T,first,primary-0510,2,2,2-0-1-0-7,0,1,1,1,1,0, bap. Answer,False
+T,first,primary-0510,3,2,2-0-1-0-7,0,0,0,0,0,0, bap. Answer,False
+T,first,primary-0524,0,3,3-1-0-1-7,1,0,0,0,0,0, liv. fix. Answer,False
+T,first,primary-0524,1,3,3-1-0-1-7,1,1,1,0,1,0, liv. fix. Answer,False
+T,first,primary-0524,2,3,3-1-0-1-7,1,0,0,0,0,0, liv. fix. Answer,False
+T,first,primary-0524,3,3,3-1-0-1-7,1,1,1,0,1,0, liv. fix. Answer,False
+T,first,primary-0267,0,3,3-0-2-0-6,1,1,1,0,1,0, bop. lov. Answer,False
+T,first,primary-0267,1,3,3-0-2-0-6,1,0,0,0,0,0, bop. lov. Answer,False
+T,first,primary-0267,2,3,3-0-2-0-6,1,1,1,0,1,0, bop. lov. Answer,False
+T,first,primary-0267,3,3,3-0-2-0-6,1,0,0,0,0,0, bop. lov. Answer,False
+T,first,primary-0413,0,4,4-0-1-0-6,2,0,0,0,0,0, vav. sim. pix. Answer,False
+T,first,primary-0413,1,4,4-0-1-0-6,2,1,1,0,1,0, vav. sim. pix. Answer,False
+T,first,primary-0413,2,4,4-0-1-0-6,2,0,0,0,0,0, vav. sim. pix. Answer,False
+T,first,primary-0413,3,4,4-0-1-0-6,2,1,1,0,1,0, vav. sim. pix. Answer,False
+T,first,primary-0746,0,3,3-1-1-0-5,1,0,0,0,0,0, vux. mam. Answer,True
+T,first,primary-0746,1,3,3-1-1-0-5,1,1,1,0,1,0, vux. mam. Answer,True
+T,first,primary-0746,2,3,3-1-1-0-5,1,0,0,0,0,0, vux. mam. Answer,True
+T,first,primary-0746,3,3,3-1-1-0-5,1,1,1,0,1,0, vux. mam. Answer,True
+T,first,primary-0732,0,2,2-1-0-1-5,0,0,0,0,0,0, fok. Answer,False
+T,first,primary-0732,1,2,2-1-0-1-5,0,1,1,1,1,0, fok. Answer,False
+T,first,primary-0732,2,2,2-1-0-1-5,0,0,0,0,0,0, fok. Answer,False
+T,first,primary-0732,3,2,2-1-0-1-5,0,1,1,1,1,0, fok. Answer,False
+T,first,primary-0203,0,4,4-2-0-0-8,2,1,1,0,1,0, bip. nix. rav. Answer,False
+T,first,primary-0203,1,4,4-2-0-0-8,2,0,0,0,0,0, bip. nix. rav. Answer,False
+T,first,primary-0203,2,4,4-2-0-0-8,2,1,1,0,1,0, bip. nix. rav. Answer,False
+T,first,primary-0203,3,4,4-2-0-0-8,2,0,0,0,0,0, bip. nix. rav. Answer,False
+T,first,primary-0700,0,4,4-3-1-0-5,2,0,0,0,0,0, dep. dum. zov. Answer,True
+T,first,primary-0700,1,4,4-3-1-0-5,2,1,1,0,1,0, dep. dum. zov. Answer,True
+T,first,primary-0700,2,4,4-3-1-0-5,2,0,0,0,0,0, dep. dum. zov. Answer,True
+T,first,primary-0700,3,4,4-3-1-0-5,2,1,1,0,1,0, dep. dum. zov. Answer,True
+T,first,primary-0240,0,2,2-1-0-0-5,0,1,1,1,1,0, fep. Answer,True
+T,first,primary-0240,1,2,2-1-0-0-5,0,0,0,0,0,0, fep. Answer,True
+T,first,primary-0240,2,2,2-1-0-0-5,0,1,1,1,1,0, fep. Answer,True
+T,first,primary-0240,3,2,2-1-0-0-5,0,0,0,0,0,0, fep. Answer,True
+T,first,primary-0908,0,3,3-0-1-1-7,1,0,0,0,0,0, vex. pox. Answer,True
+T,first,primary-0908,1,3,3-0-1-1-7,1,1,1,0,1,0, vex. pox. Answer,True
+T,first,primary-0908,2,3,3-0-1-1-7,1,0,0,0,0,0, vex. pox. Answer,True
+T,first,primary-0908,3,3,3-0-1-1-7,1,1,1,0,1,0, vex. pox. Answer,True
+T,first,primary-0296,0,3,3-1-0-0-7,0,0,0,0,0,0, zab. nev. mem. bek. duk. vem. riv. Answer,True
+T,first,primary-0296,1,3,3-1-0-0-7,0,0,0,0,1,0, zab. nev. mem. bek. duk. vem. riv. Answer,True
+T,first,primary-0296,2,3,3-1-0-0-7,0,0,0,0,0,0, zab. nev. mem. bek. duk. vem. riv. Answer,True
+T,first,primary-0296,3,3,3-1-0-0-7,0,0,0,0,1,0, zab. nev. mem. bek. duk. vem. riv. Answer,True
+T,first,primary-0684,0,2,2-0-0-1-5,0,1,1,1,1,0, zox. Answer,False
+T,first,primary-0684,1,2,2-0-0-1-5,0,0,0,0,0,0, zox. Answer,False
+T,first,primary-0684,2,2,2-0-0-1-5,0,1,1,1,1,0, zox. Answer,False
+T,first,primary-0684,3,2,2-0-0-1-5,0,0,0,0,0,0, zox. Answer,False
+T,foil,primary-0503,0,4,4-1-0-1-8,1,1,0,0,0,1, mep. mak. nox. rup. zuk..................,
+T,foil,primary-0503,1,4,4-1-0-1-8,1,0,0,0,0,1, mep. mak. nox. rup. zuk..................,
+T,foil,primary-0503,2,4,4-1-0-1-8,1,1,0,0,0,1, mep. mak. nox. rup. zuk..................,
+T,foil,primary-0503,3,4,4-1-0-1-8,1,0,0,0,0,1, mep. mak. nox. rup. zuk..................,
+T,foil,primary-0385,0,2,2-0-0-0-6,0,0,0,0,0,0, vab. Answer,False
+T,foil,primary-0385,1,2,2-0-0-0-6,0,1,1,1,1,0, vab. Answer,False
+T,foil,primary-0385,2,2,2-0-0-0-6,0,0,0,0,0,0, vab. Answer,False
+T,foil,primary-0385,3,2,2-0-0-0-6,0,1,1,1,1,0, vab. Answer,False
+T,foil,primary-0476,0,3,3-0-1-1-7,1,1,0,1,0,0, max. map. Answer,False
+T,foil,primary-0476,1,3,3-0-1-1-7,1,0,0,0,1,0, max. map. Answer,False
+T,foil,primary-0476,2,3,3-0-1-1-7,1,0,0,0,1,0, sam. tuv. Answer,True
+T,foil,primary-0476,3,3,3-0-1-1-7,1,1,0,1,0,0, sam. tuv. Answer,True
+T,foil,primary-0488,0,3,3-0-2-0-7,1,1,0,1,0,0, dik. deb. Answer,True
+T,foil,primary-0488,1,3,3-0-2-0-7,1,0,0,0,1,0, dik. deb. Answer,True
+T,foil,primary-0488,2,3,3-0-2-0-7,1,1,0,1,0,0, dik. deb. Answer,True
+T,foil,primary-0488,3,3,3-0-2-0-7,1,0,0,0,1,0, dik. deb. Answer,True
+T,foil,primary-0606,0,2,2-0-1-0-7,0,0,0,0,0,0, suv. Answer,False
+T,foil,primary-0606,1,2,2-0-1-0-7,0,1,1,1,1,0, suv. Answer,False
+T,foil,primary-0606,2,2,2-0-1-0-7,0,0,0,0,0,0, suv. Answer,False
+T,foil,primary-0606,3,2,2-0-1-0-7,0,1,1,1,1,0, suv. Answer,False
+T,foil,primary-0108,0,2,2-0-0-1-5,0,1,1,1,1,0, lub. Answer,False
+T,foil,primary-0108,1,2,2-0-0-1-5,0,1,1,1,1,0, rex. Answer,True
+T,foil,primary-0108,2,2,2-0-0-1-5,0,0,0,0,0,0, rex. Answer,True
+T,foil,primary-0108,3,2,2-0-0-1-5,0,1,1,1,1,0, rex. Answer,True
+T,foil,primary-0252,0,2,2-1-0-1-5,0,1,1,1,1,0, bim. Answer,False
+T,foil,primary-0252,1,2,2-1-0-1-5,0,0,0,0,0,0, bim. Answer,False
+T,foil,primary-0252,2,2,2-1-0-1-5,0,1,1,1,1,0, bim. Answer,False
+T,foil,primary-0252,3,2,2-1-0-1-5,0,0,0,0,0,0, bim. Answer,False
+T,foil,primary-0164,0,3,3-2-0-1-7,1,1,0,1,0,0, lok. rep. Answer,True
+T,foil,primary-0164,1,3,3-2-0-1-7,1,0,0,0,1,0, lok. rep. Answer,True
+T,foil,primary-0164,2,3,3-2-0-1-7,1,1,0,1,0,0, lok. rep. Answer,True
+T,foil,primary-0164,3,3,3-2-0-1-7,1,0,0,0,1,0, lok. rep. Answer,True
+T,foil,primary-0059,0,4,4-0-2-0-8,2,0,0,0,1,0, fuk. nav. bek. Answer,True
+T,foil,primary-0059,1,4,4-0-2-0-8,2,1,0,1,0,0, fuk. nav. bek. Answer,True
+T,foil,primary-0059,2,4,4-0-2-0-8,2,0,0,0,1,0, fuk. nav. bek. Answer,True
+T,foil,primary-0059,3,4,4-0-2-0-8,2,1,0,1,0,0, fuk. nav. bek. Answer,True
+T,foil,primary-0250,0,4,4-2-2-0-7,2,1,0,1,0,0, suk. zik. vuv. Answer,True
+T,foil,primary-0250,1,4,4-2-2-0-7,2,0,0,0,1,0, suk. zik. vuv. Answer,True
+T,foil,primary-0250,2,4,4-2-2-0-7,2,1,0,1,0,0, suk. zik. vuv. Answer,True
+T,foil,primary-0250,3,4,4-2-2-0-7,2,0,0,0,1,0, suk. zik. vuv. Answer,True
+T,foil,primary-0942,0,2,2-1-1-0-7,0,0,0,0,0,0, dep. Answer,False
+T,foil,primary-0942,1,2,2-1-1-0-7,0,1,1,1,1,0, dep. Answer,False
+T,foil,primary-0942,2,2,2-1-1-0-7,0,0,0,0,0,0, dep. Answer,False
+T,foil,primary-0942,3,2,2-1-1-0-7,0,1,1,1,1,0, dep. Answer,False
+T,foil,primary-0523,0,2,2-0-1-1-8,0,1,1,1,1,0, meb. Answer,False
+T,foil,primary-0523,1,2,2-0-1-1-8,0,0,0,0,0,0, meb. Answer,False
+T,foil,primary-0523,2,2,2-0-1-1-8,0,1,1,1,1,0, meb. Answer,False
+T,foil,primary-0523,3,2,2-0-1-1-8,0,0,0,0,0,0, meb. Answer,False
+T,foil,primary-0165,0,3,3-2-0-1-8,1,0,0,0,1,0, lub. sum. Answer,False
+T,foil,primary-0165,1,3,3-2-0-1-8,1,1,0,1,0,0, lub. sum. Answer,False
+T,foil,primary-0165,2,3,3-2-0-1-8,1,1,0,1,0,0, rox. zuk. Answer,True
+T,foil,primary-0165,3,3,3-2-0-1-8,1,0,0,0,1,0, rox. zuk. Answer,True
+T,foil,primary-0983,0,4,4-2-0-1-8,2,0,0,0,1,0, rev. nib. luv. Answer,False
+T,foil,primary-0983,1,4,4-2-0-1-8,2,1,0,1,0,0, rev. nib. luv. Answer,False
+T,foil,primary-0983,2,4,4-2-0-1-8,2,0,0,0,1,0, rev. nib. luv. Answer,False
+T,foil,primary-0983,3,4,4-2-0-1-8,2,1,0,1,0,0, rev. nib. luv. Answer,False
+T,foil,primary-0878,0,3,3-0-0-1-5,1,1,0,1,0,0, fiv. rap. Answer,True
+T,foil,primary-0878,1,3,3-0-0-1-5,1,0,0,0,1,0, fiv. rap. Answer,True
+T,foil,primary-0878,2,3,3-0-0-1-5,1,1,0,1,0,0, fiv. rap. Answer,True
+T,foil,primary-0878,3,3,3-0-0-1-5,1,0,0,0,1,0, fiv. rap. Answer,True
+T,foil,primary-0281,0,4,4-2-3-1-6,4,1,0,0,1,0, rak. bav. rak. dep. dam. Answer,True
+T,foil,primary-0281,1,4,4-2-3-1-6,4,0,0,0,0,0, rak. bav. rak. dep. dam. Answer,True
+T,foil,primary-0281,2,4,4-2-3-1-6,4,1,0,0,1,0, rak. bav. rak. dep. dam. Answer,True
+T,foil,primary-0281,3,4,4-2-3-1-6,4,0,0,0,0,0, rak. bav. rak. dep. dam. Answer,True
+T,foil,primary-0618,0,2,2-0-1-1-7,0,1,1,1,1,0, teb. Answer,False
+T,foil,primary-0618,1,2,2-0-1-1-7,0,0,0,0,0,0, teb. Answer,False
+T,foil,primary-0618,2,2,2-0-1-1-7,0,1,1,1,1,0, teb. Answer,False
+T,foil,primary-0618,3,2,2-0-1-1-7,0,0,0,0,0,0, teb. Answer,False
+T,foil,primary-0928,0,4,4-1-2-1-5,2,0,0,0,1,0, vek. nep. sep. Answer,True
+T,foil,primary-0928,1,4,4-1-2-1-5,2,1,0,1,0,0, vek. nep. sep. Answer,True
+T,foil,primary-0928,2,4,4-1-2-1-5,2,1,0,1,0,0, mux. bex. pup. Answer,False
+T,foil,primary-0928,3,4,4-1-2-1-5,2,0,0,0,1,0, mux. bex. pup. Answer,False
+T,foil,primary-0879,0,3,3-0-0-1-6,1,0,0,0,1,0, piv. dop. Answer,True
+T,foil,primary-0879,1,3,3-0-0-1-6,1,1,0,1,0,0, piv. dop. Answer,True
+T,foil,primary-0879,2,3,3-0-0-1-6,1,0,0,0,1,0, piv. dop. Answer,True
+T,foil,primary-0879,3,3,3-0-0-1-6,1,1,0,1,0,0, piv. dop. Answer,True
+T,foil,primary-0391,0,2,2-0-0-0-8,0,1,1,1,1,0, sex. Answer,False
+T,foil,primary-0391,1,2,2-0-0-0-8,0,0,0,0,0,0, sex. Answer,False
+T,foil,primary-0391,2,2,2-0-0-0-8,0,1,1,1,1,0, sex. Answer,False
+T,foil,primary-0391,3,2,2-0-0-0-8,0,0,0,0,0,0, sex. Answer,False
+T,foil,primary-0183,0,3,3-2-1-1-6,1,0,0,0,1,0, mik. sev. Answer,True
+T,foil,primary-0183,1,3,3-2-1-1-6,1,1,0,1,0,0, mik. sev. Answer,True
+T,foil,primary-0183,2,3,3-2-1-1-6,1,1,0,1,0,0, vox. lab. Answer,False
+T,foil,primary-0183,3,3,3-2-1-1-6,1,0,0,0,1,0, vox. lab. Answer,False
+T,foil,primary-0062,0,3,3-0-2-1-5,1,1,0,1,0,0, pib. mox. Answer,True
+T,foil,primary-0062,1,3,3-0-2-1-5,1,0,0,0,1,0, pib. mox. Answer,True
+T,foil,primary-0062,2,3,3-0-2-1-5,1,0,0,0,1,0, zup. tav. Answer,False
+T,foil,primary-0062,3,3,3-0-2-1-5,1,1,0,1,0,0, zup. tav. Answer,False
+T,foil,primary-0660,0,2,2-1-1-1-5,0,1,1,1,1,0, fak. Answer,True
+T,foil,primary-0660,1,2,2-1-1-1-5,0,0,0,0,0,0, fak. Answer,True
+T,foil,primary-0660,2,2,2-1-1-1-5,0,1,1,1,1,0, fak. Answer,True
+T,foil,primary-0660,3,2,2-1-1-1-5,0,0,0,0,0,0, fak. Answer,True
+T,foil,primary-0169,0,2,2-1-1-0-6,0,0,0,0,0,0, fik. Answer,True
+T,foil,primary-0169,1,2,2-1-1-0-6,0,1,1,1,1,0, fik. Answer,True
+T,foil,primary-0169,2,2,2-1-1-0-6,0,0,0,0,0,0, fik. Answer,True
+T,foil,primary-0169,3,2,2-1-1-0-6,0,1,1,1,1,0, fik. Answer,True
+T,foil,primary-0814,0,4,4-0-1-1-7,2,1,0,1,0,0, bux. zum. sok. Answer,True
+T,foil,primary-0814,1,4,4-0-1-1-7,2,0,0,0,1,0, bux. zum. sok. Answer,True
+T,foil,primary-0814,2,4,4-0-1-1-7,2,0,0,0,1,0, nok. rum. nip. Answer,False
+T,foil,primary-0814,3,4,4-0-1-1-7,2,1,0,1,0,0, nok. rum. nip. Answer,False
+T,foil,primary-0727,0,2,2-1-0-0-8,0,1,1,1,1,0, rap. Answer,False
+T,foil,primary-0727,1,2,2-1-0-0-8,0,0,0,0,0,0, rap. Answer,False
+T,foil,primary-0727,2,2,2-1-0-0-8,0,0,0,0,0,0, vip. Answer,True
+T,foil,primary-0727,3,2,2-1-0-0-8,0,1,1,1,1,0, vip. Answer,True
+T,foil,primary-0622,0,4,4-2-1-1-7,2,0,0,0,1,0, zam. lop. tav. Answer,True
+T,foil,primary-0622,1,4,4-2-1-1-7,2,1,0,1,0,0, zam. lop. tav. Answer,True
+T,foil,primary-0622,2,4,4-2-1-1-7,2,0,0,0,1,0, zam. lop. tav. Answer,True
+T,foil,primary-0622,3,4,4-2-1-1-7,2,1,0,1,0,0, zam. lop. tav. Answer,True
+T,foil,primary-0213,0,3,3-2-2-1-8,1,0,0,0,1,0, tax. mix. Answer,True
+T,foil,primary-0213,1,3,3-2-2-1-8,1,1,0,1,0,0, tax. mix. Answer,True
+T,foil,primary-0213,2,3,3-2-2-1-8,1,0,0,0,1,0, tax. mix. Answer,True
+T,foil,primary-0213,3,3,3-2-2-1-8,1,1,0,1,0,0, tax. mix. Answer,True
+T,foil,primary-0583,0,2,2-0-0-0-8,0,0,0,0,0,0, vax. Answer,False
+T,foil,primary-0583,1,2,2-0-0-0-8,0,1,1,1,1,0, vax. Answer,False
+T,foil,primary-0583,2,2,2-0-0-0-8,0,0,0,0,0,0, vax. Answer,False
+T,foil,primary-0583,3,2,2-0-0-0-8,0,1,1,1,1,0, vax. Answer,False
+T,foil,primary-0893,0,4,4-1-1-0-6,2,1,0,1,0,0, zob. rim. nim. Answer,False
+T,foil,primary-0893,1,4,4-1-1-0-6,2,0,0,0,1,0, zob. rim. nim. Answer,False
+T,foil,primary-0893,2,4,4-1-1-0-6,2,1,0,1,0,0, zob. rim. nim. Answer,False
+T,foil,primary-0893,3,4,4-1-1-0-6,2,0,0,0,1,0, zob. rim. nim. Answer,False
+T,foil,primary-0937,0,2,2-1-1-0-6,0,1,1,1,1,0, dix. Answer,True
+T,foil,primary-0937,1,2,2-1-1-0-6,0,0,0,0,0,0, dix. Answer,True
+T,foil,primary-0937,2,2,2-1-1-0-6,0,1,1,1,1,0, dix. Answer,True
+T,foil,primary-0937,3,2,2-1-1-0-6,0,0,0,0,0,0, dix. Answer,True
+T,foil,primary-0186,0,2,2-1-1-1-7,0,0,0,0,0,0, six. Answer,True
+T,foil,primary-0186,1,2,2-1-1-1-7,0,1,1,1,1,0, six. Answer,True
+T,foil,primary-0186,2,2,2-1-1-1-7,0,0,0,0,0,0, six. Answer,True
+T,foil,primary-0186,3,2,2-1-1-1-7,0,1,1,1,1,0, six. Answer,True
+T,foil,primary-0620,0,3,3-2-1-1-7,1,0,0,0,0,0, fek. ziv. ruv. Answer,True
+T,foil,primary-0620,1,3,3-2-1-1-7,1,1,0,0,1,0, fek. ziv. ruv. Answer,True
+T,foil,primary-0620,2,3,3-2-1-1-7,1,0,0,0,0,0, fek. ziv. ruv. Answer,True
+T,foil,primary-0620,3,3,3-2-1-1-7,1,1,0,0,1,0, fek. ziv. ruv. Answer,True
+T,foil,primary-0217,0,2,2-0-1-0-6,0,0,0,0,0,0, nem. Answer,True
+T,foil,primary-0217,1,2,2-0-1-0-6,0,1,1,1,1,0, nem. Answer,True
+T,foil,primary-0217,2,2,2-0-1-0-6,0,0,0,0,0,0, nem. Answer,True
+T,foil,primary-0217,3,2,2-0-1-0-6,0,1,1,1,1,0, nem. Answer,True
+T,foil,primary-0656,0,3,3-0-0-0-7,1,0,0,0,1,0, dum. zep. Answer,False
+T,foil,primary-0656,1,3,3-0-0-0-7,1,1,0,1,0,0, dum. zep. Answer,False
+T,foil,primary-0656,2,3,3-0-0-0-7,1,0,0,0,1,0, dum. zep. Answer,False
+T,foil,primary-0656,3,3,3-0-0-0-7,1,1,0,1,0,0, dum. zep. Answer,False
+T,foil,primary-0799,0,2,2-0-1-0-8,0,1,1,1,1,0, nux. Answer,True
+T,foil,primary-0799,1,2,2-0-1-0-8,0,0,0,0,0,0, nux. Answer,True
+T,foil,primary-0799,2,2,2-0-1-0-8,0,1,1,1,1,0, nux. Answer,True
+T,foil,primary-0799,3,2,2-0-1-0-8,0,0,0,0,0,0, nux. Answer,True
+T,foil,primary-0958,0,4,4-1-3-1-7,2,0,0,0,1,0, mob. zap. lam. Answer,False
+T,foil,primary-0958,1,4,4-1-3-1-7,2,1,0,1,0,0, mob. zap. lam. Answer,False
+T,foil,primary-0958,2,4,4-1-3-1-7,2,0,0,0,1,0, mob. zap. lam. Answer,False
+T,foil,primary-0958,3,4,4-1-3-1-7,2,1,0,1,0,0, mob. zap. lam. Answer,False
+T,foil,primary-0803,0,4,4-0-1-0-8,2,1,0,1,0,0, nik. vek. pab. Answer,True
+T,foil,primary-0803,1,4,4-0-1-0-8,2,0,0,0,1,0, nik. vek. pab. Answer,True
+T,foil,primary-0803,2,4,4-0-1-0-8,2,1,0,1,0,0, nik. vek. pab. Answer,True
+T,foil,primary-0803,3,4,4-0-1-0-8,2,0,0,0,1,0, nik. vek. pab. Answer,True
+T,foil,primary-0920,0,3,3-0-2-0-7,1,1,0,1,0,0, buv. siv. Answer,True
+T,foil,primary-0920,1,3,3-0-2-0-7,1,0,0,0,1,0, buv. siv. Answer,True
+T,foil,primary-0920,2,3,3-0-2-0-7,1,1,0,1,0,0, buv. siv. Answer,True
+T,foil,primary-0920,3,3,3-0-2-0-7,1,0,0,0,1,0, buv. siv. Answer,True
+T,foil,primary-0178,0,4,4-1-3-0-7,2,0,0,0,1,0, rek. lav. lov. Answer,False
+T,foil,primary-0178,1,4,4-1-3-0-7,2,1,0,1,0,0, rek. lav. lov. Answer,False
+T,foil,primary-0178,2,4,4-1-3-0-7,1,1,0,0,0,0, miv. bem. Answer,True
+T,foil,primary-0178,3,4,4-1-3-0-7,1,0,0,0,1,0, miv. bem. Answer,True
+T,foil,primary-0243,0,3,3-0-1-0-6,1,0,0,0,1,0, vum. tub. Answer,True
+T,foil,primary-0243,1,3,3-0-1-0-6,1,1,0,1,0,0, vum. tub. Answer,True
+T,foil,primary-0243,2,3,3-0-1-0-6,1,0,0,0,1,0, vum. tub. Answer,True
+T,foil,primary-0243,3,3,3-0-1-0-6,1,1,0,1,0,0, vum. tub. Answer,True
+T,foil,primary-0305,0,4,4-3-0-1-6,2,0,0,0,1,0, zep. div. fep. Answer,False
+T,foil,primary-0305,1,4,4-3-0-1-6,2,1,0,1,0,0, zep. div. fep. Answer,False
+T,foil,primary-0305,2,4,4-3-0-1-6,2,0,0,0,1,0, zep. div. fep. Answer,False
+T,foil,primary-0305,3,4,4-3-0-1-6,2,1,0,1,0,0, zep. div. fep. Answer,False
+T,foil,primary-0611,0,4,4-2-1-0-8,2,0,0,0,1,0, sim. rev. nov. Answer,False
+T,foil,primary-0611,1,4,4-2-1-0-8,2,1,0,1,0,0, sim. rev. nov. Answer,False
+T,foil,primary-0611,2,4,4-2-1-0-8,2,1,0,1,0,0, mom. nab. pax. Answer,True
+T,foil,primary-0611,3,4,4-2-1-0-8,2,1,0,1,0,0, sim. rev. nov. Answer,False
+T,foil,primary-0696,0,2,2-0-1-0-5,0,0,0,0,0,0, pum. Answer,True
+T,foil,primary-0696,1,2,2-0-1-0-5,0,1,1,1,1,0, pum. Answer,True
+T,foil,primary-0696,2,2,2-0-1-0-5,0,0,0,0,0,0, pum. Answer,True
+T,foil,primary-0696,3,2,2-0-1-0-5,0,1,1,1,1,0, pum. Answer,True
+T,foil,primary-0835,0,2,2-1-0-1-8,0,0,0,0,0,0, seb. Answer,False
+T,foil,primary-0835,1,2,2-1-0-1-8,0,1,1,1,1,0, seb. Answer,False
+T,foil,primary-0835,2,2,2-1-0-1-8,0,0,0,0,0,0, seb. Answer,False
+T,foil,primary-0835,3,2,2-1-0-1-8,0,1,1,1,1,0, seb. Answer,False
+T,foil,primary-0229,0,2,2-0-1-1-6,0,0,0,0,0,0, bip. Answer,True
+T,foil,primary-0229,1,2,2-0-1-1-6,0,1,1,1,1,0, bip. Answer,True
+T,foil,primary-0229,2,2,2-0-1-1-6,0,0,0,0,0,0, bip. Answer,True
+T,foil,primary-0229,3,2,2-0-1-1-6,0,1,1,1,1,0, bip. Answer,True
+T,foil,primary-0731,0,4,4-3-2-0-8,2,0,0,0,1,0, nob. nok. meb. Answer,True
+T,foil,primary-0731,1,4,4-3-2-0-8,2,1,0,1,0,0, nob. nok. meb. Answer,True
+T,foil,primary-0731,2,4,4-3-2-0-8,2,1,0,1,0,0, nab. zip. tav. Answer,False
+T,foil,primary-0731,3,4,4-3-2-0-8,2,0,0,0,1,0, nab. zip. tav. Answer,False
+T,foil,primary-0995,0,4,4-2-1-0-8,2,1,0,1,0,0, tov. pip. lob. Answer,False
+T,foil,primary-0995,1,4,4-2-1-0-8,2,0,0,0,1,0, tov. pip. lob. Answer,False
+T,foil,primary-0995,2,4,4-2-1-0-8,2,1,0,1,0,0, tov. pip. lob. Answer,False
+T,foil,primary-0995,3,4,4-2-1-0-8,2,0,0,0,1,0, tov. pip. lob. Answer,False
+T,foil,primary-0790,0,4,4-0-0-1-7,2,1,0,1,0,0, bev. lex. pep. Answer,False
+T,foil,primary-0790,1,4,4-0-0-1-7,2,0,0,0,1,0, bev. lex. pep. Answer,False
+T,foil,primary-0790,2,4,4-0-0-1-7,2,1,0,1,0,0, bev. lex. pep. Answer,False
+T,foil,primary-0790,3,4,4-0-0-1-7,2,0,0,0,1,0, bev. lex. pep. Answer,False
+T,foil,primary-0117,0,3,3-1-1-1-8,1,1,0,1,0,0, dop. vip. Answer,False
+T,foil,primary-0117,1,3,3-1-1-1-8,1,0,0,0,1,0, dop. vip. Answer,False
+T,foil,primary-0117,2,3,3-1-1-1-8,1,1,0,1,0,0, dop. vip. Answer,False
+T,foil,primary-0117,3,3,3-1-1-1-8,1,0,0,0,1,0, dop. vip. Answer,False
+T,foil,primary-0923,0,4,4-1-2-0-8,1,0,0,0,0,0, piv. vum. mab. nuv. tex. rek. sax. ziv. t. Answer,True
+T,foil,primary-0923,1,4,4-1-2-0-8,1,1,0,0,1,0, piv. vum. mab. nuv. tex. rek. sax. ziv. t Answer,True
+T,foil,primary-0923,2,4,4-1-2-0-8,1,0,0,0,0,0, piv. vum. mab. nuv. tex. rek. sax. ziv. t Answer,True
+T,foil,primary-0923,3,4,4-1-2-0-8,1,1,0,0,1,0, piv. vum. mab. nuv. tex. rek. sax. ziv. t Answer,True
+T,foil,primary-0647,0,4,4-2-2-1-8,2,0,0,0,1,0, dab. duv. rip. Answer,True
+T,foil,primary-0647,1,4,4-2-2-1-8,2,1,0,1,0,0, dab. duv. rip. Answer,True
+T,foil,primary-0647,2,4,4-2-2-1-8,2,1,0,1,0,0, sem. zap. vap. Answer,False
+T,foil,primary-0647,3,4,4-2-2-1-8,2,0,0,0,1,0, sem. zap. vap. Answer,False
+T,foil,primary-0510,0,2,2-0-1-0-7,0,1,1,1,1,0, bap. Answer,False
+T,foil,primary-0510,1,2,2-0-1-0-7,0,0,0,0,0,0, bap. Answer,False
+T,foil,primary-0510,2,2,2-0-1-0-7,0,1,1,1,1,0, bap. Answer,False
+T,foil,primary-0510,3,2,2-0-1-0-7,0,0,0,0,0,0, bap. Answer,False
+T,foil,primary-0524,0,3,3-1-0-1-7,1,0,0,0,1,0, liv. rub. Answer,True
+T,foil,primary-0524,1,3,3-1-0-1-7,1,1,0,1,0,0, liv. rub. Answer,True
+T,foil,primary-0524,2,3,3-1-0-1-7,1,0,0,0,1,0, liv. rub. Answer,True
+T,foil,primary-0524,3,3,3-1-0-1-7,1,1,0,1,0,0, liv. rub. Answer,True
+T,foil,primary-0267,0,3,3-0-2-0-6,1,1,0,1,0,0, bop. rap. Answer,True
+T,foil,primary-0267,1,3,3-0-2-0-6,1,0,0,0,1,0, bop. rap. Answer,True
+T,foil,primary-0267,2,3,3-0-2-0-6,1,1,0,1,0,0, bop. rap. Answer,True
+T,foil,primary-0267,3,3,3-0-2-0-6,1,0,0,0,1,0, bop. rap. Answer,True
+T,foil,primary-0413,0,4,4-0-1-0-6,2,0,0,0,1,0, vav. tok. lep. Answer,True
+T,foil,primary-0413,1,4,4-0-1-0-6,2,1,0,1,0,0, vav. tok. lep. Answer,True
+T,foil,primary-0413,2,4,4-0-1-0-6,2,0,0,0,1,0, vav. tok. lep. Answer,True
+T,foil,primary-0413,3,4,4-0-1-0-6,2,1,0,1,0,0, vav. tok. lep. Answer,True
+T,foil,primary-0746,0,3,3-1-1-0-5,1,0,0,0,1,0, vux. mov. Answer,False
+T,foil,primary-0746,1,3,3-1-1-0-5,1,1,0,1,0,0, vux. mov. Answer,False
+T,foil,primary-0746,2,3,3-1-1-0-5,1,0,0,0,1,0, vux. mov. Answer,False
+T,foil,primary-0746,3,3,3-1-1-0-5,1,1,0,1,0,0, vux. mov. Answer,False
+T,foil,primary-0732,0,2,2-1-0-1-5,0,0,0,0,0,0, fok. Answer,False
+T,foil,primary-0732,1,2,2-1-0-1-5,0,1,1,1,1,0, fok. Answer,False
+T,foil,primary-0732,2,2,2-1-0-1-5,0,0,0,0,0,0, fok. Answer,False
+T,foil,primary-0732,3,2,2-1-0-1-5,0,1,1,1,1,0, fok. Answer,False
+T,foil,primary-0203,0,4,4-2-0-0-8,2,1,0,1,0,0, bip. sup. dok. Answer,True
+T,foil,primary-0203,1,4,4-2-0-0-8,2,0,0,0,1,0, bip. sup. dok. Answer,True
+T,foil,primary-0203,2,4,4-2-0-0-8,2,1,0,1,0,0, bip. sup. dok. Answer,True
+T,foil,primary-0203,3,4,4-2-0-0-8,2,0,0,0,1,0, bip. sup. dok. Answer,True
+T,foil,primary-0700,0,4,4-3-1-0-5,2,0,0,0,1,0, dep. nuk. box. Answer,False
+T,foil,primary-0700,1,4,4-3-1-0-5,2,1,0,1,0,0, dep. nuk. box. Answer,False
+T,foil,primary-0700,2,4,4-3-1-0-5,2,0,0,0,1,0, dep. nuk. box. Answer,False
+T,foil,primary-0700,3,4,4-3-1-0-5,2,1,0,1,0,0, dep. nuk. box. Answer,False
+T,foil,primary-0240,0,2,2-1-0-0-5,0,1,1,1,1,0, fep. Answer,True
+T,foil,primary-0240,1,2,2-1-0-0-5,0,0,0,0,0,0, fep. Answer,True
+T,foil,primary-0240,2,2,2-1-0-0-5,0,1,1,1,1,0, fep. Answer,True
+T,foil,primary-0240,3,2,2-1-0-0-5,0,0,0,0,0,0, fep. Answer,True
+T,foil,primary-0908,0,3,3-0-1-1-7,1,0,0,0,1,0, vex. dib. Answer,False
+T,foil,primary-0908,1,3,3-0-1-1-7,1,1,0,1,0,0, vex. dib. Answer,False
+T,foil,primary-0908,2,3,3-0-1-1-7,1,0,0,0,1,0, vex. dib. Answer,False
+T,foil,primary-0908,3,3,3-0-1-1-7,1,1,0,1,0,0, vex. dib. Answer,False
+T,foil,primary-0296,0,3,3-1-0-0-7,0,0,0,0,0,0, zab. nev. mem. bek. duk. vem. riv. Answer,True
+T,foil,primary-0296,1,3,3-1-0-0-7,0,0,0,0,1,0, zab. nev. mem. bek. duk. vem. riv. Answer,True
+T,foil,primary-0296,2,3,3-1-0-0-7,0,0,0,0,0,0, zab. nev. mem. bek. duk. vem. riv. Answer,True
+T,foil,primary-0296,3,3,3-1-0-0-7,0,0,0,0,1,0, zab. nev. mem. bek. duk. vem. riv. Answer,True
+T,foil,primary-0684,0,2,2-0-0-1-5,0,1,1,1,1,0, zox. Answer,False
+T,foil,primary-0684,1,2,2-0-0-1-5,0,0,0,0,0,0, zox. Answer,False
+T,foil,primary-0684,2,2,2-0-0-1-5,0,1,1,1,1,0, zox. Answer,False
+T,foil,primary-0684,3,2,2-0-0-1-5,0,0,0,0,0,0, zox. Answer,False
+T,random,primary-0503,0,4,4-1-0-1-8,10,1,0,0,0,1, mep. mep. mep. mep. mep. mep. mep. mep. mep. mep. mep,
+T,random,primary-0503,1,4,4-1-0-1-8,10,0,0,0,0,1, mep. mep. mep. mep. mep. mep. mep. mep. mep. mep. mep,
+T,random,primary-0503,2,4,4-1-0-1-8,10,1,0,0,0,1, mep. mep. mep. mep. mep. mep. mep. mep. mep. mep. mep,
+T,random,primary-0503,3,4,4-1-0-1-8,10,0,0,0,0,1, mep. mep. mep. mep. mep. mep. mep. mep. mep. mep. mep,
+T,random,primary-0385,0,2,2-0-0-0-6,0,0,0,0,0,0, vab. Answer,False
+T,random,primary-0385,1,2,2-0-0-0-6,0,1,1,1,1,0, vab. Answer,False
+T,random,primary-0385,2,2,2-0-0-0-6,0,0,0,0,0,0, vab. Answer,False
+T,random,primary-0385,3,2,2-0-0-0-6,0,1,1,1,1,0, vab. Answer,False
+T,random,primary-0476,0,3,3-0-1-1-7,1,1,0,0,1,0, max. Answer,True
+T,random,primary-0476,1,3,3-0-1-1-7,1,0,0,0,0,0, max. Answer,True
+T,random,primary-0476,2,3,3-0-1-1-7,1,0,0,0,0,1, sam. reb. lom. dub. bub. vev. nex. miv. tem. nik. dub. bub. vev.,
+T,random,primary-0476,3,3,3-0-1-1-7,1,1,0,0,0,1, sam. reb. lom. dub. bub. vev. nex. miv. tem. nik. dub. bub. vev.,
+T,random,primary-0488,0,3,3-0-2-0-7,1,1,0,0,0,0, dik. Answer,True
+T,random,primary-0488,1,3,3-0-2-0-7,1,0,0,0,1,0, dik. Answer,True
+T,random,primary-0488,2,3,3-0-2-0-7,1,1,0,0,1,0, dik. fx. Answer,False
+T,random,primary-0488,3,3,3-0-2-0-7,1,0,0,0,0,0, dik. fx. Answer,False
+T,random,primary-0606,0,2,2-0-1-0-7,0,0,0,0,0,0, suv. Answer,False
+T,random,primary-0606,1,2,2-0-1-0-7,0,1,1,1,1,0, suv. Answer,False
+T,random,primary-0606,2,2,2-0-1-0-7,0,0,0,0,0,0, suv. Answer,False
+T,random,primary-0606,3,2,2-0-1-0-7,0,1,1,1,1,0, suv. Answer,False
+T,random,primary-0108,0,2,2-0-0-1-5,0,1,1,1,1,0, lub. Answer,False
+T,random,primary-0108,1,2,2-0-0-1-5,0,1,1,1,1,0, rex. Answer,True
+T,random,primary-0108,2,2,2-0-0-1-5,0,0,0,0,0,0, rex. Answer,True
+T,random,primary-0108,3,2,2-0-0-1-5,0,1,1,1,1,0, rex. Answer,True
+T,random,primary-0252,0,2,2-1-0-1-5,0,1,1,1,1,0, bim. Answer,False
+T,random,primary-0252,1,2,2-1-0-1-5,0,0,0,0,0,0, bim. Answer,False
+T,random,primary-0252,2,2,2-1-0-1-5,0,1,1,1,1,0, bim. Answer,False
+T,random,primary-0252,3,2,2-1-0-1-5,0,0,0,0,0,0, bim. Answer,False
+T,random,primary-0164,0,3,3-2-0-1-7,1,1,0,0,0,0, lok. Answer,True
+T,random,primary-0164,1,3,3-2-0-1-7,1,0,0,0,1,0, lok. Answer,True
+T,random,primary-0164,2,3,3-2-0-1-7,1,1,0,0,0,0, lok. Answer,True
+T,random,primary-0164,3,3,3-2-0-1-7,1,0,0,0,1,0, lok. Answer,True
+T,random,primary-0059,0,4,4-0-2-0-8,1,0,0,0,1,0, fuk. nev. fob. lum. dik. nop. Answer,True
+T,random,primary-0059,1,4,4-0-2-0-8,1,1,0,0,0,0, fuk. nev. fob. lum. dik. nop. Answer,True
+T,random,primary-0059,2,4,4-0-2-0-8,1,0,0,0,1,0, fuk. nev. fob. lum. dik. nop. Answer,True
+T,random,primary-0059,3,4,4-0-2-0-8,1,1,0,0,0,0, fuk. nev. fob. lum. dik. nop. Answer,True
+T,random,primary-0250,0,4,4-2-2-0-7,3,1,0,0,0,0, suk. bix. zik. vuv. Answer,True
+T,random,primary-0250,1,4,4-2-2-0-7,3,0,0,0,1,0, suk. bix. zik. vuv. Answer,True
+T,random,primary-0250,2,4,4-2-2-0-7,3,1,0,0,0,0, suk. bix. zik. vuv. Answer,True
+T,random,primary-0250,3,4,4-2-2-0-7,3,0,0,0,1,0, suk. bix. zik. vuv. Answer,True
+T,random,primary-0942,0,2,2-1-1-0-7,0,0,0,0,0,0, dep. Answer,False
+T,random,primary-0942,1,2,2-1-1-0-7,0,1,1,1,1,0, dep. Answer,False
+T,random,primary-0942,2,2,2-1-1-0-7,0,0,0,0,0,0, dep. Answer,False
+T,random,primary-0942,3,2,2-1-1-0-7,0,1,1,1,1,0, dep. Answer,False
+T,random,primary-0523,0,2,2-0-1-1-8,0,1,1,1,1,0, meb. Answer,False
+T,random,primary-0523,1,2,2-0-1-1-8,0,0,0,0,0,0, meb. Answer,False
+T,random,primary-0523,2,2,2-0-1-1-8,0,1,1,1,1,0, meb. Answer,False
+T,random,primary-0523,3,2,2-0-1-1-8,0,0,0,0,0,0, meb. Answer,False
+T,random,primary-0165,0,3,3-2-0-1-8,1,0,0,0,0,0, lub. mok. rep. sev. dok. Answer,True
+T,random,primary-0165,1,3,3-2-0-1-8,1,1,0,0,1,0, lub. mok. rep. sev. dok. Answer,True
+T,random,primary-0165,2,3,3-2-0-1-8,1,1,0,0,0,0, rox. sev. dok. Answer,True
+T,random,primary-0165,3,3,3-2-0-1-8,1,0,0,0,1,0, rox. sev. dok. Answer,True
+T,random,primary-0983,0,4,4-2-0-1-8,1,0,0,0,0,0, rev. vib. Answer,True
+T,random,primary-0983,1,4,4-2-0-1-8,1,1,0,0,1,0, rev. vib. Answer,True
+T,random,primary-0983,2,4,4-2-0-1-8,1,0,0,0,0,0, rev. vib. Answer,True
+T,random,primary-0983,3,4,4-2-0-1-8,1,1,0,0,1,0, rev. vib. Answer,True
+T,random,primary-0878,0,3,3-0-0-1-5,1,1,1,0,1,0, fiv. mib. Answer,False
+T,random,primary-0878,1,3,3-0-0-1-5,1,0,0,0,0,0, fiv. mib. Answer,False
+T,random,primary-0878,2,3,3-0-0-1-5,1,1,1,0,1,0, fiv. mib. Answer,False
+T,random,primary-0878,3,3,3-0-0-1-5,1,0,0,0,0,0, fiv. mib. Answer,False
+T,random,primary-0281,0,4,4-2-3-1-6,1,1,0,0,0,0, rak. zox. Answer,False
+T,random,primary-0281,1,4,4-2-3-1-6,1,0,0,0,1,0, rak. zox. Answer,False
+T,random,primary-0281,2,4,4-2-3-1-6,1,1,0,0,0,0, rak. zox. Answer,False
+T,random,primary-0281,3,4,4-2-3-1-6,1,0,0,0,1,0, rak. zox. Answer,False
+T,random,primary-0618,0,2,2-0-1-1-7,0,1,1,1,1,0, teb. Answer,False
+T,random,primary-0618,1,2,2-0-1-1-7,0,0,0,0,0,0, teb. Answer,False
+T,random,primary-0618,2,2,2-0-1-1-7,0,1,1,1,1,0, teb. Answer,False
+T,random,primary-0618,3,2,2-0-1-1-7,0,0,0,0,0,0, teb. Answer,False
+T,random,primary-0928,0,4,4-1-2-1-5,1,0,0,0,1,0, vek. zup. mek. Answer,True
+T,random,primary-0928,1,4,4-1-2-1-5,1,1,0,0,0,0, vek. zup. mek. Answer,True
+T,random,primary-0928,2,4,4-1-2-1-5,1,1,0,0,1,0, mux. zup. mek. Answer,True
+T,random,primary-0928,3,4,4-1-2-1-5,1,0,0,0,0,0, mux. zup. mek. Answer,True
+T,random,primary-0879,0,3,3-0-0-1-6,1,0,0,0,0,0, piv. fuk. Answer,False
+T,random,primary-0879,1,3,3-0-0-1-6,1,1,1,0,1,0, piv. fuk. Answer,False
+T,random,primary-0879,2,3,3-0-0-1-6,1,0,0,0,0,0, piv. fuk. Answer,False
+T,random,primary-0879,3,3,3-0-0-1-6,1,1,1,0,1,0, piv. fuk. Answer,False
+T,random,primary-0391,0,2,2-0-0-0-8,0,1,1,1,1,0, sex. Answer,False
+T,random,primary-0391,1,2,2-0-0-0-8,0,0,0,0,0,0, sex. Answer,False
+T,random,primary-0391,2,2,2-0-0-0-8,0,1,1,1,1,0, sex. Answer,False
+T,random,primary-0391,3,2,2-0-0-0-8,0,0,0,0,0,0, sex. Answer,False
+T,random,primary-0183,0,3,3-2-1-1-6,1,0,0,0,1,0, mik. zux. dav. veb. box.. Answer,True
+T,random,primary-0183,1,3,3-2-1-1-6,1,1,0,0,0,0, mik. zux. dav. veb. box.. Answer,True
+T,random,primary-0183,2,3,3-2-1-1-6,1,1,0,0,1,0, vox. dav. veb. box.. Answer,True
+T,random,primary-0183,3,3,3-2-1-1-6,1,0,0,0,0,0, vox. dav. veb. box.. Answer,True
+T,random,primary-0062,0,3,3-0-2-1-5,1,1,1,0,1,0, pib. tav. Answer,False
+T,random,primary-0062,1,3,3-0-2-1-5,1,0,0,0,0,0, pib. tav. Answer,False
+T,random,primary-0062,2,3,3-0-2-1-5,1,0,0,0,0,0, zup. mox. Answer,True
+T,random,primary-0062,3,3,3-0-2-1-5,1,1,1,0,1,0, zup. mox. Answer,True
+T,random,primary-0660,0,2,2-1-1-1-5,0,1,1,1,1,0, fak. Answer,True
+T,random,primary-0660,1,2,2-1-1-1-5,0,0,0,0,0,0, fak. Answer,True
+T,random,primary-0660,2,2,2-1-1-1-5,0,1,1,1,1,0, fak. Answer,True
+T,random,primary-0660,3,2,2-1-1-1-5,0,0,0,0,0,0, fak. Answer,True
+T,random,primary-0169,0,2,2-1-1-0-6,0,0,0,0,0,0, fik. Answer,True
+T,random,primary-0169,1,2,2-1-1-0-6,0,1,1,1,1,0, fik. Answer,True
+T,random,primary-0169,2,2,2-1-1-0-6,0,0,0,0,0,0, fik. Answer,True
+T,random,primary-0169,3,2,2-1-1-0-6,0,1,1,1,1,0, fik. Answer,True
+T,random,primary-0814,0,4,4-0-1-1-7,1,1,0,0,0,0, bux. veb. pom. rem. mam. lux. Answer,True
+T,random,primary-0814,1,4,4-0-1-1-7,1,0,0,0,1,0, bux. veb. pom. rem. mam. lux. Answer,True
+T,random,primary-0814,2,4,4-0-1-1-7,1,0,0,0,0,0, nok. Answer,True
+T,random,primary-0814,3,4,4-0-1-1-7,1,1,0,0,1,0, nok. Answer,True
+T,random,primary-0727,0,2,2-1-0-0-8,0,1,1,1,1,0, rap. Answer,False
+T,random,primary-0727,1,2,2-1-0-0-8,0,0,0,0,0,0, rap. Answer,False
+T,random,primary-0727,2,2,2-1-0-0-8,0,0,0,0,0,0, vip. Answer,True
+T,random,primary-0727,3,2,2-1-0-0-8,0,1,1,1,1,0, vip. Answer,True
+T,random,primary-0622,0,4,4-2-1-1-7,1,0,0,0,1,0, zam. Answer,True
+T,random,primary-0622,1,4,4-2-1-1-7,1,1,0,0,0,0, zam. Answer,True
+T,random,primary-0622,2,4,4-2-1-1-7,1,0,0,0,1,0, zam. Answer,True
+T,random,primary-0622,3,4,4-2-1-1-7,1,1,0,0,0,0, zam. Answer,True
+T,random,primary-0213,0,3,3-2-2-1-8,1,0,0,0,0,0, tax. fiv. Answer,False
+T,random,primary-0213,1,3,3-2-2-1-8,1,1,1,0,1,0, tax. fiv. Answer,False
+T,random,primary-0213,2,3,3-2-2-1-8,1,0,0,0,0,0, tax. fiv. Answer,False
+T,random,primary-0213,3,3,3-2-2-1-8,1,1,1,0,1,0, tax. fiv. Answer,False
+T,random,primary-0583,0,2,2-0-0-0-8,0,0,0,0,0,0, vax. Answer,False
+T,random,primary-0583,1,2,2-0-0-0-8,0,1,1,1,1,0, vax. Answer,False
+T,random,primary-0583,2,2,2-0-0-0-8,0,0,0,0,0,0, vax. Answer,False
+T,random,primary-0583,3,2,2-0-0-0-8,0,1,1,1,1,0, vax. Answer,False
+T,random,primary-0893,0,4,4-1-1-0-6,1,1,0,0,1,0, zob. nev. Answer,True
+T,random,primary-0893,1,4,4-1-1-0-6,1,0,0,0,0,0, zob. nev. Answer,True
+T,random,primary-0893,2,4,4-1-1-0-6,1,1,0,0,1,0, zob. nev. Answer,True
+T,random,primary-0893,3,4,4-1-1-0-6,1,0,0,0,0,0, zob. nev. Answer,True
+T,random,primary-0937,0,2,2-1-1-0-6,0,1,1,1,1,0, dix. Answer,True
+T,random,primary-0937,1,2,2-1-1-0-6,0,0,0,0,0,0, dix. Answer,True
+T,random,primary-0937,2,2,2-1-1-0-6,0,1,1,1,1,0, dix. Answer,True
+T,random,primary-0937,3,2,2-1-1-0-6,0,0,0,0,0,0, dix. Answer,True
+T,random,primary-0186,0,2,2-1-1-1-7,0,0,0,0,0,0, six. Answer,True
+T,random,primary-0186,1,2,2-1-1-1-7,0,1,1,1,1,0, six. Answer,True
+T,random,primary-0186,2,2,2-1-1-1-7,0,0,0,0,0,0, six. Answer,True
+T,random,primary-0186,3,2,2-1-1-1-7,0,1,1,1,1,0, six. Answer,True
+T,random,primary-0620,0,3,3-2-1-1-7,1,0,0,0,0,0, fek. Answer,True
+T,random,primary-0620,1,3,3-2-1-1-7,1,1,0,0,1,0, fek. Answer,True
+T,random,primary-0620,2,3,3-2-1-1-7,1,0,0,0,0,0, fek. Answer,True
+T,random,primary-0620,3,3,3-2-1-1-7,1,1,0,0,1,0, fek. Answer,True
+T,random,primary-0217,0,2,2-0-1-0-6,0,0,0,0,0,0, nem. Answer,True
+T,random,primary-0217,1,2,2-0-1-0-6,0,1,1,1,1,0, nem. Answer,True
+T,random,primary-0217,2,2,2-0-1-0-6,0,0,0,0,0,0, nem. Answer,True
+T,random,primary-0217,3,2,2-0-1-0-6,0,1,1,1,1,0, nem. Answer,True
+T,random,primary-0656,0,3,3-0-0-0-7,1,0,0,0,0,0, dum. vax. Answer,True
+T,random,primary-0656,1,3,3-0-0-0-7,1,1,1,0,1,0, dum. vax. Answer,True
+T,random,primary-0656,2,3,3-0-0-0-7,1,0,0,0,0,0, dum. vax. Answer,True
+T,random,primary-0656,3,3,3-0-0-0-7,1,1,1,0,1,0, dum. vax. Answer,True
+T,random,primary-0799,0,2,2-0-1-0-8,0,1,1,1,1,0, nux. Answer,True
+T,random,primary-0799,1,2,2-0-1-0-8,0,0,0,0,0,0, nux. Answer,True
+T,random,primary-0799,2,2,2-0-1-0-8,0,1,1,1,1,0, nux. Answer,True
+T,random,primary-0799,3,2,2-0-1-0-8,0,0,0,0,0,0, nux. Answer,True
+T,random,primary-0958,0,4,4-1-3-1-7,1,0,0,0,0,0, mob. tuv. tem. vok. pav. lex.......... Answer,True
+T,random,primary-0958,1,4,4-1-3-1-7,1,1,0,0,1,0, mob. tuv. tem. vok. pav. lex.......... Answer,True
+T,random,primary-0958,2,4,4-1-3-1-7,1,0,0,0,0,1, mob. tuv. tem. vok. pav. lex...................,
+T,random,primary-0958,3,4,4-1-3-1-7,1,1,0,0,1,0, mob. tuv. tem. vok. pav. lex.......... Answer,True
+T,random,primary-0803,0,4,4-0-1-0-8,2,1,1,0,1,0, nik. bav. dav. Answer,False
+T,random,primary-0803,1,4,4-0-1-0-8,2,0,0,0,0,0, nik. bav. dav. Answer,False
+T,random,primary-0803,2,4,4-0-1-0-8,2,1,1,0,1,0, nik. bav. dav. Answer,False
+T,random,primary-0803,3,4,4-0-1-0-8,2,0,0,0,0,0, nik. bav. dav. Answer,False
+T,random,primary-0920,0,3,3-0-2-0-7,1,1,0,0,0,0, buv. nom. zob. zix. tap. dov...... Answer,True
+T,random,primary-0920,1,3,3-0-2-0-7,1,0,0,0,1,0, buv. nom. zob. zix. tap. dov...... Answer,True
+T,random,primary-0920,2,3,3-0-2-0-7,1,1,0,0,0,0, buv. nom. zob. zix. tap. dov...... Answer,True
+T,random,primary-0920,3,3,3-0-2-0-7,1,0,0,0,1,0, buv. nom. zob. zix. tap. dov...... Answer,True
+T,random,primary-0178,0,4,4-1-3-0-7,1,0,0,0,0,0, rek. riv. Answer,True
+T,random,primary-0178,1,4,4-1-3-0-7,1,1,0,0,1,0, rek. riv. Answer,True
+T,random,primary-0178,2,4,4-1-3-0-7,1,1,0,0,0,0, miv. Answer,True
+T,random,primary-0178,3,4,4-1-3-0-7,1,0,0,0,1,0, miv. Answer,True
+T,random,primary-0243,0,3,3-0-1-0-6,1,0,0,0,0,1, vum. sum. fum. fik......................,
+T,random,primary-0243,1,3,3-0-1-0-6,1,1,0,0,0,0, vum. sum. fum. fik. Answer,True
+T,random,primary-0243,2,3,3-0-1-0-6,1,0,0,0,0,1, vum. sum. fum. fik......................,
+T,random,primary-0243,3,3,3-0-1-0-6,1,1,0,0,0,0, vum. sum. fum. fik. Answer,True
+T,random,primary-0305,0,4,4-3-0-1-6,1,0,0,0,0,0, zep. Answer,True
+T,random,primary-0305,1,4,4-3-0-1-6,1,1,0,0,1,0, zep. Answer,True
+T,random,primary-0305,2,4,4-3-0-1-6,1,0,0,0,0,0, zep. Answer,True
+T,random,primary-0305,3,4,4-3-0-1-6,1,1,0,0,1,0, zep. Answer,True
+T,random,primary-0611,0,4,4-2-1-0-8,2,0,0,0,0,0, sim. mom. bem. zuk..... Answer,True
+T,random,primary-0611,1,4,4-2-1-0-8,2,1,0,0,0,1, sim. mom. zuk.. bem. zuk. bem. zuk. bem. zuk. bem. zuk.,
+T,random,primary-0611,2,4,4-2-1-0-8,1,1,0,0,0,0, mom. lav. Answer,True
+T,random,primary-0611,3,4,4-2-1-0-8,2,1,0,0,1,0, sim. mom. bem. zuk.. Answer,True
+T,random,primary-0696,0,2,2-0-1-0-5,0,0,0,0,0,0, pum. Answer,True
+T,random,primary-0696,1,2,2-0-1-0-5,0,1,1,1,1,0, pum. Answer,True
+T,random,primary-0696,2,2,2-0-1-0-5,0,0,0,0,0,0, pum. Answer,True
+T,random,primary-0696,3,2,2-0-1-0-5,0,1,1,1,1,0, pum. Answer,True
+T,random,primary-0835,0,2,2-1-0-1-8,0,0,0,0,0,0, seb. Answer,False
+T,random,primary-0835,1,2,2-1-0-1-8,0,1,1,1,1,0, seb. Answer,False
+T,random,primary-0835,2,2,2-1-0-1-8,0,0,0,0,0,0, seb. Answer,False
+T,random,primary-0835,3,2,2-1-0-1-8,0,1,1,1,1,0, seb. Answer,False
+T,random,primary-0229,0,2,2-0-1-1-6,0,0,0,0,0,0, bip. Answer,True
+T,random,primary-0229,1,2,2-0-1-1-6,0,1,1,1,1,0, bip. Answer,True
+T,random,primary-0229,2,2,2-0-1-1-6,0,0,0,0,0,0, bip. Answer,True
+T,random,primary-0229,3,2,2-0-1-1-6,0,1,1,1,1,0, bip. Answer,True
+T,random,primary-0731,0,4,4-3-2-0-8,1,0,0,0,1,0, nob. meb. Answer,True
+T,random,primary-0731,1,4,4-3-2-0-8,1,1,0,0,0,0, nob. meb. Answer,True
+T,random,primary-0731,2,4,4-3-2-0-8,2,1,0,0,1,0, nab. nok. vox. lim. lik. top. luv. tux. nex. mam. Answer,True
+T,random,primary-0731,3,4,4-3-2-0-8,2,0,0,0,0,0, nab. nok. vox. lim. lik. top. luv. tux. nex. mam. Answer,True
+T,random,primary-0995,0,4,4-2-1-0-8,2,1,1,0,1,0, tov. lop. pik. Answer,True
+T,random,primary-0995,1,4,4-2-1-0-8,2,0,0,0,0,0, tov. lop. pik. Answer,True
+T,random,primary-0995,2,4,4-2-1-0-8,2,1,1,0,1,0, tov. lop. pik. Answer,True
+T,random,primary-0995,3,4,4-2-1-0-8,2,0,0,0,0,0, tov. lop. pik. Answer,True
+T,random,primary-0790,0,4,4-0-0-1-7,2,1,0,0,1,0, bev. rev. dax. Answer,True
+T,random,primary-0790,1,4,4-0-0-1-7,2,0,0,0,0,0, bev. rev. dax. Answer,True
+T,random,primary-0790,2,4,4-0-0-1-7,2,1,0,0,1,0, bev. rev. dax. Answer,True
+T,random,primary-0790,3,4,4-0-0-1-7,2,0,0,0,0,0, bev. rev. dax. Answer,True
+T,random,primary-0117,0,3,3-1-1-1-8,1,1,0,1,0,0, dop. vip. Answer,False
+T,random,primary-0117,1,3,3-1-1-1-8,1,0,0,0,1,0, dop. vip. Answer,False
+T,random,primary-0117,2,3,3-1-1-1-8,1,1,0,0,0,1, dop. rix. lob. muv. meb. vup. zeb. lox. vup. zeb. lox. v,
+T,random,primary-0117,3,3,3-1-1-1-8,1,0,0,0,1,0, dop. vip. Answer,False
+T,random,primary-0923,0,4,4-1-2-0-8,2,0,0,0,0,0, piv. dum. mab. nuv. tex. rek. sax. ziv. t Answer,True
+T,random,primary-0923,1,4,4-1-2-0-8,2,1,0,0,1,0, piv. dum. mab. nuv. tex. rek. sax. ziv. t Answer,True
+T,random,primary-0923,2,4,4-1-2-0-8,2,0,0,0,0,0, piv. dum. Answer,True
+T,random,primary-0923,3,4,4-1-2-0-8,2,1,0,0,1,0, piv. dum. mab. nuv. tex. rek. sax. ziv. t Answer,True
+T,random,primary-0647,0,4,4-2-2-1-8,1,0,0,0,1,0, dab. v. rip. Answer,True
+T,random,primary-0647,1,4,4-2-2-1-8,1,1,0,0,0,0, dab. v. rip. Answer,True
+T,random,primary-0647,2,4,4-2-2-1-8,1,1,0,0,1,0, sem. bom. tom. fix. lib. bem. fub. lov. mob..... Answer,True
+T,random,primary-0647,3,4,4-2-2-1-8,1,0,0,0,0,0, sem. bom. tom. fix. lib. bem. fub. lov. mob...... Answer,True
+T,random,primary-0510,0,2,2-0-1-0-7,0,1,1,1,1,0, bap. Answer,False
+T,random,primary-0510,1,2,2-0-1-0-7,0,0,0,0,0,0, bap. Answer,False
+T,random,primary-0510,2,2,2-0-1-0-7,0,1,1,1,1,0, bap. Answer,False
+T,random,primary-0510,3,2,2-0-1-0-7,0,0,0,0,0,0, bap. Answer,False
+T,random,primary-0524,0,3,3-1-0-1-7,1,0,0,0,1,0, liv. nek. Answer,True
+T,random,primary-0524,1,3,3-1-0-1-7,1,1,0,0,0,0, liv. nek. Answer,True
+T,random,primary-0524,2,3,3-1-0-1-7,7,0,0,0,0,1, liv. nek. liv. nek. liv. nek. liv. nek. liv. nek. liv. nek. liv.,
+T,random,primary-0524,3,3,3-1-0-1-7,7,1,0,0,0,1, liv. nek. liv. nek. liv. nek. liv. nek. liv. nek. liv. nek. liv.,
+T,random,primary-0267,0,3,3-0-2-0-6,1,1,0,0,0,0, bop. nom. sip. Answer,True
+T,random,primary-0267,1,3,3-0-2-0-6,1,0,0,0,1,0, bop. nom. sip. Answer,True
+T,random,primary-0267,2,3,3-0-2-0-6,1,1,0,0,0,0, bop. nom. sip. Answer,True
+T,random,primary-0267,3,3,3-0-2-0-6,1,0,0,0,1,0, bop. nom. sip. Answer,True
+T,random,primary-0413,0,4,4-0-1-0-6,1,0,0,0,1,0, vav. fub. Answer,True
+T,random,primary-0413,1,4,4-0-1-0-6,1,1,0,0,0,0, vav. fub. lib. sex. nak. Answer,True
+T,random,primary-0413,2,4,4-0-1-0-6,1,0,0,0,1,0, vav. fub. Answer,True
+T,random,primary-0413,3,4,4-0-1-0-6,1,1,0,0,0,0, vav. fub. lib. sex. nak. Answer,True
+T,random,primary-0746,0,3,3-1-1-0-5,1,0,0,0,0,0, vux. mam. Answer,True
+T,random,primary-0746,1,3,3-1-1-0-5,1,1,1,0,1,0, vux. mam. Answer,True
+T,random,primary-0746,2,3,3-1-1-0-5,1,0,0,0,0,0, vux. mam. Answer,True
+T,random,primary-0746,3,3,3-1-1-0-5,1,1,1,0,1,0, vux. mam. Answer,True
+T,random,primary-0732,0,2,2-1-0-1-5,0,0,0,0,0,0, fok. Answer,False
+T,random,primary-0732,1,2,2-1-0-1-5,0,1,1,1,1,0, fok. Answer,False
+T,random,primary-0732,2,2,2-1-0-1-5,0,0,0,0,0,0, fok. Answer,False
+T,random,primary-0732,3,2,2-1-0-1-5,0,1,1,1,1,0, fok. Answer,False
+T,random,primary-0203,0,4,4-2-0-0-8,2,1,0,0,0,0, bip. nix. Answer,True
+T,random,primary-0203,1,4,4-2-0-0-8,2,0,0,0,1,0, bip. nix. Answer,True
+T,random,primary-0203,2,4,4-2-0-0-8,2,1,0,0,0,0, bip. nix. Answer,True
+T,random,primary-0203,3,4,4-2-0-0-8,2,0,0,0,1,0, bip. nix. Answer,True
+T,random,primary-0700,0,4,4-3-1-0-5,2,0,0,0,0,0, dep. dum. Answer,True
+T,random,primary-0700,1,4,4-3-1-0-5,2,1,0,0,1,0, dep. dum. Answer,True
+T,random,primary-0700,2,4,4-3-1-0-5,2,0,0,0,0,0, dep. dum. Answer,True
+T,random,primary-0700,3,4,4-3-1-0-5,2,1,0,0,1,0, dep. dum. Answer,True
+T,random,primary-0240,0,2,2-1-0-0-5,0,1,1,1,1,0, fep. Answer,True
+T,random,primary-0240,1,2,2-1-0-0-5,0,0,0,0,0,0, fep. Answer,True
+T,random,primary-0240,2,2,2-1-0-0-5,0,1,1,1,1,0, fep. Answer,True
+T,random,primary-0240,3,2,2-1-0-0-5,0,0,0,0,0,0, fep. Answer,True
+T,random,primary-0908,0,3,3-0-1-1-7,1,0,0,0,0,1, vex. sok. luv. pom. rex. dev. luk. rim. pom. rex. dev. luk.,
+T,random,primary-0908,1,3,3-0-1-1-7,1,1,0,0,0,1, vex. sok. luv. pom. rex. dev. luk. rim. pom. rex. dev. luk.,
+T,random,primary-0908,2,3,3-0-1-1-7,1,0,0,0,0,1, vex. dev. luk. rim. pom. rex. dev. luk. pom. rex. dev. luk. p,
+T,random,primary-0908,3,3,3-0-1-1-7,1,1,0,0,0,1, vex. dev. luk. rim. pom. rex. dev. luk. rim. pom. rex. dev. luk,
+T,random,primary-0296,0,3,3-1-0-0-7,0,0,0,0,0,0, zab. nev. mem. bek. duk. vem. riv. Answer,True
+T,random,primary-0296,1,3,3-1-0-0-7,0,0,0,0,1,0, zab. nev. mem. bek. duk. vem. riv. Answer,True
+T,random,primary-0296,2,3,3-1-0-0-7,0,0,0,0,0,0, zab. nev. mem. bek. duk. vem. riv. Answer,True
+T,random,primary-0296,3,3,3-1-0-0-7,0,0,0,0,1,0, zab. nev. mem. bek. duk. vem. riv. Answer,True
+T,random,primary-0684,0,2,2-0-0-1-5,0,1,1,1,1,0, zox. Answer,False
+T,random,primary-0684,1,2,2-0-0-1-5,0,0,0,0,0,0, zox. Answer,False
+T,random,primary-0684,2,2,2-0-0-1-5,0,1,1,1,1,0, zox. Answer,False
+T,random,primary-0684,3,2,2-0-0-1-5,0,0,0,0,0,0, zox. Answer,False

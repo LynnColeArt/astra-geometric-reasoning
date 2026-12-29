@@ -1,0 +1,10 @@
+split,task,mode,trials,exact,text_exact,strip_articles,answer_only,proof_only,all_hops_called
+primary,B,native,1536,1508,1508,1508,18,0,0
+primary,B,first,1536,1508,1508,1508,18,0,0
+primary,T,first,1536,1531,1531,1531,4,0,1535
+depth,B,native,1536,1477,1477,1477,28,0,0
+depth,B,first,1536,1476,1476,1476,29,0,0
+depth,T,first,1536,1485,1485,1485,19,0,1495
+language,B,native,768,8,8,263,370,0,0
+language,B,first,768,9,9,258,367,0,0
+language,T,first,768,588,588,588,76,225,641

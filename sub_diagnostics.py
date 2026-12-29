@@ -35,5 +35,27 @@ def diagnose():
     save("diagnostics", details)
 
 
+def expanded():
+    """Post-hoc decoded text check for changes in the TR proof format."""
+    with gzip.open(OUT / "reference.json.gz") as f:
+        ref = {(q["group"], str(q["variant"])): q for q in json.load(f)}
+    results = []
+    for seed in SEEDS:
+        counts = {}
+        with (OUT / f"TR-{seed}-primary.csv").open() as f:
+            for r in csv.DictReader(f):
+                if r["task"] != "B":
+                    continue
+                words = ref[r["group"], r["variant"]]["proof"][:-1]
+                text = r["generated"]
+                c = counts.setdefault(r["mode"], Counter())
+                c["trials"] += 1
+                c["root"] += text.startswith(" " + words[0] + ".")
+                c["expanded"] += text == " " + ". ".join(words) + ". Answer"
+        results.extend(dict(seed=seed, mode=k, **v) for k, v in counts.items())
+    save("expanded", results)
+
+
 if __name__ == "__main__":
     diagnose()
+    expanded()
