@@ -1,0 +1,98 @@
+[
+  {
+    "arm": "BTR",
+    "seed": 1701,
+    "revision": "b175b08e571d27da0e4658aafff59755c93c1410c9f05aa43f0443fc4375b586",
+    "seconds": 204.45262016693596,
+    "peak_bytes": 2149014528,
+    "binding_tokens": 84894,
+    "traversal_tokens": 169986,
+    "last100": {
+      "binding": 7.896716144841776e-06,
+      "traversal": 0.013656597698627593,
+      "stop": 4.8695676668586425e-06,
+      "readout": 2.5888420944397695e-06,
+      "teacher_accuracy": 1.0
+    }
+  },
+  {
+    "arm": "TR",
+    "seed": 1701,
+    "revision": "80b0593cf8bd6339f7e62875de4801bed3b4e8877b479b9496e593093cda747e",
+    "seconds": 202.84868325002026,
+    "peak_bytes": 2137123840,
+    "binding_tokens": 0,
+    "traversal_tokens": 169986,
+    "last100": {
+      "binding": 0.0,
+      "traversal": 0.03140981580101652,
+      "stop": 0.0011627324214191503,
+      "readout": 1.0439445168231032e-05,
+      "teacher_accuracy": 1.0
+    }
+  },
+  {
+    "arm": "BTR",
+    "seed": 6019,
+    "revision": "555bc145de666194f948acc5dcf655ba95d139aa3547e1a529283433da48aad7",
+    "seconds": 204.55167985300068,
+    "peak_bytes": 2149014528,
+    "binding_tokens": 84894,
+    "traversal_tokens": 169986,
+    "last100": {
+      "binding": 4.946302485677734e-06,
+      "traversal": 0.009578041091062915,
+      "stop": 0.0009790571129547488,
+      "readout": 2.14309467764906e-06,
+      "teacher_accuracy": 1.0
+    }
+  },
+  {
+    "arm": "TR",
+    "seed": 6019,
+    "revision": "79fea460408491b0049f8cb867ed6af3c90f5ef3f88fa8a057d8ad171cf7de71",
+    "seconds": 203.31774343003053,
+    "peak_bytes": 2137123840,
+    "binding_tokens": 0,
+    "traversal_tokens": 169986,
+    "last100": {
+      "binding": 0.0,
+      "traversal": 0.24509632736444473,
+      "stop": 0.0007308424997609108,
+      "readout": 8.520402585418196e-05,
+      "teacher_accuracy": 1.0
+    }
+  },
+  {
+    "arm": "BTR",
+    "seed": 23887,
+    "revision": "6416ba3cdc6da37018482d11f73631cbe124b6070c7efb51e9d8a3248635aeeb",
+    "seconds": 204.6742354510352,
+    "peak_bytes": 2149014528,
+    "binding_tokens": 84894,
+    "traversal_tokens": 169986,
+    "last100": {
+      "binding": 0.00044904303315547624,
+      "traversal": 0.004633860885260219,
+      "stop": 4.3319818154685666e-05,
+      "readout": 0.0008786576195956286,
+      "teacher_accuracy": 0.999375
+    }
+  },
+  {
+    "arm": "TR",
+    "seed": 23887,
+    "revision": "11d21b7bdd631e299508e6fe9e2f82f0e56288fa39908f2b11e70ab7e061d639",
+    "seconds": 202.67608510702848,
+    "peak_bytes": 2137123840,
+    "binding_tokens": 0,
+    "traversal_tokens": 169986,
+    "last100": {
+      "binding": 0.0,
+      "traversal": 0.24142164051532744,
+      "stop": 0.0007150199252464517,
+      "readout": 0.002280421202026446,
+      "teacher_accuracy": 0.999375
+    }
+  }
+]
