@@ -1,0 +1,122 @@
+[
+  {
+    "arm": "BTR",
+    "seed": 1701,
+    "same": false,
+    "n": 2000,
+    "invalid": 3,
+    "both": 0.9775,
+    "changed": 0.9775,
+    "identical": 0.0
+  },
+  {
+    "arm": "BTR",
+    "seed": 1701,
+    "same": true,
+    "n": 2000,
+    "invalid": 2,
+    "both": 0.9865,
+    "changed": 0.0025,
+    "identical": 0.9935
+  },
+  {
+    "arm": "TR",
+    "seed": 1701,
+    "same": false,
+    "n": 2000,
+    "invalid": 16,
+    "both": 0.9345,
+    "changed": 0.9365,
+    "identical": 0.014
+  },
+  {
+    "arm": "TR",
+    "seed": 1701,
+    "same": true,
+    "n": 2000,
+    "invalid": 12,
+    "both": 0.971,
+    "changed": 0.0065,
+    "identical": 0.974
+  },
+  {
+    "arm": "BTR",
+    "seed": 6019,
+    "same": false,
+    "n": 2000,
+    "invalid": 6,
+    "both": 0.98,
+    "changed": 0.98,
+    "identical": 0.0
+  },
+  {
+    "arm": "BTR",
+    "seed": 6019,
+    "same": true,
+    "n": 2000,
+    "invalid": 4,
+    "both": 0.989,
+    "changed": 0.0025,
+    "identical": 0.9925
+  },
+  {
+    "arm": "TR",
+    "seed": 6019,
+    "same": false,
+    "n": 2000,
+    "invalid": 19,
+    "both": 0.012,
+    "changed": 0.018,
+    "identical": 0.964
+  },
+  {
+    "arm": "TR",
+    "seed": 6019,
+    "same": true,
+    "n": 2000,
+    "invalid": 14,
+    "both": 0.9595,
+    "changed": 0.006,
+    "identical": 0.9805
+  },
+  {
+    "arm": "BTR",
+    "seed": 23887,
+    "same": false,
+    "n": 2000,
+    "invalid": 7,
+    "both": 0.978,
+    "changed": 0.978,
+    "identical": 0.0
+  },
+  {
+    "arm": "BTR",
+    "seed": 23887,
+    "same": true,
+    "n": 2000,
+    "invalid": 3,
+    "both": 0.9865,
+    "changed": 0.003,
+    "identical": 0.9925
+  },
+  {
+    "arm": "TR",
+    "seed": 23887,
+    "same": false,
+    "n": 2000,
+    "invalid": 36,
+    "both": 0.0175,
+    "changed": 0.025,
+    "identical": 0.949
+  },
+  {
+    "arm": "TR",
+    "seed": 23887,
+    "same": true,
+    "n": 2000,
+    "invalid": 40,
+    "both": 0.956,
+    "changed": 0.0015,
+    "identical": 0.973
+  }
+]
