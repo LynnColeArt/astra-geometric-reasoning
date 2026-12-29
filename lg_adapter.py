@@ -53,7 +53,7 @@ def examples(split,arm):
         for v,r in enumerate(pair):
             assert r['gold']!=pair[v^1]['gold']
             cases.append(dict(group=r['group'],template=r['template'],variant=r['variant'],
-                depth=r['depth'],order=r['query_first'],B=(pre[v],roots[v] if arm=='BTR' else nxt[v]),
+                depth=r['depth'],proof=r['proof'],gold=r['gold'],order=r['query_first'],B=(pre[v],roots[v] if arm=='BTR' else nxt[v]),
                 T=(pre[anchor]+roots[v],nxt[v]),correct_root=(v==anchor)))
     return cases
 
@@ -81,7 +81,8 @@ class Surface:
         self.pretrained = SimpleNamespace(blocks=blocks)
 
     def __call__(self,args):
-        return self.model.run(*args)[0]
+        h,self.cache = self.model.run(*args)
+        return h
 
 
 class Trace(probe.Trace):
@@ -181,6 +182,7 @@ class Trial:
             # Reuse upstream handle installation and cleanup with causal replacements.
             with patch.object(probe,'replace',factory):
                 hidden = probe.intervene(self.net,self.args,None,None,layers,'zero')
+            self.last = hidden[:,-1]
             return self.margin(hidden)
         finally:
             for h in handles:
