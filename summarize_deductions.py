@@ -50,10 +50,14 @@ def rates(data):
 
 
 def main():
+    hashes = {row.split()[1]:row.split()[0] for row in Path('checkpoints.sha').read_text().splitlines()}
+    for split,meta in json.loads(Path('manifest.json').read_text()).items():
+        assert digest(Path(split+'.jsonl').read_text())==meta['sha256']
     datasets = {split:list(rows(split+'.jsonl')) for split in TESTS}
     tables = []
     effects = []
     summary = []
+    witnesses = []
     groups = {}
     for seed in SEEDS:
         orders = set()
@@ -68,7 +72,10 @@ def main():
                 assert g['k']==k and all(r['k']==k for r in curve[j*250:j*250+250])
                 assert g['advance']==(j<3 and (arm=='fixed' or g['passed']))
                 k += int(g['advance'])
-            rev = hashlib.file_digest((root/'final.safetensors').open('rb'),'sha256').hexdigest()
+            weights = root/'final.safetensors'
+            rev = hashes[str(weights)]
+            if weights.exists():
+                assert hashlib.file_digest(weights.open('rb'),'sha256').hexdigest()==rev
             summary.append(dict(seed=seed,arm=arm,k=k,gates=gates,revision=rev,seconds=curve[-1]['elapsed'],
                                 peak_bytes=max(r['peak_bytes'] for r in curve),
                                 teacher_accuracy=np.mean([r['teacher_accuracy'] for r in curve[-250:]]),
@@ -103,6 +110,14 @@ def main():
                         ('unique_start',lambda r:not r['branch_at_start']),
                         ('all',lambda r:True)]}
                     if not k:
+                        chosen = set()
+                        for i,r in enumerate(obs):
+                            if r['first']!='opposite' or r['same'] or r['right'] or r['depth'] in chosen:
+                                continue
+                            chosen.add(r['depth'])
+                            witnesses.append(dict(seed=seed,group=r['group'],variant=r['variant'],depth=r['depth'],
+                                prompt=data[i]['prompt'],proof=data[i]['proof'],gold=r['gold'],
+                                output=r['generated'],answer=r['pred']))
                         row['breakdown']['different_unique'] = rates(
                             [r for r in obs if not r['same'] and not r['branch_at_start']])
                 tables.append(row)
@@ -113,7 +128,7 @@ def main():
             diff = np.array([groups[split,'gated',seed,metric]-groups[split,'fixed',seed,metric] for seed in SEEDS])
             effects.append(dict(split=split,metric=metric,mean=diff.mean(),seeds=diff.mean(1).tolist(),
                                 ci=interval(diff.mean(0),templates)))
-    for name,content in [('effects',effects),('results',tables),('training',summary)]:
+    for name,content in [('effects',effects),('results',tables),('training',summary),('witnesses',witnesses)]:
         Path(name+'.json').write_text(json.dumps(content,allow_nan=False,indent=2)+'\n')
     print(effects[:3])
 
