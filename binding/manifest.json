@@ -1,0 +1,51 @@
+{
+  "train": {
+    "sha256": "1099636234e256e5f88ad64a9421dca6a02f52f3d53cf93d644a1560d09ce213",
+    "groups": 8000,
+    "templates": 232,
+    "prefix": 124,
+    "trace_max": 12
+  },
+  "dev": {
+    "sha256": "405c2256966865a2a096b05c53be9756e1d0e995ba18cfaceda3f2af8a28bf63",
+    "groups": 240,
+    "templates": 184,
+    "prefix": 118,
+    "trace_max": 12
+  },
+  "primary": {
+    "sha256": "0c4ce795c0bf12ac9e67f527df34ee3205f84375d7c9379c6124b0e3cb23186d",
+    "groups": 1000,
+    "templates": 232,
+    "prefix": 149,
+    "trace_max": 12
+  },
+  "matched": {
+    "sha256": "7541b486bceb9b54a89909f632634a4843aed87dbe07564d31fe0157806fa536",
+    "groups": 500,
+    "templates": 232,
+    "prefix": 121,
+    "trace_max": 12
+  },
+  "depth": {
+    "sha256": "88814c4519851ff041153027684c4474244b43f4760361b9a9212f8074ca3fc0",
+    "groups": 500,
+    "templates": 500,
+    "prefix": 168,
+    "trace_max": 24
+  },
+  "language": {
+    "sha256": "0f3b99cc58a2f403eebc7712d3276a37aed21d4a9541eb96e6a80e46b251bc63",
+    "groups": 500,
+    "templates": 232,
+    "prefix": 146,
+    "trace_max": 14
+  },
+  "same": {
+    "sha256": "176dd655cf5bda3096f86fcd9b676ff2bc57d3a39cb7bafb214cd75038d97d9e",
+    "groups": 500,
+    "templates": 232,
+    "prefix": 148,
+    "trace_max": 12
+  }
+}
