@@ -30,7 +30,19 @@ def main():
                 n = len(pairs)
                 assert n==2000
                 valid = [(x,y) for x,y in pairs if 'invalid' not in (x['pred'],y['pred'])]
+                # Both names are queried for every body, so position comparisons
+                # use identical rule blocks and facts rather than different templates.
+                position = [[],[]]
+                for x,y in pairs:
+                    key = x['group'],x['variant']
+                    for response,truth in ((x,a[key]),(y,b[key])):
+                        prompt = truth['prompt']
+                        who = prompt.split('True or false: ')[1].split()[0]
+                        first = prompt.split('. ')[-3].startswith(who+' ')
+                        position[int(not first)].append(response['pred']==truth['gold'])
+                assert len(position[0])==len(position[1])==n
                 results.append(dict(arm=arm,seed=seed,same=same,n=n,invalid=n-len(valid),
+                    queried_first=sum(position[0])/n,queried_last=sum(position[1])/n,
                     changed=sum(x['pred']!=y['pred'] for x,y in valid)/n,
                     both=sum(x['pred']==x['gold'] and y['pred']==y['gold'] for x,y in valid)/n,
                     both_wrong=sum(x['pred']!=x['gold'] and y['pred']!=y['gold'] for x,y in valid)/n,

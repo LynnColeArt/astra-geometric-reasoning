@@ -1,0 +1,146 @@
+[
+  {
+    "seed": 1701,
+    "group": "primary-0000",
+    "variant": 1,
+    "depth": 2,
+    "prompt": "All vup are vek. All mak are rav. All vup are vax. No vax is opaque. All fip are vek. All tam are mek. All mex are mak. All map are opaque. All sip are mex. All fip are map. All vek are sip. Owen is a fip. Lily is a vup. True or false: Owen is opaque?",
+    "proof": [
+      "fip",
+      "map",
+      "opaque"
+    ],
+    "gold": "True",
+    "output": " vax.",
+    "answer": "False"
+  },
+  {
+    "seed": 1701,
+    "group": "primary-0002",
+    "variant": 1,
+    "depth": 3,
+    "prompt": "All zuv are zim. All zux are luk. All sem are sup. All sev are deb. All luk are sek. All zom are sem. All deb are vex. All sek are bek. No sup is green. All sev are zux. All vex are green. All zom are zux. All bek are zap. Grace is a zom. Knox is a sev. True or false: Grace is green?",
+    "proof": [
+      "zom",
+      "sem",
+      "sup",
+      "green"
+    ],
+    "gold": "False",
+    "output": " deb. vex.",
+    "answer": "True"
+  },
+  {
+    "seed": 1701,
+    "group": "primary-0004",
+    "variant": 1,
+    "depth": 4,
+    "prompt": "All pev are rom. All zip are green. All bax are zip. All tuk are teb. All zuk are tov. All tuk are dom. All dom are bax. All nok are tem. All teb are bub. All vum are mup. All tem are fik. No tov is green. All bub are nok. All vum are teb. All mup are zuk. Dana is a vum. Knox is a tuk. True or false: Dana is green?",
+    "proof": [
+      "vum",
+      "mup",
+      "zuk",
+      "tov",
+      "green"
+    ],
+    "gold": "False",
+    "output": " dom. bax. zip.",
+    "answer": "True"
+  },
+  {
+    "seed": 6019,
+    "group": "primary-0000",
+    "variant": 1,
+    "depth": 2,
+    "prompt": "All vup are vek. All mak are rav. All vup are vax. No vax is opaque. All fip are vek. All tam are mek. All mex are mak. All map are opaque. All sip are mex. All fip are map. All vek are sip. Owen is a fip. Lily is a vup. True or false: Owen is opaque?",
+    "proof": [
+      "fip",
+      "map",
+      "opaque"
+    ],
+    "gold": "True",
+    "output": " vax.",
+    "answer": "False"
+  },
+  {
+    "seed": 6019,
+    "group": "primary-0002",
+    "variant": 1,
+    "depth": 3,
+    "prompt": "All zuv are zim. All zux are luk. All sem are sup. All sev are deb. All luk are sek. All zom are sem. All deb are vex. All sek are bek. No sup is green. All sev are zux. All vex are green. All zom are zux. All bek are zap. Grace is a zom. Knox is a sev. True or false: Grace is green?",
+    "proof": [
+      "zom",
+      "sem",
+      "sup",
+      "green"
+    ],
+    "gold": "False",
+    "output": " deb. vex.",
+    "answer": "True"
+  },
+  {
+    "seed": 6019,
+    "group": "primary-0004",
+    "variant": 1,
+    "depth": 4,
+    "prompt": "All pev are rom. All zip are green. All bax are zip. All tuk are teb. All zuk are tov. All tuk are dom. All dom are bax. All nok are tem. All teb are bub. All vum are mup. All tem are fik. No tov is green. All bub are nok. All vum are teb. All mup are zuk. Dana is a vum. Knox is a tuk. True or false: Dana is green?",
+    "proof": [
+      "vum",
+      "mup",
+      "zuk",
+      "tov",
+      "green"
+    ],
+    "gold": "False",
+    "output": " dom. bax. zip.",
+    "answer": "True"
+  },
+  {
+    "seed": 23887,
+    "group": "primary-0000",
+    "variant": 1,
+    "depth": 2,
+    "prompt": "All vup are vek. All mak are rav. All vup are vax. No vax is opaque. All fip are vek. All tam are mek. All mex are mak. All map are opaque. All sip are mex. All fip are map. All vek are sip. Owen is a fip. Lily is a vup. True or false: Owen is opaque?",
+    "proof": [
+      "fip",
+      "map",
+      "opaque"
+    ],
+    "gold": "True",
+    "output": " vax.",
+    "answer": "False"
+  },
+  {
+    "seed": 23887,
+    "group": "primary-0002",
+    "variant": 1,
+    "depth": 3,
+    "prompt": "All zuv are zim. All zux are luk. All sem are sup. All sev are deb. All luk are sek. All zom are sem. All deb are vex. All sek are bek. No sup is green. All sev are zux. All vex are green. All zom are zux. All bek are zap. Grace is a zom. Knox is a sev. True or false: Grace is green?",
+    "proof": [
+      "zom",
+      "sem",
+      "sup",
+      "green"
+    ],
+    "gold": "False",
+    "output": " deb. vex.",
+    "answer": "True"
+  },
+  {
+    "seed": 23887,
+    "group": "primary-0004",
+    "variant": 1,
+    "depth": 4,
+    "prompt": "All pev are rom. All zip are green. All bax are zip. All tuk are teb. All zuk are tov. All tuk are dom. All dom are bax. All nok are tem. All teb are bub. All vum are mup. All tem are fik. No tov is green. All bub are nok. All vum are teb. All mup are zuk. Dana is a vum. Knox is a tuk. True or false: Dana is green?",
+    "proof": [
+      "vum",
+      "mup",
+      "zuk",
+      "tov",
+      "green"
+    ],
+    "gold": "False",
+    "output": " dom. bax. zip.",
+    "answer": "True"
+  }
+]

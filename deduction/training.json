@@ -1,0 +1,359 @@
+[
+  {
+    "seed": 1701,
+    "arm": "gated",
+    "k": 0,
+    "gates": [
+      {
+        "depths": {
+          "2": 0.6875,
+          "3": 0.615625,
+          "4": 0.640625
+        },
+        "quartets": 0.11666666666666667,
+        "eligible": 240,
+        "passed": false,
+        "step": 250,
+        "k": 0,
+        "advance": false
+      },
+      {
+        "depths": {
+          "2": 0.765625,
+          "3": 0.728125,
+          "4": 0.746875
+        },
+        "quartets": 0.14166666666666666,
+        "eligible": 240,
+        "passed": false,
+        "step": 500,
+        "k": 0,
+        "advance": false
+      },
+      {
+        "depths": {
+          "2": 0.778125,
+          "3": 0.740625,
+          "4": 0.759375
+        },
+        "quartets": 0.20416666666666666,
+        "eligible": 240,
+        "passed": false,
+        "step": 750,
+        "k": 0,
+        "advance": false
+      },
+      {
+        "depths": {
+          "2": 0.78125,
+          "3": 0.740625,
+          "4": 0.775
+        },
+        "quartets": 0.17083333333333334,
+        "eligible": 240,
+        "passed": false,
+        "step": 1000,
+        "k": 0,
+        "advance": false
+      }
+    ],
+    "revision": "52da869406d62ae03a62b6cccf66989e00a6fa1a70b63625af609158530f93fc",
+    "seconds": 205.74247179192025,
+    "peak_bytes": 3477557760,
+    "teacher_accuracy": 0.99975,
+    "category_tokens": 169950
+  },
+  {
+    "seed": 1701,
+    "arm": "fixed",
+    "k": 3,
+    "gates": [
+      {
+        "depths": {
+          "2": 0.6875,
+          "3": 0.615625,
+          "4": 0.640625
+        },
+        "quartets": 0.11666666666666667,
+        "eligible": 240,
+        "passed": false,
+        "step": 250,
+        "k": 0,
+        "advance": true
+      },
+      {
+        "depths": {
+          "3": 0.153125,
+          "4": 0.059375
+        },
+        "quartets": 0.0,
+        "eligible": 160,
+        "passed": false,
+        "step": 500,
+        "k": 1,
+        "advance": true
+      },
+      {
+        "depths": {
+          "4": 0.259375
+        },
+        "quartets": 0.0,
+        "eligible": 80,
+        "passed": false,
+        "step": 750,
+        "k": 2,
+        "advance": true
+      },
+      {
+        "passed": false,
+        "eligible": 0,
+        "step": 1000,
+        "k": 3,
+        "advance": false
+      }
+    ],
+    "revision": "ec75aaa8092b284176f364d72f3ad1169ae17e74b276039c1d4b2e178c902ac5",
+    "seconds": 230.809803935932,
+    "peak_bytes": 3478278144,
+    "teacher_accuracy": 0.546,
+    "category_tokens": 70568
+  },
+  {
+    "seed": 6019,
+    "arm": "gated",
+    "k": 0,
+    "gates": [
+      {
+        "depths": {
+          "2": 0.725,
+          "3": 0.646875,
+          "4": 0.653125
+        },
+        "quartets": 0.11666666666666667,
+        "eligible": 240,
+        "passed": false,
+        "step": 250,
+        "k": 0,
+        "advance": false
+      },
+      {
+        "depths": {
+          "2": 0.778125,
+          "3": 0.7125,
+          "4": 0.7625
+        },
+        "quartets": 0.19166666666666668,
+        "eligible": 240,
+        "passed": false,
+        "step": 500,
+        "k": 0,
+        "advance": false
+      },
+      {
+        "depths": {
+          "2": 0.778125,
+          "3": 0.725,
+          "4": 0.775
+        },
+        "quartets": 0.2125,
+        "eligible": 240,
+        "passed": false,
+        "step": 750,
+        "k": 0,
+        "advance": false
+      },
+      {
+        "depths": {
+          "2": 0.79375,
+          "3": 0.74375,
+          "4": 0.7625
+        },
+        "quartets": 0.19583333333333333,
+        "eligible": 240,
+        "passed": false,
+        "step": 1000,
+        "k": 0,
+        "advance": false
+      }
+    ],
+    "revision": "dd9b4d04012f6bb03a775ca803d782ecf98093eced06bd147051e167f1be45ba",
+    "seconds": 206.69236513401847,
+    "peak_bytes": 3477557760,
+    "teacher_accuracy": 1.0,
+    "category_tokens": 169950
+  },
+  {
+    "seed": 6019,
+    "arm": "fixed",
+    "k": 3,
+    "gates": [
+      {
+        "depths": {
+          "2": 0.725,
+          "3": 0.646875,
+          "4": 0.653125
+        },
+        "quartets": 0.11666666666666667,
+        "eligible": 240,
+        "passed": false,
+        "step": 250,
+        "k": 0,
+        "advance": true
+      },
+      {
+        "depths": {
+          "3": 0.2,
+          "4": 0.115625
+        },
+        "quartets": 0.0,
+        "eligible": 160,
+        "passed": false,
+        "step": 500,
+        "k": 1,
+        "advance": true
+      },
+      {
+        "depths": {
+          "4": 0.103125
+        },
+        "quartets": 0.0,
+        "eligible": 80,
+        "passed": false,
+        "step": 750,
+        "k": 2,
+        "advance": true
+      },
+      {
+        "passed": false,
+        "eligible": 0,
+        "step": 1000,
+        "k": 3,
+        "advance": false
+      }
+    ],
+    "revision": "86b445cd213687209d8a74a6b15c5f92adf3d0445ca332b759a7cfd6cb28c3bb",
+    "seconds": 231.92131604708266,
+    "peak_bytes": 3478278144,
+    "teacher_accuracy": 0.532375,
+    "category_tokens": 71220
+  },
+  {
+    "seed": 23887,
+    "arm": "gated",
+    "k": 0,
+    "gates": [
+      {
+        "depths": {
+          "2": 0.703125,
+          "3": 0.634375,
+          "4": 0.628125
+        },
+        "quartets": 0.15,
+        "eligible": 240,
+        "passed": false,
+        "step": 250,
+        "k": 0,
+        "advance": false
+      },
+      {
+        "depths": {
+          "2": 0.74375,
+          "3": 0.71875,
+          "4": 0.75
+        },
+        "quartets": 0.1375,
+        "eligible": 240,
+        "passed": false,
+        "step": 500,
+        "k": 0,
+        "advance": false
+      },
+      {
+        "depths": {
+          "2": 0.753125,
+          "3": 0.71875,
+          "4": 0.753125
+        },
+        "quartets": 0.19583333333333333,
+        "eligible": 240,
+        "passed": false,
+        "step": 750,
+        "k": 0,
+        "advance": false
+      },
+      {
+        "depths": {
+          "2": 0.759375,
+          "3": 0.721875,
+          "4": 0.775
+        },
+        "quartets": 0.20416666666666666,
+        "eligible": 240,
+        "passed": false,
+        "step": 1000,
+        "k": 0,
+        "advance": false
+      }
+    ],
+    "revision": "63af6abb0a691272aa5aa3463c03a3f3a89bf5cb66b9cc4f17ef4801d56cc205",
+    "seconds": 207.10887519305106,
+    "peak_bytes": 3477557760,
+    "teacher_accuracy": 1.0,
+    "category_tokens": 169950
+  },
+  {
+    "seed": 23887,
+    "arm": "fixed",
+    "k": 3,
+    "gates": [
+      {
+        "depths": {
+          "2": 0.721875,
+          "3": 0.640625,
+          "4": 0.621875
+        },
+        "quartets": 0.18333333333333332,
+        "eligible": 240,
+        "passed": false,
+        "step": 250,
+        "k": 0,
+        "advance": true
+      },
+      {
+        "depths": {
+          "3": 0.134375,
+          "4": 0.08125
+        },
+        "quartets": 0.0,
+        "eligible": 160,
+        "passed": false,
+        "step": 500,
+        "k": 1,
+        "advance": true
+      },
+      {
+        "depths": {
+          "4": 0.15
+        },
+        "quartets": 0.0,
+        "eligible": 80,
+        "passed": false,
+        "step": 750,
+        "k": 2,
+        "advance": true
+      },
+      {
+        "passed": false,
+        "eligible": 0,
+        "step": 1000,
+        "k": 3,
+        "advance": false
+      }
+    ],
+    "revision": "7bbfd6bb060755709b17133927b3216dd8a9ad3b2929ccc71bcde424c2ddb9bd",
+    "seconds": 231.55525703402236,
+    "peak_bytes": 3478278144,
+    "teacher_accuracy": 0.536,
+    "category_tokens": 70068
+  }
+]
