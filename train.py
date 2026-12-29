@@ -45,16 +45,16 @@ def micro(model,batch,k,arm,ids):
     return torch.stack((total,ans,text,aux,inv,hinge,gi,gh,acc,end.sum())).detach()
 
 
-def capture(model,inputs,k,arm,ids):
+def capture(model,inputs,k,arm,ids,objective=micro):
     static = tuple(x[:8].clone() for x in inputs)
     # Allocate persistent gradient buffers before capture. Replay accumulates into them.
     for _ in range(3):
         model.zero_grad(set_to_none=False)
-        micro(model,static,k,arm,ids)
+        objective(model,static,k,arm,ids)
     baseline = model.h[0].attn.c_attn.weight.grad.clone()
     graph = torch.cuda.CUDAGraph()
     with torch.cuda.graph(graph):
-        metrics = micro(model,static,k,arm,ids)
+        metrics = objective(model,static,k,arm,ids)
     model.zero_grad(set_to_none=False)
     graph.replay()
     check = model.h[0].attn.c_attn.weight.grad

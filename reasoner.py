@@ -51,7 +51,7 @@ class GPT(nn.Module):
             cache.append(kv)
         return self.ln_f(x),cache
 
-    def forward(self,prompt,padding,tail,end,k,cached=True):
+    def forward(self,prompt,padding,tail,end,k,cached=True,include_stop=False):
         # Left pad only the prompt. Right padding after the delimiter has no targets.
         b,p = prompt.shape
         total = p+k+tail.size(1)
@@ -77,8 +77,8 @@ class GPT(nn.Module):
         h,_ = self.run(x,mask[:,:,-x.size(1):,:],cache)
         suffix_h = h[:,-tail.size(1):]
         answer = suffix_h[torch.arange(b,device=x.device),end]
-        # Previous hidden state predicts each proof token. Exclude delimiter.
-        proof = h[:,-tail.size(1)-1:-2]
+        # Previous hidden state predicts each proof token and optionally the delimiter.
+        proof = h[:,-tail.size(1)-1:(-1 if include_stop else -2)]
         z = h[:,-tail.size(1)-1] if k else None
         return answer,proof,z,slots
 
