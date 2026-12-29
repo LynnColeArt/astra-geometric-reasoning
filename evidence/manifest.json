@@ -1,0 +1,38 @@
+{
+  "train": {
+    "groups": 8000,
+    "templates": 232,
+    "max_prefix": 124,
+    "sha256": "3993373ae985907817c21a9ee28cd9baa89101f48e9052ef14fafdb8bdcfaecf"
+  },
+  "dev": {
+    "groups": 200,
+    "templates": 164,
+    "max_prefix": 120,
+    "sha256": "ea02d47b57b5f70388ee0127519f6da6eb8c50db94249f56458d613b415b7192"
+  },
+  "primary": {
+    "groups": 1000,
+    "templates": 232,
+    "max_prefix": 161,
+    "sha256": "4118b57e5df9e167940d126bb4bc67fd4ad2db02a5d17a927456338fae5ef01e"
+  },
+  "matched": {
+    "groups": 500,
+    "templates": 232,
+    "max_prefix": 123,
+    "sha256": "bc467a2d6b056b20d47680ecf5d643e8f4ff10ae711adf0c27b117d7a34c6ecf"
+  },
+  "depth": {
+    "groups": 500,
+    "templates": 500,
+    "max_prefix": 170,
+    "sha256": "e17bc0f7bc9261132beabd0ab7532367b9cc31b41c92569bc4362e839879c145"
+  },
+  "language": {
+    "groups": 500,
+    "templates": 232,
+    "max_prefix": 148,
+    "sha256": "84d8f112aaa06f27410f3d0740f7c9ec537745d88fddc02c4bd0fe10dcd3f943"
+  }
+}
