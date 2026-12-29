@@ -1,0 +1,44 @@
+{
+  "train": {
+    "sha256": "8b37060c2c2a2fa9c24d29d276efd04b26145d3c37c5f1627f4a4907c5cbcc8a",
+    "groups": 8000,
+    "templates": 232,
+    "prefix": 125,
+    "step_cap": 3
+  },
+  "gate": {
+    "sha256": "9f12c2b253866e47c7466a2d62b911c9ede7cf8c16323d47e279ce90344a6d14",
+    "groups": 240,
+    "templates": 184,
+    "prefix": 117,
+    "step_cap": 3
+  },
+  "primary": {
+    "sha256": "ce03d01f709543eb078a1e88a937baf2ab32076cec232698410c4dded36f890d",
+    "groups": 1000,
+    "templates": 232,
+    "prefix": 149,
+    "step_cap": 3
+  },
+  "matched": {
+    "sha256": "09f12980b1aa7bae3cc7638ae085292a2eba8c1a0baf0ee0fced194943dc5d1d",
+    "groups": 500,
+    "templates": 232,
+    "prefix": 123,
+    "step_cap": 3
+  },
+  "depth": {
+    "sha256": "8976cbf0ea3d4f678b4330ce0e080e5f15ff780e94419e092b67e8f2183ecea2",
+    "groups": 500,
+    "templates": 500,
+    "prefix": 173,
+    "step_cap": 3
+  },
+  "language": {
+    "sha256": "736c4365235a1180c91e9e75e301a977065a668a6328fad72903e7d2a85bddba",
+    "groups": 500,
+    "templates": 232,
+    "prefix": 148,
+    "step_cap": 4
+  }
+}

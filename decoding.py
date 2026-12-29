@@ -17,7 +17,7 @@ def project(h,model):
 
 
 @torch.no_grad()
-def generate(model,prompts,k,limit):
+def generate(model,prompts,k,limit,mixed=True):
     """Greedy proof through Answer, then binary readout. No gold length or category."""
     batch = [(encode(s+'\n'),[],0) for s in prompts]
     tokens,pad,*_ = pack(batch,0)
@@ -26,7 +26,7 @@ def generate(model,prompts,k,limit):
     pos = (t[None,:]-pad[:,None]).clamp_min(0)
     mask = (t[None,:]>=pad[:,None])[:,None,None,:]
     causal = mask[:,:,:,:p] & (t[:p,None]>=t[None,:p])[None,None]
-    with torch.autocast('cuda',torch.bfloat16):
+    with torch.autocast('cuda',torch.bfloat16,enabled=mixed):
         x = model.wte(tokens)+model.wpe(pos[:,:p])
         h,cache = model.run(x,causal,None)
         def advance(x,n,cache):
@@ -60,7 +60,7 @@ def check_gate(model,data,k):
     for i in range(0,len(eligible),64):
         guard()
         chunk = eligible[i:i+64]
-        outputs = generate(model,[r['prompt'] for r in chunk],k,4)
+        outputs = generate(model,[r['prompt'] for r in chunk],k,4,mixed=False)
         for r,(tokens,_) in zip(chunk,outputs,strict=True):
             target = encode(' '+r['proof'][k+1]+'.')
             correct.setdefault(r['depth'],[]).append(tokens[:len(target)]==target)

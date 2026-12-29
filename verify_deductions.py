@@ -15,7 +15,7 @@ gate = list(rows('gate.jsonl'))[:24]
 data = [example(r) for r in gate]
 for k in range(4):
     subset = [(p,s[k:],y) for p,s,y in data]
-    batch = pack(subset,0,True,128)
+    batch = pack(subset,0,True)
     for i,(_,steps,_) in enumerate(subset):
         assert batch[2][i,:batch[3][i]+1].tolist()==sum(steps,[])+DELIMITER
     with torch.no_grad(),torch.autocast('cuda',torch.bfloat16):
@@ -32,7 +32,13 @@ for k in range(4):
         assert torch.equal(t[:,0],alt[:,0])
         free = list(generate(m,[r['prompt'] for r in gate],k,1))
         first = [s[0] if s else DELIMITER[0] for s,_ in free]
-        assert first==project(t[:,0],m).argmax(-1).tolist()
+        expected = project(t[:,0],m)
+        regret = expected.max(1).values - expected[torch.arange(len(first)),first]
+        print("BF16 top changes",int((regret>0).sum()),"max gap",regret.max().item())
+    with torch.no_grad():
+        t = m(*batch[:4],k,include_stop=True)[1]
+        full = list(generate(m,[r["prompt"] for r in gate],k,1,mixed=False))
+        assert [s[0] if s else DELIMITER[0] for s,_ in full]==project(t[:,0],m).argmax(-1).tolist()
     m.zero_grad()
     stats = objective(m,[x[:8] for x in batch],k,'gated',torch.tensor(answers,device='cuda'))
     grad = m.h[0].attn.c_attn.weight.grad.norm().item()
