@@ -119,7 +119,7 @@ def prepare(model, circuits):
     return width, x[:, -1:], valid, pos[:, -1:], past
 
 
-def decode(model, circuits, prepared, task, mode, dev):
+def decode(model, circuits, prepared, task, mode, dev, observe=None):
     width, x, mask, pos, past = prepared
     emitted = [[] for _ in circuits]
     result = [None] * len(circuits)
@@ -132,6 +132,12 @@ def decode(model, circuits, prepared, task, mode, dev):
             a, b = torch.tensor(blocked, device="cuda").T
             allowed = mask.clone()
             allowed[a, 0, 0, b] = False
+        if observe is not None:
+            active = [
+                j for j, ids in enumerate(emitted) if result[j] is None and ids and ids[-1] == STOP
+            ]
+            if active:
+                observe(active, emitted, width, x, mask, past)
         with redirect(model, past, width, routes, task, mode, dev):
             h, past = model.run(x, allowed, past)
         logits = F.linear(h[:, 0], model.wte.weight)
