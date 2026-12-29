@@ -1,0 +1,189 @@
+{
+  "stats": [
+    {
+      "groups": 1000,
+      "single": 0.49775,
+      "quartet": 0.005,
+      "flip": 0.008,
+      "invariant": 0.4875,
+      "invariant_wrong": 0.492,
+      "invalid": 0.0,
+      "seed": 1701,
+      "arm": "A",
+      "ties": 0
+    },
+    {
+      "groups": 1000,
+      "single": 0.504,
+      "quartet": 0.004,
+      "flip": 0.017,
+      "invariant": 0.4895,
+      "invariant_wrong": 0.4815,
+      "invalid": 0.0,
+      "seed": 1701,
+      "arm": "D",
+      "ties": 0
+    },
+    {
+      "groups": 1000,
+      "single": 0.5015,
+      "quartet": 0.003,
+      "flip": 0.0145,
+      "invariant": 0.4865,
+      "invariant_wrong": 0.4835,
+      "invalid": 0.0,
+      "seed": 1701,
+      "arm": "E",
+      "ties": 0
+    },
+    {
+      "groups": 1000,
+      "single": 0.50175,
+      "quartet": 0.006,
+      "flip": 0.0205,
+      "invariant": 0.4815,
+      "invariant_wrong": 0.478,
+      "invalid": 0.0,
+      "seed": 1701,
+      "arm": "F",
+      "ties": 0
+    },
+    {
+      "groups": 1000,
+      "single": 0.5,
+      "quartet": 0.0,
+      "flip": 0.0,
+      "invariant": 0.5,
+      "invariant_wrong": 0.5,
+      "invalid": 0.0,
+      "seed": 6019,
+      "arm": "A",
+      "ties": 0
+    },
+    {
+      "groups": 1000,
+      "single": 0.50325,
+      "quartet": 0.013,
+      "flip": 0.0545,
+      "invariant": 0.4495,
+      "invariant_wrong": 0.443,
+      "invalid": 0.0,
+      "seed": 6019,
+      "arm": "D",
+      "ties": 0
+    },
+    {
+      "groups": 1000,
+      "single": 0.49925,
+      "quartet": 0.022,
+      "flip": 0.0855,
+      "invariant": 0.416,
+      "invariant_wrong": 0.4175,
+      "invalid": 0.0,
+      "seed": 6019,
+      "arm": "E",
+      "ties": 0
+    },
+    {
+      "groups": 1000,
+      "single": 0.498,
+      "quartet": 0.008,
+      "flip": 0.0435,
+      "invariant": 0.4535,
+      "invariant_wrong": 0.4575,
+      "invalid": 0.0,
+      "seed": 6019,
+      "arm": "F",
+      "ties": 0
+    },
+    {
+      "groups": 1000,
+      "single": 0.5,
+      "quartet": 0.0,
+      "flip": 0.0,
+      "invariant": 0.5,
+      "invariant_wrong": 0.5,
+      "invalid": 0.0,
+      "seed": 23887,
+      "arm": "A",
+      "ties": 0
+    },
+    {
+      "groups": 1000,
+      "single": 0.5,
+      "quartet": 0.003,
+      "flip": 0.052,
+      "invariant": 0.4485,
+      "invariant_wrong": 0.4485,
+      "invalid": 0.0,
+      "seed": 23887,
+      "arm": "D",
+      "ties": 0
+    },
+    {
+      "groups": 1000,
+      "single": 0.50125,
+      "quartet": 0.005,
+      "flip": 0.024,
+      "invariant": 0.476,
+      "invariant_wrong": 0.4735,
+      "invalid": 0.0,
+      "seed": 23887,
+      "arm": "E",
+      "ties": 0
+    },
+    {
+      "groups": 1000,
+      "single": 0.499,
+      "quartet": 0.005,
+      "flip": 0.0755,
+      "invariant": 0.426,
+      "invariant_wrong": 0.428,
+      "invalid": 0.0,
+      "seed": 23887,
+      "arm": "F",
+      "ties": 0
+    }
+  ],
+  "effects": [
+    {
+      "contrast": "E-D",
+      "delta": 0.0033333333333333335,
+      "by_seed": [
+        -0.001,
+        0.009,
+        0.002
+      ],
+      "ci": [
+        -0.0006768189509306257,
+        0.0075386637046748455
+      ]
+    },
+    {
+      "contrast": "E-F",
+      "delta": 0.0036666666666666666,
+      "by_seed": [
+        -0.003,
+        0.014,
+        0.0
+      ],
+      "ci": [
+        -0.000924495399677346,
+        0.008247507740464767
+      ]
+    },
+    {
+      "contrast": "E-A",
+      "delta": 0.008333333333333333,
+      "by_seed": [
+        -0.002,
+        0.022,
+        0.005
+      ],
+      "ci": [
+        0.004885283161865407,
+        0.01214023988940358
+      ]
+    }
+  ]
+}

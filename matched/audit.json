@@ -1,0 +1,852 @@
+{
+  "table": [
+    {
+      "arm": "A",
+      "seed": 1701,
+      "mode": "clean",
+      "groups": 200,
+      "single": 1.0,
+      "quartet": 1.0,
+      "flip": 1.0,
+      "invariant": 1.0,
+      "invariant_wrong": 0.0,
+      "invalid": 0.0
+    },
+    {
+      "arm": "A",
+      "seed": 1701,
+      "mode": "dev",
+      "groups": 200,
+      "single": 0.49375,
+      "quartet": 0.0,
+      "flip": 0.0075,
+      "invariant": 0.4775,
+      "invariant_wrong": 0.49,
+      "invalid": 0.0
+    },
+    {
+      "arm": "A",
+      "seed": 1701,
+      "mode": "fp32",
+      "groups": 1000,
+      "single": 0.49775,
+      "quartet": 0.005,
+      "flip": 0.008,
+      "invariant": 0.4875,
+      "invariant_wrong": 0.492,
+      "invalid": 0.0
+    },
+    {
+      "arm": "A",
+      "seed": 1701,
+      "mode": "bf16",
+      "groups": 1000,
+      "single": 0.502,
+      "quartet": 0.002,
+      "flip": 0.0105,
+      "invariant": 0.4935,
+      "invariant_wrong": 0.4895,
+      "invalid": 0.0
+    },
+    {
+      "arm": "A",
+      "seed": 1701,
+      "mode": "ties_true",
+      "groups": 1000,
+      "single": 0.49975,
+      "quartet": 0.001,
+      "flip": 0.014,
+      "invariant": 0.4865,
+      "invariant_wrong": 0.487,
+      "invalid": 0.0
+    },
+    {
+      "arm": "A",
+      "seed": 6019,
+      "mode": "clean",
+      "groups": 200,
+      "single": 1.0,
+      "quartet": 1.0,
+      "flip": 1.0,
+      "invariant": 1.0,
+      "invariant_wrong": 0.0,
+      "invalid": 0.0
+    },
+    {
+      "arm": "A",
+      "seed": 6019,
+      "mode": "dev",
+      "groups": 200,
+      "single": 0.50125,
+      "quartet": 0.005,
+      "flip": 0.0225,
+      "invariant": 0.4825,
+      "invariant_wrong": 0.48,
+      "invalid": 0.0
+    },
+    {
+      "arm": "A",
+      "seed": 6019,
+      "mode": "fp32",
+      "groups": 1000,
+      "single": 0.5,
+      "quartet": 0.0,
+      "flip": 0.0,
+      "invariant": 0.5,
+      "invariant_wrong": 0.5,
+      "invalid": 0.0
+    },
+    {
+      "arm": "A",
+      "seed": 6019,
+      "mode": "bf16",
+      "groups": 1000,
+      "single": 0.501,
+      "quartet": 0.0,
+      "flip": 0.0105,
+      "invariant": 0.4895,
+      "invariant_wrong": 0.4875,
+      "invalid": 0.0
+    },
+    {
+      "arm": "A",
+      "seed": 6019,
+      "mode": "ties_true",
+      "groups": 1000,
+      "single": 0.497,
+      "quartet": 0.005,
+      "flip": 0.0355,
+      "invariant": 0.4565,
+      "invariant_wrong": 0.4625,
+      "invalid": 0.0
+    },
+    {
+      "arm": "A",
+      "seed": 23887,
+      "mode": "clean",
+      "groups": 200,
+      "single": 1.0,
+      "quartet": 1.0,
+      "flip": 1.0,
+      "invariant": 1.0,
+      "invariant_wrong": 0.0,
+      "invalid": 0.0
+    },
+    {
+      "arm": "A",
+      "seed": 23887,
+      "mode": "dev",
+      "groups": 200,
+      "single": 0.4975,
+      "quartet": 0.0,
+      "flip": 0.01,
+      "invariant": 0.485,
+      "invariant_wrong": 0.49,
+      "invalid": 0.0
+    },
+    {
+      "arm": "A",
+      "seed": 23887,
+      "mode": "fp32",
+      "groups": 1000,
+      "single": 0.5,
+      "quartet": 0.0,
+      "flip": 0.0,
+      "invariant": 0.5,
+      "invariant_wrong": 0.5,
+      "invalid": 0.0
+    },
+    {
+      "arm": "A",
+      "seed": 23887,
+      "mode": "bf16",
+      "groups": 1000,
+      "single": 0.5,
+      "quartet": 0.0,
+      "flip": 0.0005,
+      "invariant": 0.4995,
+      "invariant_wrong": 0.4995,
+      "invalid": 0.0
+    },
+    {
+      "arm": "A",
+      "seed": 23887,
+      "mode": "ties_true",
+      "groups": 1000,
+      "single": 0.505,
+      "quartet": 0.008,
+      "flip": 0.032,
+      "invariant": 0.4775,
+      "invariant_wrong": 0.4675,
+      "invalid": 0.0
+    },
+    {
+      "arm": "D",
+      "seed": 1701,
+      "mode": "clean",
+      "groups": 200,
+      "single": 1.0,
+      "quartet": 1.0,
+      "flip": 1.0,
+      "invariant": 1.0,
+      "invariant_wrong": 0.0,
+      "invalid": 0.0
+    },
+    {
+      "arm": "D",
+      "seed": 1701,
+      "mode": "dev",
+      "groups": 200,
+      "single": 0.50125,
+      "quartet": 0.015,
+      "flip": 0.0825,
+      "invariant": 0.4275,
+      "invariant_wrong": 0.425,
+      "invalid": 0.0
+    },
+    {
+      "arm": "D",
+      "seed": 1701,
+      "mode": "fp32",
+      "groups": 1000,
+      "single": 0.504,
+      "quartet": 0.004,
+      "flip": 0.017,
+      "invariant": 0.4895,
+      "invariant_wrong": 0.4815,
+      "invalid": 0.0
+    },
+    {
+      "arm": "D",
+      "seed": 1701,
+      "mode": "bf16",
+      "groups": 1000,
+      "single": 0.50675,
+      "quartet": 0.009,
+      "flip": 0.051,
+      "invariant": 0.4625,
+      "invariant_wrong": 0.449,
+      "invalid": 0.0
+    },
+    {
+      "arm": "D",
+      "seed": 1701,
+      "mode": "ties_true",
+      "groups": 1000,
+      "single": 0.50175,
+      "quartet": 0.002,
+      "flip": 0.008,
+      "invariant": 0.495,
+      "invariant_wrong": 0.4915,
+      "invalid": 0.0
+    },
+    {
+      "arm": "D",
+      "seed": 6019,
+      "mode": "clean",
+      "groups": 200,
+      "single": 1.0,
+      "quartet": 1.0,
+      "flip": 1.0,
+      "invariant": 1.0,
+      "invariant_wrong": 0.0,
+      "invalid": 0.0
+    },
+    {
+      "arm": "D",
+      "seed": 6019,
+      "mode": "dev",
+      "groups": 200,
+      "single": 0.4875,
+      "quartet": 0.02,
+      "flip": 0.065,
+      "invariant": 0.415,
+      "invariant_wrong": 0.44,
+      "invalid": 0.0
+    },
+    {
+      "arm": "D",
+      "seed": 6019,
+      "mode": "fp32",
+      "groups": 1000,
+      "single": 0.50325,
+      "quartet": 0.013,
+      "flip": 0.0545,
+      "invariant": 0.4495,
+      "invariant_wrong": 0.443,
+      "invalid": 0.0
+    },
+    {
+      "arm": "D",
+      "seed": 6019,
+      "mode": "bf16",
+      "groups": 1000,
+      "single": 0.50625,
+      "quartet": 0.038,
+      "flip": 0.1415,
+      "invariant": 0.3645,
+      "invariant_wrong": 0.352,
+      "invalid": 0.0
+    },
+    {
+      "arm": "D",
+      "seed": 6019,
+      "mode": "ties_true",
+      "groups": 1000,
+      "single": 0.502,
+      "quartet": 0.009,
+      "flip": 0.037,
+      "invariant": 0.468,
+      "invariant_wrong": 0.464,
+      "invalid": 0.0
+    },
+    {
+      "arm": "D",
+      "seed": 23887,
+      "mode": "clean",
+      "groups": 200,
+      "single": 1.0,
+      "quartet": 1.0,
+      "flip": 1.0,
+      "invariant": 1.0,
+      "invariant_wrong": 0.0,
+      "invalid": 0.0
+    },
+    {
+      "arm": "D",
+      "seed": 23887,
+      "mode": "dev",
+      "groups": 200,
+      "single": 0.4925,
+      "quartet": 0.015,
+      "flip": 0.06,
+      "invariant": 0.4325,
+      "invariant_wrong": 0.4475,
+      "invalid": 0.0
+    },
+    {
+      "arm": "D",
+      "seed": 23887,
+      "mode": "fp32",
+      "groups": 1000,
+      "single": 0.5,
+      "quartet": 0.003,
+      "flip": 0.052,
+      "invariant": 0.4485,
+      "invariant_wrong": 0.4485,
+      "invalid": 0.0
+    },
+    {
+      "arm": "D",
+      "seed": 23887,
+      "mode": "bf16",
+      "groups": 1000,
+      "single": 0.50075,
+      "quartet": 0.02,
+      "flip": 0.1365,
+      "invariant": 0.3605,
+      "invariant_wrong": 0.359,
+      "invalid": 0.0
+    },
+    {
+      "arm": "D",
+      "seed": 23887,
+      "mode": "ties_true",
+      "groups": 1000,
+      "single": 0.50375,
+      "quartet": 0.003,
+      "flip": 0.029,
+      "invariant": 0.478,
+      "invariant_wrong": 0.4705,
+      "invalid": 0.0
+    },
+    {
+      "arm": "E",
+      "seed": 1701,
+      "mode": "clean",
+      "groups": 200,
+      "single": 1.0,
+      "quartet": 1.0,
+      "flip": 1.0,
+      "invariant": 1.0,
+      "invariant_wrong": 0.0,
+      "invalid": 0.0
+    },
+    {
+      "arm": "E",
+      "seed": 1701,
+      "mode": "dev",
+      "groups": 200,
+      "single": 0.49375,
+      "quartet": 0.01,
+      "flip": 0.0625,
+      "invariant": 0.4225,
+      "invariant_wrong": 0.435,
+      "invalid": 0.0
+    },
+    {
+      "arm": "E",
+      "seed": 1701,
+      "mode": "fp32",
+      "groups": 1000,
+      "single": 0.5015,
+      "quartet": 0.003,
+      "flip": 0.0145,
+      "invariant": 0.4865,
+      "invariant_wrong": 0.4835,
+      "invalid": 0.0
+    },
+    {
+      "arm": "E",
+      "seed": 1701,
+      "mode": "bf16",
+      "groups": 1000,
+      "single": 0.50175,
+      "quartet": 0.007,
+      "flip": 0.0455,
+      "invariant": 0.456,
+      "invariant_wrong": 0.4525,
+      "invalid": 0.0
+    },
+    {
+      "arm": "E",
+      "seed": 1701,
+      "mode": "ties_true",
+      "groups": 1000,
+      "single": 0.501,
+      "quartet": 0.0,
+      "flip": 0.003,
+      "invariant": 0.4985,
+      "invariant_wrong": 0.4965,
+      "invalid": 0.0
+    },
+    {
+      "arm": "E",
+      "seed": 6019,
+      "mode": "clean",
+      "groups": 200,
+      "single": 1.0,
+      "quartet": 1.0,
+      "flip": 1.0,
+      "invariant": 1.0,
+      "invariant_wrong": 0.0,
+      "invalid": 0.0
+    },
+    {
+      "arm": "E",
+      "seed": 6019,
+      "mode": "dev",
+      "groups": 200,
+      "single": 0.505,
+      "quartet": 0.02,
+      "flip": 0.0725,
+      "invariant": 0.435,
+      "invariant_wrong": 0.425,
+      "invalid": 0.0
+    },
+    {
+      "arm": "E",
+      "seed": 6019,
+      "mode": "fp32",
+      "groups": 1000,
+      "single": 0.49925,
+      "quartet": 0.022,
+      "flip": 0.0855,
+      "invariant": 0.416,
+      "invariant_wrong": 0.4175,
+      "invalid": 0.0
+    },
+    {
+      "arm": "E",
+      "seed": 6019,
+      "mode": "bf16",
+      "groups": 1000,
+      "single": 0.50125,
+      "quartet": 0.036,
+      "flip": 0.142,
+      "invariant": 0.373,
+      "invariant_wrong": 0.3705,
+      "invalid": 0.0
+    },
+    {
+      "arm": "E",
+      "seed": 6019,
+      "mode": "ties_true",
+      "groups": 1000,
+      "single": 0.5005,
+      "quartet": 0.006,
+      "flip": 0.0485,
+      "invariant": 0.4525,
+      "invariant_wrong": 0.4515,
+      "invalid": 0.0
+    },
+    {
+      "arm": "E",
+      "seed": 23887,
+      "mode": "clean",
+      "groups": 200,
+      "single": 1.0,
+      "quartet": 1.0,
+      "flip": 1.0,
+      "invariant": 1.0,
+      "invariant_wrong": 0.0,
+      "invalid": 0.0
+    },
+    {
+      "arm": "E",
+      "seed": 23887,
+      "mode": "dev",
+      "groups": 200,
+      "single": 0.51,
+      "quartet": 0.02,
+      "flip": 0.0725,
+      "invariant": 0.445,
+      "invariant_wrong": 0.425,
+      "invalid": 0.0
+    },
+    {
+      "arm": "E",
+      "seed": 23887,
+      "mode": "fp32",
+      "groups": 1000,
+      "single": 0.50125,
+      "quartet": 0.005,
+      "flip": 0.024,
+      "invariant": 0.476,
+      "invariant_wrong": 0.4735,
+      "invalid": 0.0
+    },
+    {
+      "arm": "E",
+      "seed": 23887,
+      "mode": "bf16",
+      "groups": 1000,
+      "single": 0.50775,
+      "quartet": 0.01,
+      "flip": 0.0475,
+      "invariant": 0.464,
+      "invariant_wrong": 0.4485,
+      "invalid": 0.0
+    },
+    {
+      "arm": "E",
+      "seed": 23887,
+      "mode": "ties_true",
+      "groups": 1000,
+      "single": 0.50125,
+      "quartet": 0.005,
+      "flip": 0.036,
+      "invariant": 0.4655,
+      "invariant_wrong": 0.463,
+      "invalid": 0.0
+    },
+    {
+      "arm": "F",
+      "seed": 1701,
+      "mode": "clean",
+      "groups": 200,
+      "single": 1.0,
+      "quartet": 1.0,
+      "flip": 1.0,
+      "invariant": 1.0,
+      "invariant_wrong": 0.0,
+      "invalid": 0.0
+    },
+    {
+      "arm": "F",
+      "seed": 1701,
+      "mode": "dev",
+      "groups": 200,
+      "single": 0.5025,
+      "quartet": 0.025,
+      "flip": 0.09,
+      "invariant": 0.4275,
+      "invariant_wrong": 0.4225,
+      "invalid": 0.0
+    },
+    {
+      "arm": "F",
+      "seed": 1701,
+      "mode": "fp32",
+      "groups": 1000,
+      "single": 0.50175,
+      "quartet": 0.006,
+      "flip": 0.0205,
+      "invariant": 0.4815,
+      "invariant_wrong": 0.478,
+      "invalid": 0.0
+    },
+    {
+      "arm": "F",
+      "seed": 1701,
+      "mode": "bf16",
+      "groups": 1000,
+      "single": 0.49275,
+      "quartet": 0.005,
+      "flip": 0.053,
+      "invariant": 0.4295,
+      "invariant_wrong": 0.444,
+      "invalid": 0.0
+    },
+    {
+      "arm": "F",
+      "seed": 1701,
+      "mode": "ties_true",
+      "groups": 1000,
+      "single": 0.5,
+      "quartet": 0.0,
+      "flip": 0.0065,
+      "invariant": 0.4935,
+      "invariant_wrong": 0.4935,
+      "invalid": 0.0
+    },
+    {
+      "arm": "F",
+      "seed": 6019,
+      "mode": "clean",
+      "groups": 200,
+      "single": 1.0,
+      "quartet": 1.0,
+      "flip": 1.0,
+      "invariant": 1.0,
+      "invariant_wrong": 0.0,
+      "invalid": 0.0
+    },
+    {
+      "arm": "F",
+      "seed": 6019,
+      "mode": "dev",
+      "groups": 200,
+      "single": 0.48875,
+      "quartet": 0.005,
+      "flip": 0.0875,
+      "invariant": 0.38,
+      "invariant_wrong": 0.4025,
+      "invalid": 0.0
+    },
+    {
+      "arm": "F",
+      "seed": 6019,
+      "mode": "fp32",
+      "groups": 1000,
+      "single": 0.498,
+      "quartet": 0.008,
+      "flip": 0.0435,
+      "invariant": 0.4535,
+      "invariant_wrong": 0.4575,
+      "invalid": 0.0
+    },
+    {
+      "arm": "F",
+      "seed": 6019,
+      "mode": "bf16",
+      "groups": 1000,
+      "single": 0.497,
+      "quartet": 0.015,
+      "flip": 0.0945,
+      "invariant": 0.395,
+      "invariant_wrong": 0.401,
+      "invalid": 0.0
+    },
+    {
+      "arm": "F",
+      "seed": 6019,
+      "mode": "ties_true",
+      "groups": 1000,
+      "single": 0.50025,
+      "quartet": 0.017,
+      "flip": 0.0695,
+      "invariant": 0.4315,
+      "invariant_wrong": 0.431,
+      "invalid": 0.0
+    },
+    {
+      "arm": "F",
+      "seed": 23887,
+      "mode": "clean",
+      "groups": 200,
+      "single": 1.0,
+      "quartet": 1.0,
+      "flip": 1.0,
+      "invariant": 1.0,
+      "invariant_wrong": 0.0,
+      "invalid": 0.0
+    },
+    {
+      "arm": "F",
+      "seed": 23887,
+      "mode": "dev",
+      "groups": 200,
+      "single": 0.49875,
+      "quartet": 0.015,
+      "flip": 0.09,
+      "invariant": 0.415,
+      "invariant_wrong": 0.4175,
+      "invalid": 0.0
+    },
+    {
+      "arm": "F",
+      "seed": 23887,
+      "mode": "fp32",
+      "groups": 1000,
+      "single": 0.499,
+      "quartet": 0.005,
+      "flip": 0.0755,
+      "invariant": 0.426,
+      "invariant_wrong": 0.428,
+      "invalid": 0.0
+    },
+    {
+      "arm": "F",
+      "seed": 23887,
+      "mode": "bf16",
+      "groups": 1000,
+      "single": 0.49975,
+      "quartet": 0.017,
+      "flip": 0.101,
+      "invariant": 0.4055,
+      "invariant_wrong": 0.406,
+      "invalid": 0.0
+    },
+    {
+      "arm": "F",
+      "seed": 23887,
+      "mode": "ties_true",
+      "groups": 1000,
+      "single": 0.4985,
+      "quartet": 0.008,
+      "flip": 0.0755,
+      "invariant": 0.4205,
+      "invariant_wrong": 0.4235,
+      "invalid": 0.0
+    }
+  ],
+  "effects": [
+    {
+      "mode": "bf16",
+      "contrast": "E-D",
+      "delta": -0.004666666666666667,
+      "seeds": [
+        -0.002,
+        -0.002,
+        -0.01
+      ],
+      "ci": [
+        -0.011458384495743287,
+        0.0021187002354548226
+      ]
+    },
+    {
+      "mode": "bf16",
+      "contrast": "E-F",
+      "delta": 0.005333333333333333,
+      "seeds": [
+        0.002,
+        0.021,
+        -0.007
+      ],
+      "ci": [
+        -0.0003390979993218039,
+        0.011180992313067784
+      ]
+    },
+    {
+      "mode": "bf16",
+      "contrast": "E-A",
+      "delta": 0.017,
+      "seeds": [
+        0.005,
+        0.036,
+        0.01
+      ],
+      "ci": [
+        0.012027263650045732,
+        0.022293051830744585
+      ]
+    },
+    {
+      "mode": "ties_true",
+      "contrast": "E-D",
+      "delta": -0.001,
+      "seeds": [
+        -0.002,
+        -0.003,
+        0.002
+      ],
+      "ci": [
+        -0.004052684903748734,
+        0.001966762471353231
+      ]
+    },
+    {
+      "mode": "ties_true",
+      "contrast": "E-F",
+      "delta": -0.004666666666666667,
+      "seeds": [
+        0.0,
+        -0.011,
+        -0.003
+      ],
+      "ci": [
+        -0.008259073171453737,
+        -0.0010393934306977802
+      ]
+    },
+    {
+      "mode": "ties_true",
+      "contrast": "E-A",
+      "delta": -0.001,
+      "seeds": [
+        -0.001,
+        0.001,
+        -0.003
+      ],
+      "ci": [
+        -0.004495159059474412,
+        0.0023148148148148147
+      ]
+    },
+    {
+      "mode": "fp32",
+      "contrast": "E-D",
+      "delta": 0.0033333333333333335,
+      "seeds": [
+        -0.001,
+        0.009,
+        0.002
+      ],
+      "ci": [
+        -0.0006768189509306257,
+        0.0075386637046748455
+      ]
+    },
+    {
+      "mode": "fp32",
+      "contrast": "E-F",
+      "delta": 0.0036666666666666666,
+      "seeds": [
+        -0.003,
+        0.014,
+        0.0
+      ],
+      "ci": [
+        -0.000924495399677346,
+        0.008247507740464767
+      ]
+    },
+    {
+      "mode": "fp32",
+      "contrast": "E-A",
+      "delta": 0.008333333333333333,
+      "seeds": [
+        -0.002,
+        0.022,
+        0.005
+      ],
+      "ci": [
+        0.004885283161865407,
+        0.01214023988940358
+      ]
+    }
+  ]
+}
