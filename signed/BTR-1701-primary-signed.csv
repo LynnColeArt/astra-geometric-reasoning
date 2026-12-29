@@ -1,0 +1,513 @@
+group,variant,generated,pred,calls,exact
+primary-0503,0, ram. mep. zap. bub. Answer,True,3,1
+primary-0503,1, bop. zob. mik. mum. Answer,False,3,1
+primary-0503,2, ram. mep. zap. bub. Answer,True,3,1
+primary-0503,3, bop. zob. mik. mum. Answer,False,3,1
+primary-0385,0, nem. rip. Answer,True,1,1
+primary-0385,1, mom. vab. Answer,False,1,1
+primary-0385,2, nem. rip. Answer,True,1,1
+primary-0385,3, mom. vab. Answer,False,1,1
+primary-0476,0, fux. max. tuv. Answer,True,2,1
+primary-0476,1, ruv. sam. map. Answer,False,2,1
+primary-0476,2, fux. max. tuv. Answer,True,2,1
+primary-0476,3, ruv. sam. map. Answer,False,2,1
+primary-0488,0, suv. dik. fex. Answer,False,2,1
+primary-0488,1, rax. tiv. deb. Answer,True,2,1
+primary-0488,2, suv. dik. fex. Answer,False,2,1
+primary-0488,3, rax. tiv. deb. Answer,True,2,1
+primary-0606,0, sik. tep. Answer,True,1,1
+primary-0606,1, dom. suv. Answer,False,1,1
+primary-0606,2, sik. tep. Answer,True,1,1
+primary-0606,3, dom. suv. Answer,False,1,1
+primary-0108,0, fap. lub. Answer,False,1,1
+primary-0108,1, dix. rex. Answer,True,1,1
+primary-0108,2, fap. lub. Answer,False,1,1
+primary-0108,3, dix. rex. Answer,True,1,1
+primary-0252,0, tak. bim. Answer,False,1,1
+primary-0252,1, vim. ruv. Answer,True,1,1
+primary-0252,2, tak. bim. Answer,False,1,1
+primary-0252,3, vim. ruv. Answer,True,1,1
+primary-0164,0, dux. lok. bux. Answer,False,2,1
+primary-0164,1, deb. vax. rep. Answer,True,2,1
+primary-0164,2, dux. lok. bux. Answer,False,2,1
+primary-0164,3, deb. vax. rep. Answer,True,2,1
+primary-0059,0, nax. peb. nav. bek. Answer,True,3,1
+primary-0059,1, sax. fuk. tem. tip. Answer,False,3,1
+primary-0059,2, nax. peb. nav. bek. Answer,True,3,1
+primary-0059,3, sax. fuk. tem. tip. Answer,False,3,1
+primary-0250,0, mik. suk. bix. tim. Answer,False,3,1
+primary-0250,1, peb. meb. zik. vuv. Answer,True,3,1
+primary-0250,2, mik. suk. bix. tim. Answer,False,3,1
+primary-0250,3, peb. meb. zik. vuv. Answer,True,3,1
+primary-0942,0, leb. fik. Answer,True,1,1
+primary-0942,1, lim. dep. Answer,False,1,1
+primary-0942,2, leb. fik. Answer,True,1,1
+primary-0942,3, lim. dep. Answer,False,1,1
+primary-0523,0, luv. meb. Answer,False,1,1
+primary-0523,1, tom. lux. Answer,True,1,1
+primary-0523,2, luv. meb. Answer,False,1,1
+primary-0523,3, tom. lux. Answer,True,1,1
+primary-0165,0, deb. rox. sum. Answer,False,2,1
+primary-0165,1, lax. lub. zuk. Answer,True,2,1
+primary-0165,2, deb. rox. sum. Answer,False,2,1
+primary-0165,3, lax. lub. zuk. Answer,True,2,1
+primary-0983,0, lox. mem. nib. luv. Answer,False,3,1
+primary-0983,1, pem. rev. rek. vib. Answer,True,3,1
+primary-0983,2, lox. mem. nib. luv. Answer,False,3,1
+primary-0983,3, pem. rev. rek. vib. Answer,True,3,1
+primary-0878,0, mek. fiv. mib. Answer,False,2,1
+primary-0878,1, lep. mik. rap. Answer,True,2,1
+primary-0878,2, mek. fiv. mib. Answer,False,2,1
+primary-0878,3, lep. mik. rap. Answer,True,2,1
+primary-0281,0, bav. rak. dep. dam. Answer,True,3,1
+primary-0281,1, mux. nav. bik. zox. Answer,False,3,1
+primary-0281,2, bav. rak. dep. dam. Answer,True,3,1
+primary-0281,3, mux. nav. bik. zox. Answer,False,3,1
+primary-0618,0, vok. teb. Answer,False,1,1
+primary-0618,1, zip. bik. Answer,True,1,1
+primary-0618,2, vok. teb. Answer,False,1,1
+primary-0618,3, zip. bik. Answer,True,1,1
+primary-0928,0, lev. mux. nep. sep. Answer,True,3,1
+primary-0928,1, max. vek. bex. pup. Answer,False,3,1
+primary-0928,2, lev. mux. nep. sep. Answer,True,3,1
+primary-0928,3, max. vek. bex. pup. Answer,False,3,1
+primary-0879,0, pov. tap. dop. Answer,True,2,1
+primary-0879,1, lup. piv. fuk. Answer,False,2,1
+primary-0879,2, pov. tap. dop. Answer,True,2,1
+primary-0879,3, lup. piv. fuk. Answer,False,2,1
+primary-0391,0, zax. sex. Answer,False,1,1
+primary-0391,1, dav. sip. Answer,True,1,1
+primary-0391,2, zax. sex. Answer,False,1,1
+primary-0391,3, dav. sip. Answer,True,1,1
+primary-0183,0, mup. vox. sev. Answer,True,2,1
+primary-0183,1, dum. mik. lab. Answer,False,2,1
+primary-0183,2, mup. vox. sev. Answer,True,2,1
+primary-0183,3, dum. mik. lab. Answer,False,2,1
+primary-0062,0, dex. pib. tav. Answer,False,2,1
+primary-0062,1, dib. zup. mox. Answer,True,2,1
+primary-0062,2, dex. pib. tav. Answer,False,2,1
+primary-0062,3, dib. zup. mox. Answer,True,2,1
+primary-0660,0, rav. fak. Answer,True,1,1
+primary-0660,1, rob. rep. Answer,False,1,1
+primary-0660,2, rav. fak. Answer,True,1,1
+primary-0660,3, rob. rep. Answer,False,1,1
+primary-0169,0, mip. mok. Answer,False,1,1
+primary-0169,1, rik. fik. Answer,True,1,1
+primary-0169,2, mip. mok. Answer,False,1,1
+primary-0169,3, rik. fik. Answer,True,1,1
+primary-0814,0, lek. bux. rum. nip. Answer,False,3,1
+primary-0814,1, lup. nok. zum. sok. Answer,True,3,1
+primary-0814,2, lek. bux. rum. nip. Answer,False,3,1
+primary-0814,3, lup. nok. zum. sok. Answer,True,3,1
+primary-0727,0, teb. rap. Answer,False,1,1
+primary-0727,1, pam. vip. Answer,True,1,1
+primary-0727,2, teb. rap. Answer,False,1,1
+primary-0727,3, pam. vip. Answer,True,1,1
+primary-0622,0, fom. sox. lop. tav. Answer,True,3,1
+primary-0622,1, rox. zam. zuv. dam. Answer,False,3,1
+primary-0622,2, fom. sox. lop. tav. Answer,True,3,1
+primary-0622,3, rox. zam. zuv. dam. Answer,False,3,1
+primary-0213,0, vok. pep. mix. Answer,True,2,1
+primary-0213,1, fev. tax. fiv. Answer,False,2,1
+primary-0213,2, vok. pep. mix. Answer,True,2,1
+primary-0213,3, fev. tax. fiv. Answer,False,2,1
+primary-0583,0, vov. nox. Answer,True,1,1
+primary-0583,1, ruk. vax. Answer,False,1,1
+primary-0583,2, vov. nox. Answer,True,1,1
+primary-0583,3, ruk. vax. Answer,False,1,1
+primary-0893,0, sum. zob. zam. zip. Answer,True,3,1
+primary-0893,1, siv. lem. rim. nim. Answer,False,3,1
+primary-0893,2, sum. zob. zam. zip. Answer,True,3,1
+primary-0893,3, siv. lem. rim. nim. Answer,False,3,1
+primary-0937,0, vox. dix. Answer,True,1,1
+primary-0937,1, feb. rex. Answer,False,1,1
+primary-0937,2, vox. dix. Answer,True,1,1
+primary-0937,3, feb. rex. Answer,False,1,1
+primary-0186,0, rox. sev. Answer,False,1,1
+primary-0186,1, vub. six. Answer,True,1,1
+primary-0186,2, rox. sev. Answer,False,1,1
+primary-0186,3, vub. six. Answer,True,1,1
+primary-0620,0, mix. dix. zax. Answer,False,2,1
+primary-0620,1, leb. fek. meb. Answer,True,2,1
+primary-0620,2, mix. dix. zax. Answer,False,2,1
+primary-0620,3, leb. fek. meb. Answer,True,2,1
+primary-0217,0, mik. fup. Answer,False,1,1
+primary-0217,1, zom. nem. Answer,True,1,1
+primary-0217,2, mik. fup. Answer,False,1,1
+primary-0217,3, zom. nem. Answer,True,1,1
+primary-0656,0, bik. pem. zep. Answer,False,2,1
+primary-0656,1, vup. dum. vum. lup. dub. lam. pup. sop. Answer,True,2,0
+primary-0656,2, bik. pem. zep. Answer,False,2,1
+primary-0656,3, vup. dum. vax. Answer,True,2,1
+primary-0799,0, mop. nux. Answer,True,1,1
+primary-0799,1, pax. niv. Answer,False,1,1
+primary-0799,2, mop. nux. Answer,True,1,1
+primary-0799,3, pax. niv. Answer,False,1,1
+primary-0958,0, vap. tum. zap. lam. Answer,False,3,1
+primary-0958,1, nup. mob. dok. vip. Answer,True,3,1
+primary-0958,2, vap. tum. zap. lam. Answer,False,3,1
+primary-0958,3, nup. mob. dok. vip. Answer,True,3,1
+primary-0803,0, bak. nik. bav. dav. Answer,False,3,1
+primary-0803,1, suk. rik. vek. pab. Answer,True,3,1
+primary-0803,2, bak. nik. bav. dav. Answer,False,3,1
+primary-0803,3, suk. rik. vek. pab. Answer,True,3,1
+primary-0920,0, vuv. buv. nab. Answer,False,2,1
+primary-0920,1, sam. rom. siv. Answer,True,2,1
+primary-0920,2, vuv. buv. nab. Answer,False,2,1
+primary-0920,3, sam. rom. siv. Answer,True,2,1
+primary-0178,0, sem. miv. lav. lov. Answer,False,3,1
+primary-0178,1, dex. rek. bep. bem. Answer,True,3,1
+primary-0178,2, sem. miv. lav. lov. Answer,False,3,1
+primary-0178,3, dex. rek. bep. bem. Answer,True,3,1
+primary-0243,0, mam. pov. tub. Answer,True,2,1
+primary-0243,1, riv. vum. nem. Answer,False,2,1
+primary-0243,2, mam. pov. tub. Answer,True,2,1
+primary-0243,3, riv. vum. nem. Answer,False,2,1
+primary-0305,0, mev. lab. div. fep. Answer,False,3,1
+primary-0305,1, dek. zep. tov. beb. sax. Answer,True,3,0
+primary-0305,2, mev. lab. div. fep. Answer,False,3,1
+primary-0305,3, dek. zep. tov. beb. sax. Answer,True,3,0
+primary-0611,0, vim. mom. rev. nov. Answer,False,3,1
+primary-0611,1, sox. sim. nab. pax. Answer,True,3,1
+primary-0611,2, vim. mom. rev. nov. Answer,False,3,1
+primary-0611,3, sox. sim. nab. pax. Answer,True,3,1
+primary-0696,0, vip. vix. Answer,False,1,1
+primary-0696,1, vup. pum. Answer,True,1,1
+primary-0696,2, vip. vix. Answer,False,1,1
+primary-0696,3, vup. pum. Answer,True,1,1
+primary-0835,0, dob. lim. Answer,True,1,1
+primary-0835,1, lax. seb. Answer,False,1,1
+primary-0835,2, dob. lim. Answer,True,1,1
+primary-0835,3, lax. seb. Answer,False,1,1
+primary-0229,0, pam. biv. Answer,False,1,1
+primary-0229,1, lop. bip. Answer,True,1,1
+primary-0229,2, pam. biv. Answer,False,1,1
+primary-0229,3, lop. bip. Answer,True,1,1
+primary-0731,0, nek. nab. nok. meb. Answer,True,3,1
+primary-0731,1, vep. nob. zip. tav. Answer,False,3,1
+primary-0731,2, nek. nab. nok. meb. Answer,True,3,1
+primary-0731,3, vep. nob. zip. tav. Answer,False,3,1
+primary-0790,0, zax. bev. tim. dax. Answer,True,3,1
+primary-0790,1, dub. rev. lex. pep. Answer,False,3,1
+primary-0790,2, zax. bev. tim. dax. Answer,True,3,1
+primary-0790,3, dub. rev. lex. pep. Answer,False,3,1
+primary-0117,0, zox. dop. zak. Answer,True,2,1
+primary-0117,1, tox. nib. vip. Answer,False,2,1
+primary-0117,2, zox. dop. zak. Answer,True,2,1
+primary-0117,3, tox. nib. vip. Answer,False,2,1
+primary-0923,0, sob. fem. vak. tax. Answer,False,3,1
+primary-0923,1, buk. piv. dum. pop. Answer,True,3,1
+primary-0923,2, sob. fem. vak. tax. Answer,False,3,1
+primary-0923,3, buk. piv. dum. pop. Answer,True,3,1
+primary-0647,0, sek. sem. duv. rip. Answer,True,3,1
+primary-0647,1, tum. dab. zap. vap. Answer,False,3,1
+primary-0647,2, sek. sem. duv. rip. Answer,True,3,1
+primary-0647,3, tum. dab. zap. vap. Answer,False,3,1
+primary-0510,0, nav. bap. Answer,False,1,1
+primary-0510,1, mov. fux. Answer,True,1,1
+primary-0510,2, nav. bap. Answer,False,1,1
+primary-0510,3, mov. fux. Answer,True,1,1
+primary-0979,0, vav. fap. Answer,True,1,1
+primary-0979,1, fik. zip. Answer,False,1,1
+primary-0979,2, vav. fap. Answer,True,1,1
+primary-0979,3, fik. zip. Answer,False,1,1
+primary-0524,0, vab. fam. rub. Answer,True,2,1
+primary-0524,1, nex. liv. fix. Answer,False,2,1
+primary-0524,2, vab. fam. rub. Answer,True,2,1
+primary-0524,3, nex. liv. fix. Answer,False,2,1
+primary-0267,0, tum. bop. lov. Answer,False,2,1
+primary-0267,1, feb. puv. rap. Answer,True,2,1
+primary-0267,2, tum. bop. lov. Answer,False,2,1
+primary-0267,3, feb. puv. rap. Answer,True,2,1
+primary-0413,0, dom. dux. tok. lep. Answer,True,3,1
+primary-0413,1, bab. vav. sim. pix. Answer,False,3,1
+primary-0413,2, dom. dux. tok. lep. Answer,True,3,1
+primary-0413,3, bab. vav. sim. pix. Answer,False,3,1
+primary-0746,0, zok. dik. mov. Answer,False,2,1
+primary-0746,1, nav. vux. mam. Answer,True,2,1
+primary-0746,2, zok. dik. mov. Answer,False,2,1
+primary-0746,3, nav. vux. mam. Answer,True,2,1
+primary-0732,0, teb. sep. Answer,True,1,1
+primary-0732,1, tap. fok. Answer,False,1,1
+primary-0732,2, teb. sep. Answer,True,1,1
+primary-0732,3, tap. fok. Answer,False,1,1
+primary-0203,0, zem. bip. nix. rav. Answer,False,3,1
+primary-0203,1, mix. dax. sup. dok. Answer,True,3,1
+primary-0203,2, zem. bip. nix. rav. Answer,False,3,1
+primary-0203,3, mix. dax. sup. dok. Answer,True,3,1
+primary-0700,0, lik. top. nuk. box. Answer,False,3,1
+primary-0700,1, pov. dep. dum. zov. Answer,True,3,1
+primary-0700,2, lik. top. nuk. box. Answer,False,3,1
+primary-0700,3, pov. dep. dum. zov. Answer,True,3,1
+primary-0240,0, nup. fep. Answer,True,1,1
+primary-0240,1, bap. bex. Answer,False,1,1
+primary-0240,2, nup. fep. Answer,True,1,1
+primary-0240,3, bap. bex. Answer,False,1,1
+primary-0989,0, nek. mob. fov. bov. Answer,False,3,1
+primary-0989,1, rab. zok. nex. mav. Answer,True,3,1
+primary-0989,2, nek. mob. fov. bov. Answer,False,3,1
+primary-0989,3, rab. zok. nex. mav. Answer,True,3,1
+primary-0908,0, tub. zav. dib. Answer,False,2,1
+primary-0908,1, mob. vex. pox. Answer,True,2,1
+primary-0908,2, tub. zav. dib. Answer,False,2,1
+primary-0908,3, mob. vex. pox. Answer,True,2,1
+primary-0296,0, rum. pip. lob. Answer,False,2,1
+primary-0296,1, mex. ruk. vok. Answer,True,2,1
+primary-0296,2, rum. pip. lob. Answer,False,2,1
+primary-0296,3, mex. ruk. vok. Answer,True,2,1
+primary-0684,0, tob. zox. Answer,False,1,1
+primary-0684,1, fuv. vox. Answer,True,1,1
+primary-0684,2, tob. zox. Answer,False,1,1
+primary-0684,3, fuv. vox. Answer,True,1,1
+primary-0188,0, zup. zav. nob. Answer,True,2,1
+primary-0188,1, beb. bex. fax. Answer,False,2,1
+primary-0188,2, zup. zav. nob. Answer,True,2,1
+primary-0188,3, beb. bex. fax. Answer,False,2,1
+primary-0859,0, dap. vux. Answer,False,1,1
+primary-0859,1, pab. dip. Answer,True,1,1
+primary-0859,2, dap. vux. Answer,False,1,1
+primary-0859,3, pab. dip. Answer,True,1,1
+primary-0300,0, dek. tib. Answer,False,1,1
+primary-0300,1, fep. nab. Answer,True,1,1
+primary-0300,2, dek. tib. Answer,False,1,1
+primary-0300,3, fep. nab. Answer,True,1,1
+primary-0350,0, riv. mex. zop. Answer,False,2,1
+primary-0350,1, bup. zok. nuk. Answer,True,2,1
+primary-0350,2, riv. mex. zop. Answer,False,2,1
+primary-0350,3, bup. zok. nuk. Answer,True,2,1
+primary-0172,0, sak. pex. nip. pab. Answer,True,3,1
+primary-0172,1, fev. ruk. bab. nob. Answer,False,3,1
+primary-0172,2, sak. pex. nip. pab. Answer,True,3,1
+primary-0172,3, fev. ruk. bab. nob. Answer,False,3,1
+primary-0007,0, mib. zix. Answer,False,1,1
+primary-0007,1, niv. vox. Answer,True,1,1
+primary-0007,2, mib. zix. Answer,False,1,1
+primary-0007,3, niv. vox. Answer,True,1,1
+primary-0826,0, sak. fuv. zok. dap. Answer,False,3,1
+primary-0826,1, tox. neb. sev. tim. Answer,True,3,1
+primary-0826,2, sak. fuv. zok. dap. Answer,False,3,1
+primary-0826,3, tox. neb. sev. tim. Answer,True,3,1
+primary-0701,0, rem. pik. sik. lam. Answer,False,3,1
+primary-0701,1, deb. tax. mek. zem. Answer,True,3,1
+primary-0701,2, rem. pik. sik. lam. Answer,False,3,1
+primary-0701,3, deb. tax. mek. zem. Answer,True,3,1
+primary-0505,0, pax. pem. Answer,True,1,1
+primary-0505,1, tex. vap. Answer,False,1,1
+primary-0505,2, pax. pem. Answer,True,1,1
+primary-0505,3, tex. vap. Answer,False,1,1
+primary-0841,0, mek. bov. Answer,True,1,1
+primary-0841,1, sem. zav. Answer,False,1,1
+primary-0841,2, mek. bov. Answer,True,1,1
+primary-0841,3, sem. zav. Answer,False,1,1
+primary-0486,0, nop. mob. Answer,True,1,1
+primary-0486,1, rex. dok. Answer,False,1,1
+primary-0486,2, nop. mob. Answer,True,1,1
+primary-0486,3, rex. dok. Answer,False,1,1
+primary-0926,0, zax. fux. dep. Answer,False,2,1
+primary-0926,1, miv. pim. fuv. Answer,True,2,1
+primary-0926,2, zax. fux. dep. Answer,False,2,1
+primary-0926,3, miv. pim. fuv. Answer,True,2,1
+primary-0003,0, pov. dev. sim. Answer,False,2,1
+primary-0003,1, mox. sub. nup. Answer,True,2,1
+primary-0003,2, pov. dev. sim. Answer,False,2,1
+primary-0003,3, mox. sub. nup. Answer,True,2,1
+primary-0757,0, bab. dib. Answer,True,1,1
+primary-0757,1, pim. lix. Answer,False,1,1
+primary-0757,2, bab. dib. Answer,True,1,1
+primary-0757,3, pim. lix. Answer,False,1,1
+primary-0490,0, fok. pox. vob. rix. Answer,False,3,1
+primary-0490,1, num. fik. fop. sek. Answer,True,3,1
+primary-0490,2, fok. pox. vob. rix. Answer,False,3,1
+primary-0490,3, num. fik. fop. sek. Answer,True,3,1
+primary-0884,0, mav. pav. suv. Answer,False,2,1
+primary-0884,1, tup. mob. sek. Answer,True,2,1
+primary-0884,2, mav. pav. suv. Answer,False,2,1
+primary-0884,3, tup. mob. sek. Answer,True,2,1
+primary-0730,0, pob. mob. vem. dup. Answer,False,3,1
+primary-0730,1, mux. pak. bam. fap. Answer,True,3,1
+primary-0730,2, pob. mob. vem. dup. Answer,False,3,1
+primary-0730,3, mux. pak. bam. fap. Answer,True,3,1
+primary-0623,0, vim. mav. vub. mip. Answer,False,3,1
+primary-0623,1, dok. luk. tap. puv. Answer,True,3,1
+primary-0623,2, vim. mav. vub. mip. Answer,False,3,1
+primary-0623,3, dok. luk. tap. puv. Answer,True,3,1
+primary-0369,0, fab. dom. nup. Answer,True,2,1
+primary-0369,1, dum. rep. rop. Answer,False,2,1
+primary-0369,2, fab. dom. nup. Answer,True,2,1
+primary-0369,3, dum. rep. rop. Answer,False,2,1
+primary-0494,0, lik. lok. lux. Answer,False,2,1
+primary-0494,1, muv. sip. zeb. Answer,True,2,1
+primary-0494,2, lik. lok. lux. Answer,False,2,1
+primary-0494,3, muv. sip. zeb. Answer,True,2,1
+primary-0248,0, rax. fux. tax. Answer,False,2,1
+primary-0248,1, fap. tex. pev. Answer,True,2,1
+primary-0248,2, rax. fux. tax. Answer,False,2,1
+primary-0248,3, fap. tex. pev. Answer,True,2,1
+primary-0932,0, fub. pap. mup. Answer,True,2,1
+primary-0932,1, zep. vuv. tux. Answer,False,2,1
+primary-0932,2, fub. pap. mup. Answer,True,2,1
+primary-0932,3, zep. vuv. tux. Answer,False,2,1
+primary-0565,0, nox. teb. Answer,False,1,1
+primary-0565,1, mib. pip. Answer,True,1,1
+primary-0565,2, nox. teb. Answer,False,1,1
+primary-0565,3, mib. pip. Answer,True,1,1
+primary-0787,0, dam. tep. Answer,False,1,1
+primary-0787,1, pov. zex. Answer,True,1,1
+primary-0787,2, dam. tep. Answer,False,1,1
+primary-0787,3, pov. zex. Answer,True,1,1
+primary-0973,0, fep. tub. Answer,True,1,1
+primary-0973,1, muk. nev. Answer,False,1,1
+primary-0973,2, fep. tub. Answer,True,1,1
+primary-0973,3, muk. nev. Answer,False,1,1
+primary-0487,0, zib. sav. Answer,True,1,1
+primary-0487,1, fek. vev. Answer,False,1,1
+primary-0487,2, zib. sav. Answer,True,1,1
+primary-0487,3, fek. vev. Answer,False,1,1
+primary-0993,0, seb. map. tex. Answer,True,2,1
+primary-0993,1, rav. dam. nux. Answer,False,2,1
+primary-0993,2, seb. map. tex. Answer,True,2,1
+primary-0993,3, rav. dam. nux. Answer,False,2,1
+primary-0464,0, nax. nop. fob. Answer,False,2,1
+primary-0464,1, dem. leb. nem. Answer,True,2,1
+primary-0464,2, nax. nop. fob. Answer,False,2,1
+primary-0464,3, dem. leb. nem. Answer,True,2,1
+primary-0686,0, lev. rak. tuk. Answer,False,2,1
+primary-0686,1, rip. tub. lak. Answer,True,2,1
+primary-0686,2, lev. rak. tuk. Answer,False,2,1
+primary-0686,3, rip. tub. lak. Answer,True,2,1
+primary-0692,0, luk. mex. lam. Answer,True,2,1
+primary-0692,1, nip. vix. sox. Answer,False,2,1
+primary-0692,2, luk. mex. lam. Answer,True,2,1
+primary-0692,3, nip. vix. sox. Answer,False,2,1
+primary-0809,0, vov. tev. nap. lup. Answer,False,3,1
+primary-0809,1, tix. zov. fox. dex. Answer,True,3,1
+primary-0809,2, vov. tev. nap. lup. Answer,False,3,1
+primary-0809,3, tix. zov. fox. dex. Answer,True,3,1
+primary-0218,0, sum. six. pox. Answer,True,2,1
+primary-0218,1, duk. rip. fop. Answer,False,2,1
+primary-0218,2, sum. six. pox. Answer,True,2,1
+primary-0218,3, duk. rip. fop. Answer,False,2,1
+primary-0804,0, vam. zix. Answer,False,1,1
+primary-0804,1, seb. fum. Answer,True,1,1
+primary-0804,2, vam. zix. Answer,False,1,1
+primary-0804,3, seb. fum. Answer,True,1,1
+primary-0669,0, rom. rok. neb. Answer,False,2,1
+primary-0669,1, zak. pom. mok. Answer,True,2,1
+primary-0669,2, rom. rok. neb. Answer,False,2,1
+primary-0669,3, zak. pom. mok. Answer,True,2,1
+primary-0190,0, fex. lip. lav. sex. Answer,False,3,1
+primary-0190,1, ziv. sux. muv. sav. Answer,True,3,1
+primary-0190,2, fex. lip. lav. sex. Answer,False,3,1
+primary-0190,3, ziv. sux. muv. sav. Answer,True,3,1
+primary-0298,0, mim. ram. nam. zem. Answer,False,3,1
+primary-0298,1, sob. zab. sav. map. Answer,True,3,1
+primary-0298,2, mim. ram. nam. zem. Answer,False,3,1
+primary-0298,3, sob. zab. sav. map. Answer,True,3,1
+primary-0390,0, dip. bov. Answer,True,1,1
+primary-0390,1, lip. zap. Answer,False,1,1
+primary-0390,2, dip. bov. Answer,True,1,1
+primary-0390,3, lip. zap. Answer,False,1,1
+primary-0962,0, niv. tom. zup. Answer,True,2,1
+primary-0962,1, pox. nip. dak. Answer,False,2,1
+primary-0962,2, niv. tom. zup. Answer,True,2,1
+primary-0962,3, pox. nip. dak. Answer,False,2,1
+primary-0073,0, dux. rex. Answer,True,1,1
+primary-0073,1, sek. vam. Answer,False,1,1
+primary-0073,2, dux. rex. Answer,True,1,1
+primary-0073,3, sek. vam. Answer,False,1,1
+primary-0739,0, riv. bap. Answer,True,1,1
+primary-0739,1, rum. mek. Answer,False,1,1
+primary-0739,2, riv. bap. Answer,True,1,1
+primary-0739,3, rum. mek. Answer,False,1,1
+primary-0665,0, nik. pax. duk. lip. Answer,True,3,1
+primary-0665,1, dub. muk. sob. piv. Answer,False,3,1
+primary-0665,2, nik. pax. duk. lip. Answer,True,3,1
+primary-0665,3, dub. muk. sob. piv. Answer,False,3,1
+primary-0308,0, pap. pab. rem. Answer,False,2,1
+primary-0308,1, vuk. pom. mim. Answer,True,2,1
+primary-0308,2, pap. pab. rem. Answer,False,2,1
+primary-0308,3, vuk. pom. mim. Answer,True,2,1
+primary-0711,0, nov. vev. dib. Answer,True,2,1
+primary-0711,1, rap. luv. pep. Answer,False,2,1
+primary-0711,2, nov. vev. dib. Answer,True,2,1
+primary-0711,3, rap. luv. pep. Answer,False,2,1
+primary-0237,0, fiv. sux. sek. Answer,True,2,1
+primary-0237,1, sov. nem. tok. Answer,False,2,1
+primary-0237,2, fiv. sux. sek. Answer,True,2,1
+primary-0237,3, sov. nem. tok. Answer,False,2,1
+primary-0083,0, nib. zab. pav. mep. Answer,False,3,1
+primary-0083,1, lax. bap. sek. bob. Answer,True,3,1
+primary-0083,2, nib. zab. pav. mep. Answer,False,3,1
+primary-0083,3, lax. bap. sek. bob. Answer,True,3,1
+primary-0863,0, liv. duv. peb. zak. Answer,False,3,1
+primary-0863,1, lip. lib. rub. nep. Answer,True,3,1
+primary-0863,2, liv. duv. peb. zak. Answer,False,3,1
+primary-0863,3, lip. lib. rub. nep. Answer,True,3,1
+primary-0171,0, sib. pop. pav. Answer,True,2,1
+primary-0171,1, luk. mak. bum. Answer,False,2,1
+primary-0171,2, sib. pop. pav. Answer,True,2,1
+primary-0171,3, luk. mak. bum. Answer,False,2,1
+primary-0254,0, bev. mik. rep. Answer,False,2,1
+primary-0254,1, dix. rev. nep. Answer,True,2,1
+primary-0254,2, bev. mik. rep. Answer,False,2,1
+primary-0254,3, dix. rev. nep. Answer,True,2,1
+primary-0409,0, vup. rav. Answer,True,1,1
+primary-0409,1, bem. pab. Answer,False,1,1
+primary-0409,2, vup. rav. Answer,True,1,1
+primary-0409,3, bem. pab. Answer,False,1,1
+primary-0414,0, duk. meb. Answer,False,1,1
+primary-0414,1, tev. vap. Answer,True,1,1
+primary-0414,2, duk. meb. Answer,False,1,1
+primary-0414,3, tev. vap. Answer,True,1,1
+primary-0922,0, meb. zob. bib. bip. Answer,False,3,1
+primary-0922,1, zox. sok. tux. mox. Answer,True,3,1
+primary-0922,2, meb. zob. bib. bip. Answer,False,3,1
+primary-0922,3, zox. sok. tux. mox. Answer,True,3,1
+primary-0329,0, pok. lux. tob. lab. Answer,True,3,1
+primary-0329,1, bux. nem. fox. lup. Answer,False,3,1
+primary-0329,2, pok. lux. tob. lab. Answer,True,3,1
+primary-0329,3, bux. nem. fox. lup. Answer,False,3,1
+primary-0776,0, duk. duv. nux. Answer,True,2,1
+primary-0776,1, bex. bav. rup. Answer,False,2,1
+primary-0776,2, duk. duv. nux. Answer,True,2,1
+primary-0776,3, bex. bav. rup. Answer,False,2,1
+primary-0735,0, vib. dok. bib. Answer,True,2,1
+primary-0735,1, tem. pem. suv. Answer,False,2,1
+primary-0735,2, vib. dok. bib. Answer,True,2,1
+primary-0735,3, tem. pem. suv. Answer,False,2,1
+primary-0748,0, lip. bum. muv. lik. Answer,True,3,1
+primary-0748,1, sam. pap. sip. nok. Answer,False,3,1
+primary-0748,2, lip. bum. muv. lik. Answer,True,3,1
+primary-0748,3, sam. pap. sip. nok. Answer,False,3,1
+primary-0380,0, sam. fap. neb. Answer,False,2,1
+primary-0380,1, bub. zax. rek. Answer,True,2,1
+primary-0380,2, sam. fap. neb. Answer,False,2,1
+primary-0380,3, bub. zax. rek. Answer,True,2,1
+primary-0733,0, zuk. mum. Answer,False,1,1
+primary-0733,1, sab. dob. Answer,True,1,1
+primary-0733,2, zuk. mum. Answer,False,1,1
+primary-0733,3, sab. dob. Answer,True,1,1
+primary-0594,0, nik. pov. Answer,True,1,1
+primary-0594,1, bak. pim. Answer,False,1,1
+primary-0594,2, nik. pov. Answer,True,1,1
+primary-0594,3, bak. pim. Answer,False,1,1
+primary-0103,0, tap. sop. Answer,True,1,1
+primary-0103,1, lex. dem. Answer,False,1,1
+primary-0103,2, tap. sop. Answer,True,1,1
+primary-0103,3, lex. dem. Answer,False,1,1
+primary-0843,0, suk. fux. num. Answer,False,2,1
+primary-0843,1, rup. lim. miv. Answer,True,2,1
+primary-0843,2, suk. fux. num. Answer,False,2,1
+primary-0843,3, rup. lim. miv. Answer,True,2,1
+primary-0026,0, siv. lup. vuk. Answer,False,2,1
+primary-0026,1, tap. mok. pov. Answer,True,2,1
+primary-0026,2, siv. lup. vuk. Answer,False,2,1
+primary-0026,3, tap. mok. pov. Answer,True,2,1
+primary-0168,0, fip. bup. Answer,False,1,1
+primary-0168,1, luv. pax. Answer,True,1,1
+primary-0168,2, fip. bup. Answer,False,1,1
+primary-0168,3, luv. pax. Answer,True,1,1
+primary-0018,0, lop. nup. Answer,False,1,1
+primary-0018,1, tuv. bom. Answer,True,1,1
+primary-0018,2, lop. nup. Answer,False,1,1
+primary-0018,3, tuv. bom. Answer,True,1,1

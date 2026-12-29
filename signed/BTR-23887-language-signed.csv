@@ -1,0 +1,257 @@
+group,variant,generated,pred,calls,exact
+language-0251,0, hiq. wiz. jiz. haq. Answer,False,3,1
+language-0251,1, joz. jaq. wuz. huz. Answer,True,3,1
+language-0251,2, hiq. wiz. jiz. haq. Answer,False,3,1
+language-0251,3, joz. jaq. wuz. huz. Answer,True,3,1
+language-0192,0, jez. kaq. Answer,True,1,1
+language-0192,1, haq. woq. Answer,False,1,1
+language-0192,2, jez. kaq. Answer,True,1,1
+language-0192,3, haq. woq. Answer,False,1,1
+language-0238,0, wez. juz. koz. wiz. Answer,True,3,1
+language-0238,1, joz. waq. jiq. wuz. Answer,True,3,1
+language-0238,2, wez. juz. koz. wiz. Answer,True,3,1
+language-0238,3, joz. waq. jiq. wuz. Answer,True,3,1
+language-0244,0, koq. hiq. jaz. kuz. kuz. kuz. kuz. kuz. kuz. kuz. kuz,,10,0
+language-0244,1, keq. hez. kuz. kuz. kuz. kuz. kuz. kuz. kuz. kuz. kuz,,10,0
+language-0244,2, koq. hiq. jaz. kuz. kuz. kuz. kuz. kuz. kuz. kuz. kuz,,10,0
+language-0244,3, keq. hez. kuz. kuz. kuz. kuz. kuz. kuz. kuz. kuz. kuz,,10,0
+language-0303,0, joq. kez. wiz. Answer,True,2,1
+language-0303,1, kaq. woz. weq. Answer,False,2,1
+language-0303,2, joq. kez. wiz. Answer,True,2,1
+language-0303,3, kaq. woz. weq. Answer,False,2,1
+language-0054,0, haz. jaz. Answer,True,1,1
+language-0054,1, kiq. jaq. Answer,False,1,1
+language-0054,2, haz. jaz. Answer,True,1,1
+language-0054,3, kiq. jaq. Answer,False,1,1
+language-0126,0, keq. huq. Answer,False,1,1
+language-0126,1, koq. hoz. Answer,True,1,1
+language-0126,2, keq. huq. Answer,False,1,1
+language-0126,3, koq. hoz. Answer,True,1,1
+language-0082,0, jeq. hoz. hiz. waq. Answer,False,3,1
+language-0082,1, heq. woz. keq. kaz. Answer,True,3,1
+language-0082,2, jeq. hoz. hiz. waq. Answer,False,3,1
+language-0082,3, heq. woz. keq. kaz. Answer,True,3,1
+language-0029,0, jaq. waz. jeq. joz. Answer,True,3,1
+language-0029,1, hiz. heq. jez. weq. Answer,True,3,1
+language-0029,2, jaq. waz. jeq. joz. Answer,True,3,1
+language-0029,3, hiz. heq. jez. weq. Answer,True,3,1
+language-0125,0, wuq. joq. haq. jiq. Answer,False,3,1
+language-0125,1, jaz. kez. juq. kaz. Answer,True,3,1
+language-0125,2, wuq. joq. haq. jiq. Answer,False,3,1
+language-0125,3, jaz. kez. juq. kaz. Answer,True,3,1
+language-0471,0, wuq. jeq. kiq. Answer,False,2,1
+language-0471,1, hiq. woq. waq. Answer,False,2,1
+language-0471,2, wuq. jeq. kiq. Answer,False,2,1
+language-0471,3, hiq. woq. waq. Answer,False,2,1
+language-0261,0, wuq. juq. keq. Answer,True,2,1
+language-0261,1, jaz. woz. a koq. Answer,True,1,0
+language-0261,2, wuq. juq. keq. Answer,True,2,1
+language-0261,3, jaz. woz. a koq. Answer,True,1,0
+language-0491,0, koz. kaq. huq. jiz. Answer,True,3,1
+language-0491,1, hoz. wuz. Answer,True,1,0
+language-0491,2, koz. kaq. huq. jiz. Answer,True,3,1
+language-0491,3, hoz. wuz. Answer,True,1,0
+language-0439,0, wiz. kez. Answer,True,1,1
+language-0439,1, waz. hoz. Answer,True,1,1
+language-0439,2, wiz. kez. Answer,True,1,1
+language-0439,3, waz. hoz. Answer,True,1,1
+language-0140,0, haz. huz. kiq. Answer,True,2,0
+language-0140,1, wiz. wuz. kiq. Answer,True,2,1
+language-0140,2, haz. huz. kiq. Answer,True,2,0
+language-0140,3, wiz. wuz. kiq. Answer,True,2,1
+language-0309,0, juz. wuz. a wuz. a jez. a jiz. Answer,True,1,0
+language-0309,1, wuz. a jez. a jiz. Answer,True,0,0
+language-0309,2, juz. wuz. a jez. a jiz. Answer,True,1,0
+language-0309,3, wuz. a jez. a jiz. Answer,True,0,0
+language-0464,0, wiz. wiq. wez. Answer,True,2,1
+language-0464,1, heq. waq. jiq. Answer,True,2,1
+language-0464,2, wiz. wiq. wez. Answer,True,2,1
+language-0464,3, heq. waq. jiq. Answer,True,2,1
+language-0195,0, jez. jaz. kuz. Answer,True,2,1
+language-0195,1, jiz. koq. keq. Answer,False,2,1
+language-0195,2, jez. jaz. kuz. Answer,True,2,1
+language-0195,3, jiz. koq. keq. Answer,False,2,1
+language-0091,0, weq. kaz. Answer,True,1,1
+language-0091,1, joz. kuz. Answer,True,1,1
+language-0091,2, weq. kaz. Answer,True,1,1
+language-0091,3, joz. kuz. Answer,True,1,1
+language-0031,0, wuz. juz. Answer,False,1,1
+language-0031,1, hoz. kiq. Answer,True,1,1
+language-0031,2, wuz. juz. Answer,False,1,1
+language-0031,3, hoz. kiq. Answer,True,1,1
+language-0330,0, hiq. waz. Answer,True,1,1
+language-0330,1, kiz. woz. Answer,True,1,1
+language-0330,2, hiq. waz. Answer,True,1,1
+language-0330,3, kiz. woz. Answer,True,1,1
+language-0084,0, haz. keq. Answer,True,1,1
+language-0084,1, waq. hez. Answer,False,1,1
+language-0084,2, haz. keq. Answer,True,1,1
+language-0084,3, waq. hez. Answer,False,1,1
+language-0407,0, koq. waz. woq. jiq. Answer,True,3,1
+language-0407,1, jaz. hiq. kuq. wiq. Answer,False,3,1
+language-0407,2, koq. waz. woq. jiq. Answer,True,3,1
+language-0407,3, jaz. hiq. kuq. wiq. Answer,False,3,1
+language-0363,0, hez. kiq. hoq. Answer,True,2,1
+language-0363,1, keq. huq. haq. Answer,True,2,1
+language-0363,2, hez. kiq. hoq. Answer,True,2,1
+language-0363,3, keq. huq. haq. Answer,True,2,1
+language-0311,0, kaz. wuz. a weq. Answer,True,1,0
+language-0311,1, wez. weq. haz. wuz. Answer,True,3,0
+language-0311,2, kaz. wuz. Answer,True,1,0
+language-0311,3, wez. weq. haz. wuz. Answer,True,3,0
+language-0106,0, juq. jez. kuq. Answer,True,2,0
+language-0106,1, kez. joq. jez. kuq. Answer,True,3,1
+language-0106,2, juq. jez. kuq. Answer,True,2,0
+language-0106,3, kez. joq. jez. kuq. Answer,True,3,1
+language-0291,0, keq. kuq. wuq. Answer,True,2,1
+language-0291,1, wez. hoq. kiq. Answer,True,2,1
+language-0291,2, keq. kuq. wuq. Answer,True,2,1
+language-0291,3, wez. hoq. kiq. Answer,True,2,1
+language-0446,0, koz. waz. hez. Answer,True,2,1
+language-0446,1, wiz. kez. jaq. Answer,False,2,1
+language-0446,2, koz. waz. hez. Answer,True,2,1
+language-0446,3, wiz. kez. jaq. Answer,False,2,1
+language-0468,0, woq. koq. Answer,True,1,1
+language-0468,1, jaq. koz. Answer,True,1,1
+language-0468,2, woq. koq. Answer,True,1,1
+language-0468,3, jaq. koz. Answer,True,1,1
+language-0093,0, kiz. joz. wiq. Answer,True,2,1
+language-0093,1, haq. hoz. kuz. Answer,True,2,1
+language-0093,2, kiz. joz. wiq. Answer,True,2,1
+language-0093,3, haq. hoz. kuz. Answer,True,2,1
+language-0310,0, koq. wuq. hiq. waq. Answer,False,3,1
+language-0310,1, woq. jaz. jeq. kaz. Answer,True,3,1
+language-0310,2, koq. wuq. hiq. waq. Answer,False,3,1
+language-0310,3, woq. jaz. jeq. kaz. Answer,True,3,1
+language-0108,0, kiq. wiz. Answer,True,1,1
+language-0108,1, hez. juz. Answer,False,1,1
+language-0108,2, kiq. wiz. Answer,True,1,1
+language-0108,3, hez. juz. Answer,False,1,1
+language-0328,0, jez. hoz. hiz. jeq. Answer,True,3,1
+language-0328,1, kiq. kez. koz. joz. Answer,True,3,1
+language-0328,2, jez. hoz. hiz. jeq. Answer,True,3,1
+language-0328,3, kiq. kez. koz. joz. Answer,True,3,1
+language-0399,0, joz. wuz. Answer,True,1,0
+language-0399,1, keq. waq. heq. Answer,True,2,1
+language-0399,2, joz. wuz. Answer,True,1,0
+language-0399,3, keq. waq. heq. Answer,True,2,1
+language-0479,0, joz. kaz. huz. kez. Answer,True,3,1
+language-0479,1, waz. juz. hoz. waq. Answer,False,3,1
+language-0479,2, joz. kaz. huz. kez. Answer,True,3,1
+language-0479,3, waz. juz. hoz. waq. Answer,False,3,1
+language-0401,0, wuq. joq. hiz. jez. Answer,True,3,1
+language-0401,1, keq. juq. kaq. heq. Answer,True,3,1
+language-0401,2, wuq. joq. hiz. jez. Answer,True,3,1
+language-0401,3, keq. juq. kaq. heq. Answer,True,3,1
+language-0460,0, huq. kaz. joq. jiz. Answer,True,3,1
+language-0460,1, haq. joz. jaq. wiz. Answer,True,3,1
+language-0460,2, huq. kaz. joq. jiz. Answer,True,3,1
+language-0460,3, haq. joz. jaq. wiz. Answer,True,3,1
+language-0089,0, hoq. jiq. wiz. juq. Answer,False,3,1
+language-0089,1, wiq. keq. waq. jeq. Answer,True,3,1
+language-0089,2, hoq. jiq. wiz. juq. Answer,False,3,1
+language-0089,3, wiq. keq. waq. jeq. Answer,True,3,1
+language-0121,0, wuz. wez. Answer,True,1,1
+language-0121,1, wiq. kaz. Answer,True,1,1
+language-0121,2, wuz. wez. Answer,True,1,1
+language-0121,3, wiq. kaz. Answer,True,1,1
+language-0152,0, hoz. kiq. a koq. Answer,True,1,0
+language-0152,1, keq. joq. wuq. Answer,True,2,1
+language-0152,2, hoz. kiq. a koq. Answer,True,1,0
+language-0152,3, keq. joq. wuq. Answer,True,2,1
+language-0305,0, wuq. weq. hiq. hoq. Answer,False,3,1
+language-0305,1, woq. koz. joq. juz. Answer,True,3,1
+language-0305,2, wuq. weq. hiq. hoq. Answer,False,3,1
+language-0305,3, woq. koz. joq. juz. Answer,True,3,1
+language-0348,0, wiz. haz. Answer,False,1,1
+language-0348,1, wiz. haz. Answer,False,1,0
+language-0348,2, wiz. haz. Answer,False,1,1
+language-0348,3, woz. huz. Answer,True,1,1
+language-0417,0, kiq. juq. jiq. Answer,True,2,1
+language-0417,1, kiq. juq. jiq. Answer,False,2,0
+language-0417,2, kiq. juq. jiq. Answer,True,2,1
+language-0417,3, kaq. jaq. huz. Answer,True,2,1
+language-0114,0, jez. kaz. Answer,True,1,1
+language-0114,1, jez. kaz. Answer,True,1,0
+language-0114,2, jez. kaz. Answer,True,1,1
+language-0114,3, jaq. keq. Answer,True,1,1
+language-0365,0, jez. waz. woq. hoz. Answer,True,3,1
+language-0365,1, kez. hez. hiq. juq. Answer,False,3,1
+language-0365,2, jez. waz. woq. hoz. Answer,True,3,1
+language-0365,3, kez. hez. hiq. juq. Answer,False,3,1
+language-0497,0, woq. kuz. wiq. huz. Answer,False,3,1
+language-0497,1, jaq. hiz. kaq. jaz. Answer,True,3,1
+language-0497,2, woq. kuz. wiq. huz. Answer,False,3,1
+language-0497,3, jaq. hiz. kaq. jaz. Answer,True,3,1
+language-0395,0, wiz. joq. kiq. kaq. Answer,True,3,1
+language-0395,1, hoz. kiz. hoq. kiz. hoq. kiz. hoq. kiz. hoq. kiz. hoq,,10,0
+language-0395,2, wiz. joq. kiq. kaq. Answer,True,3,1
+language-0395,3, hoz. kiz. hoq. kiz. hoq. kiz. hoq. kiz. hoq. kiz. hoq,,10,0
+language-0058,0, haz. juz. jiq. wuq. Answer,True,3,1
+language-0058,1, hez. joz. kiz. Answer,True,2,0
+language-0058,2, haz. juz. jiq. wuq. Answer,True,3,1
+language-0058,3, hez. joz. kiz. Answer,True,2,0
+language-0461,0, huq. hoq. joz. waz. Answer,True,3,1
+language-0461,1, weq. jiq. koq. hiq. Answer,False,3,1
+language-0461,2, huq. hoq. joz. waz. Answer,True,3,1
+language-0461,3, weq. jiq. koq. hiq. Answer,False,3,1
+language-0323,0, wez. waq. huq. kiz. Answer,True,3,1
+language-0323,1, heq. kuz. hoz. jeq. Answer,True,3,1
+language-0323,2, wez. waq. huq. kiz. Answer,True,3,1
+language-0323,3, heq. kuz. hoz. jeq. Answer,True,3,1
+language-0255,0, wuq. kez. Answer,True,1,0
+language-0255,1, kiz. waz. kez. Answer,True,2,1
+language-0255,2, wuq. kez. Answer,True,1,0
+language-0255,3, kiz. waz. kez. Answer,True,2,1
+language-0262,0, juq. koz. wuq. wiz. Answer,True,3,1
+language-0262,1, wuz. waq. koq. wiz. Answer,True,3,0
+language-0262,2, juq. koz. wuq. wiz. Answer,True,3,1
+language-0262,3, wuz. waq. koq. wiz. Answer,True,3,0
+language-0133,0, hiz. woq. Answer,True,1,1
+language-0133,1, haz. koz. Answer,True,1,1
+language-0133,2, hiz. woq. Answer,True,1,1
+language-0133,3, haz. koz. Answer,True,1,1
+language-0206,0, koz. waz. juq. Answer,False,2,1
+language-0206,1, haq. kuz. jez. Answer,True,2,1
+language-0206,2, koz. waz. juq. Answer,False,2,1
+language-0206,3, haq. kuz. jez. Answer,True,2,1
+language-0373,0, kaz. woq. Answer,False,1,1
+language-0373,1, woz. koq. Answer,False,1,1
+language-0373,2, kaz. woq. Answer,False,1,1
+language-0373,3, woz. koq. Answer,False,1,1
+language-0366,0, kaz. wiq. Answer,True,1,1
+language-0366,1, koq. kuq. Answer,True,1,1
+language-0366,2, kaz. wiq. Answer,True,1,1
+language-0366,3, koq. kuq. Answer,True,1,1
+language-0101,0, haq. kuz. wiq. jaz. Answer,True,3,1
+language-0101,1, juq. hoz. Answer,True,1,0
+language-0101,2, haq. kuz. wiq. jaz. Answer,True,3,1
+language-0101,3, juq. hoz. Answer,True,1,0
+language-0350,0, hoz. haz. juz. Answer,True,2,0
+language-0350,1, hoq. huz. kiz. Answer,True,2,1
+language-0350,2, hoq. huz. kiz. Answer,True,2,0
+language-0350,3, hoq. huz. kiz. Answer,True,2,1
+language-0120,0, woq. jaz. Answer,True,1,1
+language-0120,1, haz. hez. Answer,True,1,1
+language-0120,2, woq. jaz. Answer,True,1,1
+language-0120,3, haz. hez. Answer,True,1,1
+language-0454,0, hiz. kiz. huz. kiz. huz. kiz. huz. kiz. huz. kiz. huz,,10,0
+language-0454,1, haz. jez. hoq. juz. Answer,False,3,1
+language-0454,2, hiz. kiz. huz. kiz. huz. kiz. huz. kiz. huz. kiz. huz,,10,0
+language-0454,3, haz. jez. hoq. juz. Answer,False,3,1
+language-0148,0, joq. waz. jaz. hiz. Answer,True,3,1
+language-0148,1, jeq. haz. juq. kez. Answer,True,3,1
+language-0148,2, joq. waz. jaz. hiz. Answer,True,3,1
+language-0148,3, jeq. haz. juq. kez. Answer,True,3,1
+language-0342,0, huz. jez. a woq. Answer,True,1,0
+language-0342,1, hoz. wiq. Answer,False,1,1
+language-0342,2, huz. jez. a woq. Answer,True,1,0
+language-0342,3, hoz. wiq. Answer,False,1,1
+language-0094,0, heq. waz. jaq. wiq. kaz. Answer,True,4,0
+language-0094,1, juq. jaq. wiq. kaz. Answer,True,3,1
+language-0094,2, heq. waz. jaq. wiq. kaz. Answer,True,4,0
+language-0094,3, juq. jaq. wiq. kaz. Answer,True,3,1
+language-0429,0, jiz. wuz. Answer,True,1,0
+language-0429,1, wiz. jez. jaq. Answer,True,2,1
+language-0429,2, jiz. wuz. Answer,True,1,0
+language-0429,3, wiz. jez. jaq. Answer,True,2,1
