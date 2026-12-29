@@ -63,7 +63,8 @@ def inputs(cases,task,suffix=10):
     n = max(map(len,ids))
     pad = torch.tensor([n-len(s) for s in ids],device='cuda')
     tokens = torch.tensor([[0]*(n-len(s))+s for s in ids],device='cuda')
-    assert torch.equal(tokens[::2,:-suffix],tokens[1::2,:-suffix])
+    if suffix is not None:
+        assert torch.equal(tokens[::2,:-suffix],tokens[1::2,:-suffix])
     t = torch.arange(n,device='cuda')
     mask = (t[None,:]>=pad[:,None])[:,None,None,:] & (t[:,None]>=t[None,:])[None,None,:,:]
     pos = (t[None,:]-pad[:,None]).clamp_min(0)
