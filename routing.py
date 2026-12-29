@@ -72,6 +72,13 @@ def chunk(model,cases,task,panels):
 def run():
     panels = {k:v for k,v in json.loads(Path('panels.json').read_text()).items()
               if '_' not in k or k.endswith('control0')}
+    for family in ("bind","walk"):
+        selected = panels[family]+panels["shared"]
+        panels[family+"_joint"] = selected
+        panels[family+"_rest"] = [h for h in HEADS if list(h) not in selected]
+    union = panels["bind"]+panels["walk"]+panels["shared"]
+    panels["union"] = union
+    panels["rest"] = [h for h in HEADS if list(h) not in union]
     panels.update(all=HEADS)
     for name in NAMES[::2]:
         model = model_for(name)
