@@ -2,6 +2,7 @@
 from contextlib import contextmanager
 from hashlib import sha256
 import json
+import os
 from pathlib import Path
 import sys
 from types import SimpleNamespace
@@ -14,10 +15,14 @@ from corpus import encode,answers
 from reasoner import GPT
 
 ROOT = Path('../astra-binding')
-LG = next((Path.home()/'projects/third-party-tools').glob('looking-glass.*/probe.py'))
+if "ASTRA_LOOKING_GLASS" in os.environ:
+    LG = Path(os.environ["ASTRA_LOOKING_GLASS"]).expanduser().resolve() / "probe.py"
+else:
+    LG = next((Path.home()/'projects/third-party-tools').glob('looking-glass.*/probe.py'))
 assert sha256(LG.read_bytes()).hexdigest()=='4a94e8580d14c47c2fb6f25d582fc182e6855239e3eabdbccff4af2ff8fc83fa'
 sys.path.insert(0,str(LG.parent))
-sys.path.append(str(next((Path.home()/'projects/qwen-experiment-3/.venv/lib').glob('python*/site-packages'))))
+if "ASTRA_LOOKING_GLASS" not in os.environ:
+    sys.path.extend(map(str, (Path.home()/'projects/qwen-experiment-3/.venv/lib').glob('python*/site-packages')))
 import probe
 assert Path(probe.__file__).resolve()==LG.resolve()
 SEEDS = (1701,6019,23887)

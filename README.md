@@ -1,46 +1,57 @@
-# Astra frozen reasoning experiment
+# Astra · Geometric reasoning in GPT-2 124M
 
-This repository covers the release replay, the independent falsification test and a post hoc MiniBench control. It contains no weights. The inference scripts run on golden-goddess in two pre-existing Python environments. Exact environment inventories, the pinned release, hashes and measurements are in evidence/. Both runs used native Linux processes without a container. No existing GPU service was stopped.
+Can a small transformer follow the right chain of rules when two chains lead to opposite answers? Astra follows that question from a frozen benchmark replay through matched training, proof generation and causal interventions on individual attention heads.
 
-## Reproduce
+**Start with the [frozen test](FINDINGS.md), [matched training results](matched/RESULTS.md) or [final circuit study](headroles/RESULTS.md).** The experiments ran on an NVIDIA GB10. You can reproduce the final tables and figure on CPU from this checkout.
 
-Use a clean directory for each run. Do not use Python's -O option because the scripts use assertions. The release must be checked out at the recorded revision under ~/projects/third-party-tools/Geometric-Reasoner-124M. Qwen needs its cached c202236235762e1c871ad0ccb60c8ee5ba337b9a snapshot. Check sha256sum -c evidence/qwen.sha on the host before scoring. Run the following from the unpacked source tree.
+## What changed as the tests got harder
+
+* The released Phase 4b model reproduced all 3,000 archived pairs. It answered True on all 4,000 independent primary prompts, completing zero of 1,000 counterfactual quartets. The [test design](FROZEN.md) explains the distribution change.
+* The proposed geometric penalty missed the matched study’s transfer threshold. Later experiments separated choosing a subject, traversing implications, deciding when to stop and reading signed evidence.
+* On 3,072 withheld-grammar trials, exact proof plus correct verdict rose from 56.41% to 95.28% when hand-coded stopping and polarity rules replaced both learned decisions. The rules knew the withheld syntax. This measures a ceiling under the frozen traversal policy.
+* On verified property-first proofs, changing “forbidden” to “required” slightly lowered the True score. The largest individual negative effects came from values read at the final proof period by heads 0 and 8 in blocks 6 and 7. The [joint interventions](headroles/RESULTS.md) locate a route for that response. They leave the model’s much larger preference for False unexplained.
+
+![Causal effects of exchanging keys, values and output contributions in blocks 6 and 7](headroles/headroles.png)
+
+## Reproduce the final analysis
+
+Use Python 3.11 or 3.12 with NumPy and Matplotlib. Keep assertions enabled. From the repository root run
 
 ```bash
-python3 -m unittest
-run=$(mktemp -d "$HOME/projects/research-only/astra.XXXXXXXX")
-cp *.py *.sh "$run"
-cd "$run"
-bash reproduce.sh
+python3 -m venv .venv
+. .venv/bin/activate
+python -m pip install numpy matplotlib
+export OPENBLAS_NUM_THREADS=1
+python headroles_score.py
+python headroles_plot.py
 ```
 
-For scoring only, copy the Python sources into the directory containing the unpacked JSONL records and run the following. The first command needs the release checkout. The other commands need NumPy and local records.
+Compare [all 1,404 contrasts](headroles/effects.csv) and the [54 joint follow-ups](headroles/joint.csv). The [methods](headroles/METHODS.md) define the token partitions, controls, graph resampling and simultaneous bands. Regenerating GPU traces requires the model weights and additional dependencies below.
 
-```bash
-python3 score.py archive
-python3 score.py phase.jsonl fixed.jsonl controls.jsonl qwen.jsonl > scores.txt
-python3 report.py
-python3 diagnostic.py c1-out.jsonl
-```
+## Study guide
 
-The CPU generator seeds each split with the string 1701 followed by a hyphen and its split name. Bootstrap seed is 1701. The test and its results are now public to this experiment. Future training should use new sealed instances and structures for confirmation.
+Read each result alongside its own methods and controls. Datasets, proof formats and denominators changed across stages. Several follow-ups use hypotheses selected on the same graphs.
 
-## What the tests measure
+| Stage | Experiments in order |
+|---|---|
+| Frozen baselines | [Replay and independent quartets](FINDINGS.md) · [Methods](FROZEN.md) · [Scorecard](evidence/scorecard.md) |
+| Matched training | [A, D, E and F](matched/RESULTS.md) · [Protocol](MATCHED.md) |
+| Proof supervision | [Verified deductions](deduction/RESULTS.md) · [Protocol](DEDUCTION.md) · [Subject binding](binding/RESULTS.md) · [Protocol](BINDING.md) |
+| Circuit interventions | [Looking Glass](glass/RESULTS.md) · [Binding and traversal](substitution/RESULTS.md) · [Terminal rules](terminal/RESULTS.md) |
+| Signed evidence | [Residual and language head](signed/RESULTS.md) · [Attention paths](paths/RESULTS.md) |
+| Four-head adapters | [Answer only](adapter/RESULTS.md) · [Full pass](fullpass/RESULTS.md) · [Separate objectives](split/RESULTS.md) |
+| Attention isolation | [Projection restoration](isolation/RESULTS.md) · [Token roles](roles/RESULTS.md) |
+| Proof boundaries | [Residual probes](boundary/RESULTS.md) · [Matched tokens](tokens/RESULTS.md) · [Dual markers](dual/RESULTS.md) |
+| Stopping and polarity | [Stopping policies](stop/RESULTS.md) · [Factorial substitutions](factorial/RESULTS.md) |
+| Causal localization | [Independent signs](routing/RESULTS.md) · [Residual decomposition](residual/RESULTS.md) · [Heads and roles](headroles/RESULTS.md) |
 
-The four members of each group are the original, subject edit, distractor edit and both edits. A flip counts only if both sides are correct. Invariant pairs must also be correct on both sides. Each member is an independent request. The answer alternates with the queried fact, while the polarity terms, rules and query stay fixed. Each group contains a pair with identical bags of words and opposite answers. This makes a perfect quartet impossible for a deterministic bag classifier.
+## Data and checkpoints
 
-A template encodes depth, branching index on each signed chain, shared suffix length and disconnected chain length. Positive and negative chains have equal depth. A side branch from each joins the same distractor suffix. The primary split reserves suffix lengths 2 and 3, while training, matched and language use 0 and 1. This holds out specific topologies within one graph family. It does not test arbitrary DAGs. The 232 primary templates are unequally frequent. Template bootstrap resampling preserves all members and weights the resulting groups equally. A zero-width empirical interval at a boundary does not imply certainty outside the observed templates.
+* [Four record archives](records/) cover the initial replay, matched training, deduction and binding. Verify with `(cd records && sha256sum -c SHA256SUMS)`. Extract each into a separate directory. The matched archive includes its own astra-matched directory. Regenerate the two omitted upstream prompt inputs using the [replay instructions](FROZEN.md#reconstruct-the-replay-inputs).
+* Later stages include raw measurements, selected adapters, gate weights, analysis scripts and figures in the stage directories. [Trained GPT-2 checkpoints](https://github.com/LynnColeArt/astra-geometric-reasoning/releases/tag/v1.0.0) are separate release assets. See [checkpoint instructions](CHECKPOINTS.md).
+* The original GPU protocols record machine-specific paths and environment inventories. Adapt paths on other machines. See the [GPU replay instructions](GPU.md) for the public dependency and checkpoint setup. The external Looking Glass installation used by [lg_adapter.py](lg_adapter.py) is hash-pinned and is not bundled. The final CPU analysis uses saved measurements and needs neither Looking Glass nor the checkpoints.
+* The benchmark splits are now exposed. Use new held-out instances and structures for confirmatory work.
 
-The language split changes vocabulary and phrasing together. The depth split uses depths 5 through 8. The bag and query controls use multinomial naive Bayes fitted on 8,000 separately seeded groups. The symbolic oracle uses typed edges, a topological forward pass, independent backward reachability, proof witnesses and a round trip over the two controlled grammars. It assumes this grammar. The release shortcut takes the first property match and compares its polarity to the query, excluding the comparative family.
+## Attribution
 
-## Model paths and limitations
-
-Phase 4b uses the released tokenizer and argmax over the full vocabulary. CUDA uses the original chain and projects only the answer hidden state through the output layer. Across 24 reference prompts the largest absolute CPU versus GPU logit discrepancy was 0.000150, below the 0.005 absolute tolerance, with identical argmax. Torch 2.10 warned about SM 12.1 support. A CUDA matrix multiply and backward pass succeeded. The fixed control passes an empty update index to the chain and keeps all four initial latent token embeddings. It tests inference-time dependence on reinjection. It cannot determine what training learned from feedback.
-
-Qwen uses BF16, SDPA, native chat formatting with thinking off, greedy decoding capped at 16 tokens and exact trimmed answers. True and False are single tokens at the verified boundary. Their log probability difference equals the raw logit difference. Positive margins select True. Binary scoring breaks ties toward False, while generation selected True on primary ties. Margins have the sign True minus False. Raw text, token counts, prompt hashes and batched timings are stored. The two modes share the same forward pass.
-
-Batch-one timing uses 32 warmed short prompts at the front of each sorted run. Treat these as short-input diagnostics. End-to-end batch measurements exclude startup, include response logging, and use different batch sizes. GPU peak allocations and system availability overlap and should never be added. An aborted initial Phase run and an aborted asynchronous Qwen load generated swap writes. Final runs used bounded allocations, synchronous Qwen loading and a guard on additional swap writes. No power or energy comparison was made.
-
-The post hoc C1 diagnostic adds a disconnected category named zavik to all 500 archived C1 pairs. The added premise has opposite polarity to the real property statement. The neutral version uses striped and the competing version uses the target property. Within each side only this property differs. First and last refer to placement before the rule block or just before the final subject fact. The added polarity can change between sides. The independent quartets hold the entire rule block fixed.
-
-No training, cross-checkpoint causal attribution, operator extraction or deployment claim is part of this frozen scorecard. The comparison cannot identify a training loss. Any follow-up should include a simple answer-only arm, matched latent arms with and without the proposed penalty, and shuffled partners. Measure within-label rank and reachability probes to detect collapse.
+This is an independent evaluation of Julian D. Michels and Sophontic Inc.'s [Geometric Reasoner 124M and MiniBench](https://github.com/SophonticAI/Geometric-Reasoner-124M/tree/df9caf53b5a0f43f6fa61e9fd96b1a74fd497b60). See the [recorded revision and hardware](evidence/release.txt) and [upstream notices](notices/sophontic/). Obtain the original Arena data and Phase 4b weights upstream. The control model was [Qwen3.5-9B](https://huggingface.co/Qwen/Qwen3.5-9B). The fine-tuned models and their predictions were produced using [GPT-2](https://huggingface.co/openai-community/gpt2) under its [Modified MIT terms](notices/GPT-2-LICENSE). Third-party notices apply to their respective materials.
