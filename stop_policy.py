@@ -1,5 +1,6 @@
 """Unsigned graph validation, trajectory fitting and stopping policy comparison."""
 
+import argparse
 import csv
 import json
 import re
@@ -98,20 +99,32 @@ def dataset(name, split):
     return data, paths, states, cache, labels
 
 
-def fit(name):
+def fit(name, trim):
     # Same optimizer, input, stop threshold and model capacity as the old direct gate.
     train = dataset(name, "train")
     dev = dataset(name, "dev")
     x, y = train[3]["features"].cuda(), train[-1].cuda()
     u, v = dev[3]["features"].cuda(), dev[-1].cuda()
+    if trim:
+        keep = torch.tensor(
+            [("end" not in seq[:i]) for seq in train[2] for i in range(len(seq))], device="cuda"
+        )
+        x, y = x[keep], y[keep]
+        if trim == "prefix":
+            keep_dev = torch.tensor(
+                [("end" not in seq[:i]) for seq in dev[2] for i in range(len(seq))], device="cuda"
+            )
+            u, v = u[keep_dev], v[keep_dev]
+        print(name, "trimmed", len(y), int(y.sum()), flush=True)
+    output = name + "-" + trim if trim else name
     gate = torch.nn.Linear(768, 1, device="cuda")
     torch.nn.init.zeros_(gate.weight)
     torch.nn.init.zeros_(gate.bias)
     opt = torch.optim.AdamW(gate.parameters(), lr=0.003, weight_decay=0.01)
     rng = torch.Generator().manual_seed(1701)
     best = float("inf")
-    path = name + "-trajectory.safetensors"
-    with Path(name + "-stop-curve.csv").open("x") as f:
+    path = output + "-trajectory.safetensors"
+    with Path(output + "-stop-curve.csv").open("x") as f:
         w = csv.writer(f, lineterminator="\n")
         w.writerow(["epoch", "loss", "accuracy", "best"])
         for epoch in range(13):
@@ -148,7 +161,7 @@ def choose(ids, states, old, new):
 
 
 @torch.no_grad()
-def evaluate(name, gate):
+def evaluate(name, gate, trim):
     data, paths, states, cache, _ = dataset(name, "test")
     model = model_for(name).requires_grad_(False)
     before = fingerprint(model)
@@ -158,7 +171,8 @@ def evaluate(name, gate):
     old = cache["learned"].tolist()
     new = gate(cache["features"].cuda())[:, 0].tolist()
     cursor = 0
-    with open(name + "-stop.csv", "x") as f:
+    output = name + "-" + trim if trim else name
+    with open(output + "-stop.csv", "x") as f:
         w = csv.writer(f, lineterminator="\n")
         w.writerow(
             [
@@ -214,12 +228,15 @@ def evaluate(name, gate):
     print(name, "frozen", before, flush=True)
 
 
-def run(seed):
+def run(seed, trim=""):
     name = f"BTR-{seed}"
-    gate = fit(name)
-    evaluate(name, gate)
+    gate = fit(name, trim)
+    evaluate(name, gate, trim)
 
 
 if __name__ == "__main__":
+    cli = argparse.ArgumentParser()
+    cli.add_argument("--trim", choices=["trim", "prefix"], default="")
+    args = cli.parse_args()
     for seed in SEEDS:
-        run(seed)
+        run(seed, args.trim)
