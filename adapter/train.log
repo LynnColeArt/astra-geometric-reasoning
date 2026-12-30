@@ -1,0 +1,30 @@
+/home/lynn/projects/yue2/.venv/lib/python3.12/site-packages/torch/cuda/__init__.py:435: UserWarning: 
+    Found GPU0 NVIDIA GB10 which is of cuda capability 12.1.
+    Minimum and Maximum cuda capability supported by this version of PyTorch is
+    (8.0) - (12.0)
+    
+  queued_call()
+BTR-1701 cache 8.711272457032464 4.92176896
+BTR-1701 output 10 0.1839 11.2
+BTR-1701 routing 10 1.2497 13.6
+BTR-1701 content 12 0.1507 16.0
+BTR-1701 both 12 0.0577 18.6
+BTR-1701 control 11 0.2668 21.2
+BTR-1701 wide 12 0.0725 23.8
+BTR-1701 frozen 062de285dffc49e97d33b50ba8d613a0da033e38e4cb610b789afe02ce9271df
+BTR-6019 cache 4.965902327094227 4.92406272
+BTR-6019 output 8 0.1577 7.0
+BTR-6019 routing 12 1.6653 9.4
+BTR-6019 content 11 0.1532 11.7
+BTR-6019 both 9 0.0646 14.1
+BTR-6019 control 12 0.2779 16.5
+BTR-6019 wide 11 0.0724 19.0
+BTR-6019 frozen ea4fc4813db6ff3944c2636d611e4b06a3525c06e83356f48bea974304c5dbf0
+BTR-23887 cache 4.605150017072447 4.923931648
+BTR-23887 output 11 0.2202 6.4
+BTR-23887 routing 11 1.049 8.6
+BTR-23887 content 12 0.1681 10.8
+BTR-23887 both 12 0.1338 13.1
+BTR-23887 control 12 0.2759 15.5
+BTR-23887 wide 11 0.1422 18.0
+BTR-23887 frozen 24403612e2e29536796057c51d59b5f41aee3363b93fbb4dda007e8f8c5c5dc0
