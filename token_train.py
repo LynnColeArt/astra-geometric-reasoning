@@ -90,7 +90,7 @@ def cache_batch(model, data, paths, early):
     valid = torch.cat((mask, (pos >= 0)[:, None, None, :]), 3)
     t = torch.arange(valid.size(-1), device="cuda")
     causal = valid & (t[-ids.size(1) :, None] >= t[None, :])[None, None]
-    y = torch.tensor([r["gold"] for r in data], device="cuda")
+    y = torch.tensor([r["gold"] for r in data], device="cuda") if "gold" in data[0] else None
     return past, norm, state, ids, (pos + lengths[:, None]).clamp_min(0), valid, causal, y
 
 
@@ -149,7 +149,7 @@ def train(seed):
     model = model_for(name).requires_grad_(False)
     before = fingerprint(model)
     original = model.h[8]
-    torch.cuda.set_per_process_memory_fraction(.19)
+    torch.cuda.set_per_process_memory_fraction(0.19)
     with torch.no_grad():
         model.h[8] = global_copy(model, load(name, "traversal"))
     with open(name + "-tokens-curve.csv", "x") as f:
