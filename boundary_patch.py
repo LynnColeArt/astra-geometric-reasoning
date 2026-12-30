@@ -67,7 +67,7 @@ def evaluate(model, original, p, batch, sep):
         results["final"] = patch(t[None, :] == n - 2)
         results["preceding"] = patch(dots.roll(-1, 1))
         results["answer"] = patch(t[None, :] == n - 1)
-        results["subject"] = patch(dots, subj)
+        results["subject_swap"] = patch(dots, subj)
         results["same_sign"] = patch(dots, subj ^ 2)
         results["full"] = score(x[flip])
         torch.testing.assert_close(
@@ -123,7 +123,7 @@ def run(seed):
                             assert g[4 + j] == g[0]
                             g[4 + j] = ""
                         if not ok:
-                            g[names.index("subject")] = g[names.index("same_sign")] = ""
+                            g[names.index("subject_swap")] = g[names.index("same_sign")] = ""
                     w.writerow(
                         [
                             *key(r),

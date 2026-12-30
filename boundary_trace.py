@@ -1,6 +1,11 @@
 """Looking Glass residual readouts of the preceding category and queried sign."""
 
+import argparse
+import csv
+import json
 import time
+from four_score import key
+from corpus import enc
 import numpy as np
 import torch
 from torch.nn.functional import one_hot
@@ -17,6 +22,9 @@ SEPS = {".": "dot", ";": "semi", ",": "comma", "|": "bar"}
 
 def layout(r, sep="."):
     ids = prompt(r)
+    if "generated" in r:
+        gen = r["generated"]
+        return ids + gen + DELIMITER, [len(ids) + i for i, t in enumerate(gen) if t == 13]
     marks = []
     for word in r["proof"]:
         ids.extend(encode(" " + word))
@@ -78,7 +86,7 @@ def fit(x, y):
 
 
 @torch.no_grad()
-def run(seed):
+def run(seed, generated=False):
     name = f"BTR-{seed}"
     start = time.monotonic()
     model = model_for(name).requires_grad_(False)
@@ -95,9 +103,21 @@ def run(seed):
     x = trace(model, train, ".")
     fits = [fit(x[:, i].cuda(), y) for i in range(12)]
     del x
+    if generated:
+        with open(name + "-isolate.csv") as f:
+            ref = {key(r): r for r in csv.DictReader(f) if r["mode"] == "free"}
+        for r in test:
+            old = ref[key(r)]
+            gen = json.loads(old["ids"])
+            assert gen[-1] == 13 and encode(".") == [13]
+            r["generated"] = gen
+            r["proof"] = [s.strip() for s in enc.decode(gen).split(".")[:-1]]
+            assert len(r["proof"]) == gen.count(13)
     c, s = labels(test, vocab)
     out = dict(category=c.cpu().numpy(), sign=s.cpu().numpy(), vocab=np.array(list(vocab)))
     for sep, tag in SEPS.items():
+        if generated and sep != ".":
+            continue
         h = trace(model, test, sep)
         pred = []
         for i, (mu, w) in enumerate(fits):
@@ -111,12 +131,15 @@ def run(seed):
         out[tag] = torch.stack(pred, 1).cpu().numpy()
         print(name, tag, round(time.monotonic() - start, 1), flush=True)
         del h
-    np.savez_compressed(name + "-boundary.npz", **out)
+    np.savez_compressed(name + ("-generated.npz" if generated else "-boundary.npz"), **out)
     model.h[8] = original
     assert fingerprint(model) == before
     print(name, "frozen", before, flush=True)
 
 
 if __name__ == "__main__":
+    cli = argparse.ArgumentParser()
+    cli.add_argument("--generated", action="store_true")
+    args = cli.parse_args()
     for seed in SEEDS:
-        run(seed)
+        run(seed, args.generated)
