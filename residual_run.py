@@ -20,7 +20,7 @@ from routing_run import (
 )
 
 
-def experiment(model, original, a, batch, followup=False):
+def experiment(model, original, a, batch, followup=False, sweep=None):
     start = []
     handle = model.h[0].register_forward_pre_hook(
         lambda mod, args: start.append(args[0][:, -1:].clone())
@@ -90,6 +90,8 @@ def experiment(model, original, a, batch, followup=False):
         x = h + m
     baseline = finish(12, x)
     assert (baseline - (ref[:, 1] - ref[:, 0])).abs().max() < 0.001
+    if sweep is not None:
+        return sweep(model, a, batch, states, past, valid, baseline, idx, err, finish)
     result = {"base": baseline, "pre0": finish(0, start[0][idx])}
     if followup:
         for tag, subset in [
@@ -131,7 +133,7 @@ def experiment(model, original, a, batch, followup=False):
 
 
 @torch.no_grad()
-def run(seed, followup=False):
+def run(seed, followup=False, sweep=None):
     name = f"BTR-{seed}"
     model = model_for(name).requires_grad_(False)
     before = fingerprint(model)
@@ -164,12 +166,14 @@ def run(seed, followup=False):
         }
     assert len(data) == len(old)
     delta = error = control = 0
-    with open(name + ("-pair.csv" if followup else "-residual.csv"), "w") as f:
+    with open(
+        name + (sweep.filename if sweep else "-pair.csv" if followup else "-residual.csv"), "w"
+    ) as f:
         w = csv.writer(f, lineterminator="\n")
         for i in range(0, len(data), 64):
             guard()
             batch = data[i : i + 64]
-            columns, values, err, check = experiment(model, original, a, batch, followup)
+            columns, values, err, check = experiment(model, original, a, batch, followup, sweep)
             error = max(error, err)
             control = max(control, check)
             if not i:
