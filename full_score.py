@@ -113,6 +113,29 @@ def collect(seeds):
     assert np.all((scores[:, 1, ..., 1] == 0) | (scores[:, 0, ..., 0] == scores[:, 1, ..., 0]))
     save("selections", selections)
     save("transitions", changes)
+    grouped = []
+    for a, b in sorted({(r["arm"], r["base"]) for r in changes}):
+        for kind in ("same", "repaired", "broken", "different_inexact"):
+
+            def classify(r):
+                if not r["changed"]:
+                    return "same"
+                if r["old_trace"] == r["new_trace"]:
+                    return "different_inexact"
+                return "repaired" if r["new_trace"] else "broken"
+
+            batch = [r for r in changes if r["arm"] == a and r["base"] == b and classify(r) == kind]
+            grouped.append(
+                dict(
+                    arm=a,
+                    base=b,
+                    proof_change=kind,
+                    n=len(batch),
+                    answer_fixed=sum(r["new_answer"] > r["old_answer"] for r in batch),
+                    answer_broken=sum(r["new_answer"] < r["old_answer"] for r in batch),
+                )
+            )
+    save("change_counts", grouped)
     return scores
 
 
