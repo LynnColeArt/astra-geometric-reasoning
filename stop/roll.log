@@ -1,0 +1,75 @@
+/home/lynn/projects/yue2/.venv/lib/python3.12/site-packages/torch/cuda/__init__.py:435: UserWarning: 
+    Found GPU0 NVIDIA GB10 which is of cuda capability 12.1.
+    Minimum and Maximum cuda capability supported by this version of PyTorch is
+    (8.0) - (12.0)
+    
+  queued_call()
+BTR-1701 train 128 4.0
+BTR-1701 train 256 5.1
+BTR-1701 train 384 6.2
+BTR-1701 train 512 7.2
+BTR-1701 train 640 8.3
+BTR-1701 train 768 9.4
+BTR-1701 train 896 10.4
+BTR-1701 train 1024 11.4
+BTR-1701 dev 128 12.5
+BTR-1701 dev 192 13.1
+BTR-1701 test 128 14.2
+BTR-1701 test 256 15.2
+BTR-1701 test 384 16.3
+BTR-1701 test 512 17.4
+BTR-1701 test 640 18.4
+BTR-1701 test 768 19.5
+BTR-1701 test 896 20.6
+BTR-1701 test 1024 21.6
+BTR-1701 test 1152 22.7
+BTR-1701 test 1280 23.8
+BTR-1701 test 1408 24.9
+BTR-1701 test 1536 26.1
+BTR-1701 frozen 062de285dffc49e97d33b50ba8d613a0da033e38e4cb610b789afe02ce9271df
+BTR-6019 train 128 3.2
+BTR-6019 train 256 4.2
+BTR-6019 train 384 5.3
+BTR-6019 train 512 6.3
+BTR-6019 train 640 7.4
+BTR-6019 train 768 8.5
+BTR-6019 train 896 9.5
+BTR-6019 train 1024 10.5
+BTR-6019 dev 128 11.6
+BTR-6019 dev 192 12.2
+BTR-6019 test 128 13.3
+BTR-6019 test 256 14.3
+BTR-6019 test 384 15.4
+BTR-6019 test 512 16.5
+BTR-6019 test 640 17.6
+BTR-6019 test 768 18.6
+BTR-6019 test 896 19.7
+BTR-6019 test 1024 20.8
+BTR-6019 test 1152 22.0
+BTR-6019 test 1280 23.1
+BTR-6019 test 1408 24.1
+BTR-6019 test 1536 25.3
+BTR-6019 frozen ea4fc4813db6ff3944c2636d611e4b06a3525c06e83356f48bea974304c5dbf0
+BTR-23887 train 128 3.3
+BTR-23887 train 256 4.5
+BTR-23887 train 384 5.7
+BTR-23887 train 512 7.0
+BTR-23887 train 640 8.2
+BTR-23887 train 768 9.4
+BTR-23887 train 896 10.6
+BTR-23887 train 1024 11.9
+BTR-23887 dev 128 13.2
+BTR-23887 dev 192 14.3
+BTR-23887 test 128 16.6
+BTR-23887 test 256 18.8
+BTR-23887 test 384 21.1
+BTR-23887 test 512 23.5
+BTR-23887 test 640 25.3
+BTR-23887 test 768 26.7
+BTR-23887 test 896 27.9
+BTR-23887 test 1024 29.2
+BTR-23887 test 1152 30.5
+BTR-23887 test 1280 31.8
+BTR-23887 test 1408 33.0
+BTR-23887 test 1536 34.2
+BTR-23887 frozen 24403612e2e29536796057c51d59b5f41aee3363b93fbb4dda007e8f8c5c5dc0
