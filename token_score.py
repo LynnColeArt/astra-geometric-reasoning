@@ -97,6 +97,35 @@ def collect(seeds):
 
 def report(seeds=SEEDS):
     x = collect(seeds)
+    changes = []
+    for j, seed in enumerate(seeds):
+        for m, mode in enumerate(("given", "free")):
+            for a, b in [
+                ("terminal", "period"),
+                ("terminal", "answer"),
+                ("terminal", "deduction"),
+                ("continuous", "period"),
+                ("continuous", "opposite"),
+                ("continuous", "offset_only"),
+                ("feedback", "deduction"),
+            ]:
+                if mode == "given" and a == "feedback":
+                    continue
+                diff = x[j, m, ARMS.index(a), :, :4] - x[j, m, ARMS.index(b), :, :4]
+                for i, metric in enumerate(METRICS[:3]):
+                    z = diff[..., i]
+                    changes.append(
+                        dict(
+                            seed=seed,
+                            mode=mode,
+                            arm=a,
+                            base=b,
+                            metric=metric,
+                            fixed=(z > 0).sum(),
+                            broke=(z < 0).sum(),
+                        )
+                    )
+    save("changes", changes)
     summary = []
     contrasts = []
     rng = np.random.default_rng(1701)
