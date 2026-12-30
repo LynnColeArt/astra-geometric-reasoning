@@ -7,10 +7,20 @@ from four_score import SEEDS, GRAMMARS, key, audit, read
 from full_score import inspect_row, bygraph, METRICS, records as archived
 
 ROOT = Path("split")
-ARMS = ["native", "traversal", "polarity", "combined", "handoff", "joint", "previous"]
+ARMS = [
+    "native",
+    "traversal",
+    "polarity",
+    "combined",
+    "handoff",
+    "joint",
+    "previous",
+    "prior_polarity",
+]
 PAIRS = [
     ("traversal", "native"),
     ("polarity", "native"),
+    ("polarity", "prior_polarity"),
     ("combined", "native"),
     ("combined", "traversal"),
     ("combined", "polarity"),
@@ -62,7 +72,12 @@ def collect(seeds):
             current[idx] = r
             if label in ("native", "polarity"):
                 old = prior["both" if label == "polarity" else "native", mode, k]
-                assert inspect_row(r, ref) == inspect_row(old, ref) and r["text"] == old["text"]
+                assert r["text"] == old["text"]
+                assert inspect_row(r, ref)[1::2] == inspect_row(old, ref)[1::2]
+                if label == "native":
+                    assert inspect_row(r, ref) == inspect_row(old, ref)
+                else:
+                    current["prior_polarity", mode, k] = old
         for r in archived(prefix + "-fullpass.csv"):
             if r["arm"] == "proof":
                 current["previous", r["mode"], key(r)] = r
