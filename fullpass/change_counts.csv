@@ -1,0 +1,17 @@
+arm,base,proof_change,n,answer_fixed,answer_broken
+full,both,same,2693,160,183
+full,both,repaired,96,18,15
+full,both,broken,74,10,24
+full,both,different_inexact,209,42,39
+full,global,same,2657,167,175
+full,global,repaired,87,33,17
+full,global,broken,94,10,23
+full,global,different_inexact,234,71,50
+proof,both,same,2527,158,175
+proof,both,repaired,363,70,50
+proof,both,broken,39,5,15
+proof,both,different_inexact,143,15,16
+proof,full,same,2583,137,140
+proof,full,repaired,320,66,42
+proof,full,broken,18,1,3
+proof,full,different_inexact,151,29,25

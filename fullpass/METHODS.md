@@ -28,7 +28,7 @@ During global inference the updates are folded into a private block copy at ever
 
 ## Reproduction
 
-From the archive root run `python3 full_score.py` then `python3 full_plot.py` using NumPy and Matplotlib. The fullpass folder contains per-case outputs, training curves, epoch selections, transitions, summary, paired contrasts and six selected adapter files. The adapter folder contains the answer-only controls and original dataset. Frozen model weights remain on golden-goddess.
+From the archive root run `python3 full_check.py`, `python3 full_score.py` and `python3 full_plot.py` using NumPy and Matplotlib. The fullpass folder contains per-case outputs, training curves, epoch selections, transitions, summary, paired contrasts and six selected adapter files. The adapter folder contains the answer-only controls and original dataset. Frozen model weights remain on golden-goddess.
 
 For a new GPU run, use a fresh sibling of astra-binding with the archive's Python sources. Follow the earlier adapter study's environment setup, including the GPT-2 link, pinned Looking Glass installation and yue2 environment. Copy adapter/adapt-*.jsonl and adapter/BTR-*-both.safetensors there. Run the following sequentially.
 
