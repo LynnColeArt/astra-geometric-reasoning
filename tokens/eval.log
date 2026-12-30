@@ -1,0 +1,57 @@
+/home/lynn/projects/yue2/.venv/lib/python3.12/site-packages/torch/cuda/__init__.py:435: UserWarning: 
+    Found GPU0 NVIDIA GB10 which is of cuda capability 12.1.
+    Minimum and Maximum cuda capability supported by this version of PyTorch is
+    (8.0) - (12.0)
+    
+  queued_call()
+BTR-1701 128 15.9
+BTR-1701 256 21.0
+BTR-1701 384 26.6
+BTR-1701 512 32.1
+BTR-1701 640 37.3
+BTR-1701 768 42.6
+BTR-1701 896 47.9
+BTR-1701 1024 53.1
+BTR-1701 1152 58.5
+BTR-1701 1280 64.9
+BTR-1701 1408 70.9
+BTR-1701 1536 76.6
+BTR-1701 frozen 062de285dffc49e97d33b50ba8d613a0da033e38e4cb610b789afe02ce9271df errors {'period': 0.000213623046875, 'answer': 0.00017547607421875, 'terminal': 0.00026702880859375, 'continuous': 0.00016021728515625, 'deduction': 0.00028228759765625}
+/home/lynn/projects/yue2/.venv/lib/python3.12/site-packages/torch/cuda/__init__.py:435: UserWarning: 
+    Found GPU0 NVIDIA GB10 which is of cuda capability 12.1.
+    Minimum and Maximum cuda capability supported by this version of PyTorch is
+    (8.0) - (12.0)
+    
+  queued_call()
+BTR-6019 128 16.6
+BTR-6019 256 21.4
+BTR-6019 384 26.9
+BTR-6019 512 34.3
+BTR-6019 640 39.7
+BTR-6019 768 45.0
+BTR-6019 896 50.3
+BTR-6019 1024 55.7
+BTR-6019 1152 61.2
+BTR-6019 1280 67.0
+BTR-6019 1408 72.6
+BTR-6019 1536 78.5
+BTR-6019 frozen ea4fc4813db6ff3944c2636d611e4b06a3525c06e83356f48bea974304c5dbf0 errors {'period': 0.0002899169921875, 'answer': 0.00020599365234375, 'terminal': 0.00031280517578125, 'continuous': 0.00026702880859375, 'deduction': 0.00038909912109375}
+/home/lynn/projects/yue2/.venv/lib/python3.12/site-packages/torch/cuda/__init__.py:435: UserWarning: 
+    Found GPU0 NVIDIA GB10 which is of cuda capability 12.1.
+    Minimum and Maximum cuda capability supported by this version of PyTorch is
+    (8.0) - (12.0)
+    
+  queued_call()
+BTR-23887 128 12.1
+BTR-23887 256 14.6
+BTR-23887 384 17.5
+BTR-23887 512 20.2
+BTR-23887 640 22.8
+BTR-23887 768 25.4
+BTR-23887 896 28.0
+BTR-23887 1024 30.6
+BTR-23887 1152 33.3
+BTR-23887 1280 36.2
+BTR-23887 1408 39.0
+BTR-23887 1536 41.8
+BTR-23887 frozen 24403612e2e29536796057c51d59b5f41aee3363b93fbb4dda007e8f8c5c5dc0 errors {'period': 0.000186920166015625, 'answer': 0.000194549560546875, 'terminal': 0.000156402587890625, 'continuous': 0.00023651123046875, 'deduction': 0.00028228759765625}
