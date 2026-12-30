@@ -44,7 +44,7 @@ def render():
         (
             b,
             ["Conditional", "Relative clause", "Property first", "Without exception"],
-            "Shared heads by construction",
+            "Text handoff by construction",
         ),
     ]:
         ax.set_title(title, loc="left", color=ink, pad=14, weight="bold")
@@ -70,7 +70,7 @@ def render():
             (
                 b,
                 [
-                    (g, "combined")
+                    (g, "handoff")
                     for g in ["conditional", "relative", "property_first", "exception"]
                 ],
             ),

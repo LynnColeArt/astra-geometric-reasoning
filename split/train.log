@@ -1,0 +1,90 @@
+/home/lynn/projects/yue2/.venv/lib/python3.12/site-packages/torch/cuda/__init__.py:435: UserWarning: 
+    Found GPU0 NVIDIA GB10 which is of cuda capability 12.1.
+    Minimum and Maximum cuda capability supported by this version of PyTorch is
+    (8.0) - (12.0)
+    
+  queued_call()
+BTR-1701 traversal 0 0.068609 0.2
+BTR-1701 traversal 1 0.007704 2.3
+BTR-1701 traversal 2 0.008025 4.3
+BTR-1701 traversal 3 0.006761 6.3
+BTR-1701 traversal 4 0.006427 8.3
+BTR-1701 traversal 5 0.006639 10.3
+BTR-1701 traversal 6 0.007037 12.4
+BTR-1701 traversal 7 0.007116 14.4
+BTR-1701 traversal 8 0.007391 16.4
+BTR-1701 traversal 9 0.007747 18.4
+BTR-1701 traversal 10 0.007851 20.4
+BTR-1701 traversal 11 0.007995 22.4
+BTR-1701 traversal 12 0.008079 24.4
+BTR-1701 traversal frozen 062de285dffc49e97d33b50ba8d613a0da033e38e4cb610b789afe02ce9271df
+BTR-1701 joint 0 3.846257 0.1
+BTR-1701 joint 1 2.214486 2.2
+BTR-1701 joint 2 0.621786 4.2
+BTR-1701 joint 3 0.511377 6.2
+BTR-1701 joint 4 0.381665 8.3
+BTR-1701 joint 5 0.287458 10.3
+BTR-1701 joint 6 0.215041 12.3
+BTR-1701 joint 7 0.120311 14.4
+BTR-1701 joint 8 0.098579 16.4
+BTR-1701 joint 9 0.103204 18.4
+BTR-1701 joint 10 0.073539 20.5
+BTR-1701 joint 11 0.088952 22.5
+BTR-1701 joint 12 0.09424 24.5
+BTR-1701 joint frozen 062de285dffc49e97d33b50ba8d613a0da033e38e4cb610b789afe02ce9271df
+BTR-6019 traversal 0 0.05363 0.2
+BTR-6019 traversal 1 0.003884 2.2
+BTR-6019 traversal 2 0.00356 4.2
+BTR-6019 traversal 3 0.001737 6.3
+BTR-6019 traversal 4 0.001997 8.3
+BTR-6019 traversal 5 0.001474 10.3
+BTR-6019 traversal 6 0.001554 12.4
+BTR-6019 traversal 7 0.001368 14.4
+BTR-6019 traversal 8 0.00115 16.5
+BTR-6019 traversal 9 0.001151 18.5
+BTR-6019 traversal 10 0.00107 20.5
+BTR-6019 traversal 11 0.001105 22.6
+BTR-6019 traversal 12 0.001257 24.6
+BTR-6019 traversal frozen ea4fc4813db6ff3944c2636d611e4b06a3525c06e83356f48bea974304c5dbf0
+BTR-6019 joint 0 3.569383 0.2
+BTR-6019 joint 1 0.851615 2.2
+BTR-6019 joint 2 0.514531 4.2
+BTR-6019 joint 3 0.359017 6.3
+BTR-6019 joint 4 0.226315 8.3
+BTR-6019 joint 5 0.13024 10.3
+BTR-6019 joint 6 0.164188 12.4
+BTR-6019 joint 7 0.073174 14.4
+BTR-6019 joint 8 0.10142 16.5
+BTR-6019 joint 9 0.054914 18.5
+BTR-6019 joint 10 0.074456 20.5
+BTR-6019 joint 11 0.059585 22.6
+BTR-6019 joint 12 0.072874 24.6
+BTR-6019 joint frozen ea4fc4813db6ff3944c2636d611e4b06a3525c06e83356f48bea974304c5dbf0
+BTR-23887 traversal 0 0.069094 0.2
+BTR-23887 traversal 1 0.004789 2.2
+BTR-23887 traversal 2 0.008751 4.3
+BTR-23887 traversal 3 0.004496 6.3
+BTR-23887 traversal 4 0.00539 8.3
+BTR-23887 traversal 5 0.003824 10.4
+BTR-23887 traversal 6 0.005061 12.4
+BTR-23887 traversal 7 0.006785 14.4
+BTR-23887 traversal 8 0.005278 16.5
+BTR-23887 traversal 9 0.006344 18.5
+BTR-23887 traversal 10 0.005438 20.6
+BTR-23887 traversal 11 0.005912 22.6
+BTR-23887 traversal 12 0.006347 24.6
+BTR-23887 traversal frozen 24403612e2e29536796057c51d59b5f41aee3363b93fbb4dda007e8f8c5c5dc0
+BTR-23887 joint 0 4.617426 0.1
+BTR-23887 joint 1 2.156774 2.2
+BTR-23887 joint 2 0.646474 4.2
+BTR-23887 joint 3 0.508475 6.3
+BTR-23887 joint 4 0.350737 8.3
+BTR-23887 joint 5 0.415028 10.4
+BTR-23887 joint 6 0.246968 12.4
+BTR-23887 joint 7 0.213202 14.5
+BTR-23887 joint 8 0.207719 16.5
+BTR-23887 joint 9 0.198393 18.5
+BTR-23887 joint 10 0.174616 20.6
+BTR-23887 joint 11 0.198637 22.6
+BTR-23887 joint 12 0.30042 24.7
+BTR-23887 joint frozen 24403612e2e29536796057c51d59b5f41aee3363b93fbb4dda007e8f8c5c5dc0
