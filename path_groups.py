@@ -75,14 +75,18 @@ def results(splits):
             details.extend(dict(**meta, **r) for r in score(last) if r["node"].startswith("ablate"))
             # Select a cached donor by the trial's own sign. Block 8 requires a second pass.
             if seed == "all":
-                source = np.concatenate([np.load(f"signed/BTR-{s}-{split}-signed.npz")["direction"] for s in SEEDS])
+                source = np.concatenate(
+                    [np.load(f"signed/BTR-{s}-{split}-signed.npz")["direction"] for s in SEEDS]
+                )
             else:
                 source = np.load(f"signed/BTR-{seed}-{split}-signed.npz")["direction"]
-            chosen = {k:last[k] for k in ("identity","gold","native","early")}
-            for panel in ("free","four","other"):
-                for slot in (7,8):
-                    chosen[f"{panel}_{slot}"] = np.where(source[:,slot]>0,last[panel+"_plus"],last[panel+"_minus"])
-            transfers.extend(dict(**meta,**r) for r in score(chosen))
+            chosen = {k: last[k] for k in ("identity", "gold", "native", "early")}
+            for panel in ("free", "four", "other"):
+                for slot in (7, 8):
+                    chosen[f"{panel}_{slot}"] = np.where(
+                        source[:, slot] > 0, last[panel + "_plus"], last[panel + "_minus"]
+                    )
+            transfers.extend(dict(**meta, **r) for r in score(chosen))
             if seed == "all":
                 for name in ("free", "four", "other", "four_noMLP", "four_noAttn", "four_direct"):
                     delta = last[name + "_plus"] - last[name + "_minus"]
