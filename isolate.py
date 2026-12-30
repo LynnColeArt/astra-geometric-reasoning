@@ -5,7 +5,9 @@ import time
 import copy
 import torch
 from common import guard, rows
-from corpus import encode
+from corpus import enc, encode
+from decoding import generate
+from four_adapter import proof
 from four_adapter import prepare, sequence, prompt, DELIMITER
 from four_eval import global_copy
 from four_train import fingerprint
@@ -30,7 +32,7 @@ def intervene(model, block, polarity, bare, seqs):
     base, _ = prepare(model, seqs)
     try:
         model.h[8] = block
-        adapted, _ = prepare(model, seqs)
+        adapted, native = prepare(model, seqs)
         assert torch.equal(base[1], adapted[1])
         results = []
         for mask in MASKS:
@@ -44,6 +46,7 @@ def intervene(model, block, polarity, bare, seqs):
                 op = bare[mask] if test == "literal" else polarity
                 z = op(model, cache)
                 results.append(z[:, 1] - z[:, 0])
+        results.append(native[:, 1] - native[:, 0])
         gaps = torch.stack(results, 1)
         assert torch.isfinite(gaps).all()
         return gaps.tolist()
@@ -70,30 +73,39 @@ def run(seed):
         writer.writerow(
             ["graph", "grammar", "flip", "subject", "mode", "gold", "trace"]
             + [test + "_" + m for m in MASKS for test in ("retain", "literal", "replay")]
+            + ["traversal", "ids"]
         )
         for i in range(0, len(data), 128):
             guard()
             batch = data[i : i + 128]
+            original = model.h[8]
+            try:
+                model.h[8] = block
+                out = list(generate(model, [r["prompt"] for r in batch], 0, 32, mixed=False))
+            finally:
+                model.h[8] = original
             given = intervene(model, block, p, bare, [sequence(r) for r in batch])
             free = given.copy()
             changed = []
             for j, r in enumerate(batch):
                 old = prior[key(r)]
+                ids, gap = out[j]
+                assert enc.decode(ids) == old["text"] and (gap is not None) == bool(old["gap"])
+                assert (ids == proof(r) and gap is not None) == bool(int(old["trace"]))
+                if ids != encode(old["text"]):
+                    print("noncanonical", name, key(r), ids, flush=True)
                 if not old["gap"]:
-                    free[j] = [""] * 48
+                    free[j] = [""] * 49
                 elif old["trace"] == "0":
                     changed.append(j)
             if changed:
-                seqs = [
-                    prompt(batch[j]) + encode(prior[key(batch[j])]["text"]) + DELIMITER
-                    for j in changed
-                ]
+                seqs = [prompt(batch[j]) + out[j][0] + DELIMITER for j in changed]
                 for j, z in zip(changed, intervene(model, block, p, bare, seqs), strict=True):
                     free[j] = z
             for j, r in enumerate(batch):
                 k = key(r)
-                writer.writerow([*k, "given", r["gold"], 1, *given[j]])
-                writer.writerow([*k, "free", r["gold"], prior[k]["trace"], *free[j]])
+                writer.writerow([*k, "given", r["gold"], 1, *given[j], proof(r)])
+                writer.writerow([*k, "free", r["gold"], prior[k]["trace"], *free[j], out[j][0]])
             f.flush()
             print(name, i + len(batch), round(time.monotonic() - start, 1), flush=True)
     assert before == fingerprint(model)
