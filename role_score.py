@@ -27,15 +27,23 @@ def collect():
         assert frozen(ROOT / "roles.log")[name] == frozen(Path("isolation/isolate.log"))[name]
         with open("isolation/" + name + "-isolate.csv") as f:
             old = {(key(r), r["mode"]): r for r in csv.DictReader(f)}
+        assert frozen(ROOT / "detail.log")[name] == frozen(ROOT / "roles.log")[name]
+        with (ROOT / (name + "-detail.csv")).open() as f:
+            dreader = csv.DictReader(f)
+            extra = dreader.fieldnames[10:]
+            detail = {(key(r), r["mode"]): r for r in dreader}
         with (ROOT / (name + "-roles.csv")).open() as f:
             reader = csv.DictReader(f)
             if j == 0:
-                names = reader.fieldnames[8:]
-                assert len(names) == 38
+                names = reader.fieldnames[8:] + extra
+                assert len(names) == 49
                 y = np.empty((*shape, len(names)), dtype=np.int8)
             diff = []
             for r in reader:
                 k = key(r)
+                sub = detail.pop((k, r["mode"]))
+                assert all(sub[n] == r[n] for n in ["tags", "none", "proof", "gold", "trace"])
+                r.update(sub)
                 a = old.pop((k, r["mode"]))
                 assert a["trace"] == r["trace"] and int(r["gold"]) == ref[k]["gold"]
                 tag = r["tags"]
@@ -53,7 +61,7 @@ def collect():
                 diff.append([*abs(z[:2] - prior), *((z[:2] > 0) != (prior > 0))])
                 assert z[names.index("context")] == z[names.index("except_suffix")]
                 assert z[names.index("suffix")] == z[names.index("except_context")]
-            assert not old
+            assert not old and not detail
             d = np.array(diff)
             checks.append(
                 dict(
@@ -73,6 +81,21 @@ def collect():
 
 def report():
     names, y, e = collect()
+    changes = []
+    for j, seed in enumerate(SEEDS):
+        x = y[j, 1, :, :4]
+        for i, n in enumerate(names):
+            delta = x[..., i] - x[..., 0]
+            changes.append(
+                dict(
+                    seed=seed,
+                    role=n,
+                    fixed=int((delta > 0).sum()),
+                    broke=int((delta < 0).sum()),
+                    different_from_proof=int((x[..., i] != x[..., names.index("proof")]).sum()),
+                )
+            )
+    save("changes", changes)
     rows = []
     diffs = []
     rng = np.random.default_rng(1701)
@@ -106,9 +129,11 @@ def report():
                     )
                 if group != "held":
                     continue
-                for n in names[1:14]:
+                for n in names[1:14] + names[38:]:
                     pairs = [("vs_none", n, "none"), ("vs_all", n, "all")]
-                    if n != "all":
+                    if n in names[38:]:
+                        pairs.append(("vs_proof", n, "proof"))
+                    elif n != "all":
                         pairs.extend(
                             [("vs_random", n, "random_" + n), ("last_added", "all", "except_" + n)]
                         )

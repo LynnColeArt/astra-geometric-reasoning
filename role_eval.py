@@ -1,5 +1,6 @@
 """Restore only traversal's block 8 keys at annotated positions for the Answer query."""
 
+import argparse
 import csv
 import json
 import re
@@ -57,7 +58,53 @@ def annotate(r, ids):
     return tokens + ids + DELIMITER, labels + [6] * len(ids) + [7] * len(DELIMITER)
 
 
-def evaluate(model, original, p, batch):
+DETAIL = [
+    "none",
+    "proof",
+    "categories",
+    "periods",
+    "first_category",
+    "middle_categories",
+    "last_category",
+    "last_period",
+    "earlier_periods",
+    "last_item",
+    "first_piece",
+    "last_piece",
+    "earlier_items",
+]
+
+
+def proof_masks(seqs, tag):
+    ids = torch.tensor([[0] * (tag.shape[1] - len(s)) + s for s in seqs], device="cuda")
+    proof = tag == 6
+    period = proof & (ids == encode(".")[0])
+    word = proof & ~period
+    assert word.any(1).all()
+    pos = torch.arange(ids.shape[1], device="cuda")[None, :]
+    # A category is a contiguous span of non-period proof tokens.
+    group = (word & ~word.roll(1, 1)).long().cumsum(1)
+    first = word & (group == 1)
+    last = word & (group == group[:, -1:])
+    end = period & (pos == torch.where(period, pos, -1).amax(1, keepdim=True))
+    return [
+        proof & False,
+        proof,
+        word,
+        period,
+        first,
+        word & ~first & ~last,
+        last,
+        end,
+        period & ~end,
+        last | end,
+        last & ~last.roll(1, 1),
+        last & ~last.roll(-1, 1),
+        proof & ~last & ~end,
+    ]
+
+
+def evaluate(model, original, p, batch, detail):
     seqs, labels = zip(*batch)
     cache, _ = prepare(model, seqs)
     ln = cache[1]
@@ -78,6 +125,8 @@ def evaluate(model, original, p, batch):
         *(valid & ~v for v in masks.values()),
         *(ranks < v.sum(1, keepdim=True) for v in masks.values()),
     ]
+    if detail:
+        all_masks = proof_masks(seqs, tag)
     results = []
     for m in all_masks:
         current = list(cache)
@@ -90,7 +139,7 @@ def evaluate(model, original, p, batch):
 
 
 @torch.no_grad()
-def run(seed):
+def run(seed, detail):
     name = f"BTR-{seed}"
     model = model_for(name).requires_grad_(False)
     before = fingerprint(model)
@@ -102,14 +151,26 @@ def run(seed):
         prior = list(csv.DictReader(f))
     torch.manual_seed(1701)
     start = time.monotonic()
-    with open(name + "-roles.csv", "x") as f:
+    with open(name + ("-detail.csv" if detail else "-roles.csv"), "x") as f:
         w = csv.writer(f, lineterminator="\n")
-        w.writerow(["graph", "grammar", "flip", "subject", "mode", "gold", "trace", "tags", *NAMES])
+        w.writerow(
+            [
+                "graph",
+                "grammar",
+                "flip",
+                "subject",
+                "mode",
+                "gold",
+                "trace",
+                "tags",
+                *(DETAIL if detail else NAMES),
+            ]
+        )
         for i in range(0, len(prior), 128):
             guard()
             chunk = prior[i : i + 128]
             pairs = [annotate(data[key(r)], json.loads(r["ids"])) for r in chunk]
-            outputs = evaluate(model, original, p, pairs)
+            outputs = evaluate(model, original, p, pairs, detail)
             for r, (_, tags), z in zip(chunk, pairs, outputs, strict=True):
                 assert r["retain_-"] and r["retain_K"]
                 w.writerow([*key(r), r["mode"], r["gold"], r["trace"], "".join(map(str, tags)), *z])
@@ -121,5 +182,8 @@ def run(seed):
 
 
 if __name__ == "__main__":
+    cli = argparse.ArgumentParser()
+    cli.add_argument("--detail", action="store_true")
+    args = cli.parse_args()
     for seed in SEEDS:
-        run(seed)
+        run(seed, args.detail)
