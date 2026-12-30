@@ -75,6 +75,9 @@ def summarize(seeds=SEEDS):
                 "step2",
                 "step3",
                 "step4",
+                "nonfinal1",
+                "nonfinal2",
+                "nonfinal3",
                 "final",
                 "preceding",
                 "answer",
@@ -83,7 +86,11 @@ def summarize(seeds=SEEDS):
                 "full",
             ]
         for field in fields:
-            z = arr(sep, field)
+            if field.startswith("nonfinal"):
+                z = arr(sep, "step" + field[-1])
+                z[arr(sep, "depth") <= int(field[-1])] = np.nan
+            else:
+                z = arr(sep, field)
             old = dot if field == "shared" else base
             ok = (old > 0) == gold
             post = (z > 0) == gold
@@ -105,7 +112,12 @@ def summarize(seeds=SEEDS):
                     paired = (
                         mask
                         & ok
-                        & ok[:, subject if field in ("subject_swap", "same_sign") else flip]
+                        & ok[
+                            :,
+                            subject
+                            if field == "subject_swap"
+                            else (flip[subject] if field == "same_sign" else flip),
+                        ]
                     )
                     result.append(
                         dict(

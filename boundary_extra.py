@@ -14,6 +14,7 @@ def generated():
         a = np.load(ROOT / (name + "-generated.npz"))
         old = np.load(ROOT / (name + "-boundary.npz"))
         assert np.array_equal(a["vocab"], old["vocab"])
+        new_dot, old_dot = a["dot"], old["dot"]
         raw = [r for r in read(Path("isolation") / (name + "-isolate.csv")) if r["mode"] == "free"]
         test = [json.loads(line) for line in open("adapter/adapt-test.jsonl")]
         meta = []
@@ -24,8 +25,8 @@ def generated():
             if int(r["trace"]):
                 assert count == len(t["proof"])
                 assert np.allclose(
-                    a["dot"][len(meta) : len(meta) + count, :, 1],
-                    old["dot"][seen : seen + count, :, 1],
+                    new_dot[len(meta) : len(meta) + count, :, 1],
+                    old_dot[seen : seen + count, :, 1],
                     atol=0.002,
                 )
             seen += len(t["proof"])
