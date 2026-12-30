@@ -24,6 +24,7 @@ def collect():
     correct = np.full((3, 2, 64, 6, 2, 2, 3, 16), -1, dtype=np.int8)
     exact = np.full(correct.shape[:6], -1, dtype=np.int8)
     checks = []
+    differences = []
     for j, seed in enumerate(SEEDS):
         name = "BTR-" + seed
         assert frozen(ROOT / "isolate.log")[name] == frozen(Path("split/eval.log"))[name]
@@ -46,6 +47,20 @@ def collect():
                     continue
                 assert np.isfinite(gaps).all() and gaps[0, 0] == gaps[1, 0]
                 correct[idx] = (gaps > 0) == bool(int(r["gold"]))
+                if mode == "free" and idx[3] < 4 and (gaps[0, 15] > 0) != (gaps[2, 15] > 0):
+                    differences.append(
+                        dict(
+                            seed=seed,
+                            graph=g,
+                            grammar=a,
+                            flip=b,
+                            subject=c,
+                            gold=r["gold"],
+                            trace=r["trace"],
+                            local_gap=gaps[0, 15],
+                            handoff_gap=gaps[2, 15],
+                        )
+                    )
                 for arm, z in [
                     ("combined", gaps[0, 0]),
                     ("handoff", gaps[2, 15]),
@@ -64,6 +79,8 @@ def collect():
                 )
             )
     save("checks", checks)
+    if differences:
+        save("disagreements", differences)
     assert correct.min() >= 0 and exact.min() >= 0
     assert all(x["changed"] == 0 for x in checks)
     return correct, exact
@@ -79,7 +96,7 @@ def report():
             (a, slice(i, i + 1)) for i, a in enumerate(GRAMMARS)
         ]:
             x = y[:, im, :, sl]
-            joint = x * e[:, im, :, sl, None, None]
+            joint = x * e[:, im, :, sl, ..., None, None]
             scores = np.stack(
                 [
                     x.mean((2, 3, 4)),

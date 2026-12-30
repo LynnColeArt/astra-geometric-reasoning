@@ -1,0 +1,51 @@
+/home/lynn/projects/yue2/.venv/lib/python3.12/site-packages/torch/cuda/__init__.py:435: UserWarning: 
+    Found GPU0 NVIDIA GB10 which is of cuda capability 12.1.
+    Minimum and Maximum cuda capability supported by this version of PyTorch is
+    (8.0) - (12.0)
+    
+  queued_call()
+BTR-1701 128 2.0
+BTR-1701 256 3.8
+BTR-1701 384 5.7
+BTR-1701 512 7.5
+BTR-1701 640 9.4
+BTR-1701 768 11.2
+BTR-1701 896 13.0
+BTR-1701 1024 14.7
+BTR-1701 1152 16.5
+BTR-1701 1280 18.6
+BTR-1701 1408 20.7
+BTR-1701 1536 22.4
+BTR-1701 frozen 062de285dffc49e97d33b50ba8d613a0da033e38e4cb610b789afe02ce9271df
+BTR-6019 128 1.9
+BTR-6019 256 3.7
+BTR-6019 384 5.7
+BTR-6019 512 7.4
+BTR-6019 640 9.3
+BTR-6019 768 10.9
+BTR-6019 896 12.8
+BTR-6019 1024 14.6
+BTR-6019 1152 16.4
+BTR-6019 1280 18.4
+BTR-6019 1408 20.3
+BTR-6019 1536 22.1
+BTR-6019 frozen ea4fc4813db6ff3944c2636d611e4b06a3525c06e83356f48bea974304c5dbf0
+BTR-23887 128 1.8
+BTR-23887 256 3.5
+BTR-23887 384 5.5
+BTR-23887 512 7.3
+noncanonical BTR-23887 (23, 'property_first', 0, 0) [502, 85, 13, 16081, 13, 410, 844, 13, 299, 461, 13, 13]
+noncanonical BTR-23887 (23, 'property_first', 1, 0) [502, 85, 13, 16081, 13, 410, 844, 13, 299, 461, 13, 13]
+BTR-23887 640 9.0
+BTR-23887 768 10.7
+BTR-23887 896 12.5
+BTR-23887 1024 14.4
+BTR-23887 1152 16.3
+noncanonical BTR-23887 (48, 'property_first', 0, 0) [41548, 13, 1976, 461, 13, 13, 13]
+noncanonical BTR-23887 (48, 'property_first', 1, 0) [41548, 13, 1976, 461, 13, 13, 13]
+noncanonical BTR-23887 (52, 'property_first', 0, 1) [279, 368, 13, 307, 74, 13, 1976, 844, 13, 13, 13]
+BTR-23887 1280 18.2
+BTR-23887 1408 20.1
+noncanonical BTR-23887 (59, 'property_first', 1, 0) [1976, 320, 13, 277, 2724, 13, 2401, 13, 277, 461, 13, 13]
+BTR-23887 1536 21.9
+BTR-23887 frozen 24403612e2e29536796057c51d59b5f41aee3363b93fbb4dda007e8f8c5c5dc0

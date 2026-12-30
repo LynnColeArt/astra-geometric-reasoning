@@ -5,7 +5,7 @@ import matplotlib
 
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
-from isolation_score import ROOT, SEEDS
+from isolation_score import ROOT
 
 
 def draw():

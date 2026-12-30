@@ -1,0 +1,10 @@
+seed,arm,n,max_gap_error,changed
+1701,combined,3072,0.0,0
+1701,handoff,3072,0.0001220703125,0
+1701,traversal,3072,0.0,0
+6019,combined,3072,0.0,0
+6019,handoff,3072,0.0001220703125,0
+6019,traversal,3072,0.0,0
+23887,combined,3072,0.0,0
+23887,handoff,3072,9.1552734375e-05,0
+23887,traversal,3072,0.0,0
